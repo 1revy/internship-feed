@@ -756,13 +756,6 @@
     "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414448"
   },
   {
-    "id": "sj:609fde11-6095-45a4-902f-79ecf7cee43f",
-    "company": "T-Mobile",
-    "title": "Software Engineer Intern",
-    "location": "Overland Park, KS (Other)",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineer-Internship_REQ381357"
-  },
-  {
     "id": "sj:4e073760-48f3-439e-ba80-07bb70e5b6de",
     "company": "T-Mobile",
     "title": "Software Engineer Intern",
@@ -1153,13 +1146,6 @@
     "title": "Applied Research Scientist Intern - Agentic Biology",
     "location": "United States (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Research-Scientist-Intern--Agentic-Biology---Summer-2027_JR2029307"
-  },
-  {
-    "id": "sj:f3ce032f-3da7-469e-99e8-99c6b50ddb73",
-    "company": "Northrop Grumman",
-    "title": "Artificial Intelligence/Machine Learning Engineer Intern",
-    "location": "Morrisville, NC (Other)",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-North-Carolina-Morrisville/XMLNAME-2027-AI-ML-Engineering-Intern---Morrisville-NC_R10261585-1"
   },
   {
     "id": "sj:53b6dcda-6a9e-45ef-b86f-b227e0d9b150",
@@ -1694,6 +1680,13 @@
     "url": "https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---MIDDLEBURG-HEIGHTS-OHMID/XMLNAME-2027-Summer-Engineering-Intern---Cleveland-OH_R26039950"
   },
   {
+    "id": "sj:96096863-3345-4809-bfaa-50340dd58a0f",
+    "company": "TTM Technologies",
+    "title": "Software Engineer Intern",
+    "location": "Syracuse, NY (Other)",
+    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253"
+  },
+  {
     "id": "sj:29a084d4-fdf6-4ef2-b926-16e740b71190",
     "company": "Esri",
     "title": "Software Engineer Intern",
@@ -1762,6 +1755,27 @@
     "title": "Defense & Intel Computer Science Intern",
     "location": "Orlando, FL; King of Prussia, PA; Colorado Springs, CO; Lexington, MA; Chantilly, VA; Ann Arbor, MI; Lexington Park, MD; Beavercreek, OH; Huntsville, AL; Kihei, HI; El Segundo, CA (Other)",
     "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Computer-Science-Internship_R3001231-1"
+  },
+  {
+    "id": "sj:078a0d59-f760-49ed-85e4-bee8ad39b32e",
+    "company": "PayPal",
+    "title": "Software Engineer Intern",
+    "location": "Austin, TX; San Jose, CA; Chicago, IL; Omaha, NE; Scottsdale, AZ (Other)",
+    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586"
+  },
+  {
+    "id": "sj:6ddc96e7-7a03-45dd-8835-d381761c26d0",
+    "company": "PayPal",
+    "title": "Machine Learning Engineer Intern",
+    "location": "San Jose, CA (Other)",
+    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581"
+  },
+  {
+    "id": "sj:243281e3-c7a9-42b8-a213-52ebfb710113",
+    "company": "PayPal",
+    "title": "Mobile Engineer Intern",
+    "location": "Austin, TX; San Jose, CA; Chicago, IL; Omaha, NE; Scottsdale, AZ (Other)",
+    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583"
   },
   {
     "id": "sj:b1426836-12a4-4ad5-8a7f-bea74b0446eb",
@@ -1958,13 +1972,6 @@
     "title": "Customer Success Intern",
     "location": "Wilmington, MA (Other)",
     "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234"
-  },
-  {
-    "id": "sj:203557a8-5675-4c1a-b21c-82306b96d11f",
-    "company": "General Motors",
-    "title": "Research and Development Intern - Vehicle Health Management",
-    "location": "Warren, MI (Other)",
-    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Vehicle-Health-Management_JR-202622258"
   },
   {
     "id": "sj:4c8535e4-0288-41e5-b31f-3258a729a610",
@@ -3876,6 +3883,13 @@
     "title": "Analytics Engineer Intern",
     "location": "SF (Other)",
     "url": "https://boards.greenhouse.io/embed/job_app?token=8175471"
+  },
+  {
+    "id": "sj:17a13553-3723-4841-bb49-b6cbc0c78591",
+    "company": "TTM Technologies",
+    "title": "Software Engineer Intern",
+    "location": "Farmingdale, NY (Other)",
+    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948"
   },
   {
     "id": "sj:2800fc16-c3a8-41ad-a36d-d60bc2c68380",
