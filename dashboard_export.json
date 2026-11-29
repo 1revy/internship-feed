@@ -1211,13 +1211,6 @@
     "url": "https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af/application?embed=true"
   },
   {
-    "id": "sj:043e1238-ba2a-410a-8bcb-baa0657e8cf4",
-    "company": "Zebra Technologies",
-    "title": "Product Management Intern",
-    "location": "Lincolnshire, IL (Other)",
-    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660"
-  },
-  {
     "id": "sj:e9a209ed-db55-4f33-b300-02831e3529f3",
     "company": "Federal Home Loan Bank of Dallas",
     "title": "Digital Transformation Intern",
@@ -3498,5 +3491,12 @@
     "title": "Systems Engineer Intern - Summer Games",
     "location": "Fort Walton Beach, FL (Other)",
     "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0248388"
+  },
+  {
+    "id": "sj:1e734b13-8e70-47ad-8aa1-599b2c43392f",
+    "company": "United Parcel Service",
+    "title": "Business Analytics Intern - Americas Region",
+    "location": "Atlanta, GA (Other)",
+    "url": "https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/Americas-Region-Business-Analytics-Summer-2027-Intern_R26030513"
   }
 ]
