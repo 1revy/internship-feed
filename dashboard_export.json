@@ -3479,13 +3479,6 @@
     "url": "https://njm.wd1.myworkdayjobs.com/njm/job/NJM---Trenton/Insurance-Product-Management-Analyst-Intern-3_R2008190"
   },
   {
-    "id": "sj:bb2f8b27-d8ac-4010-844d-cd271e47879e",
-    "company": "Vermeer",
-    "title": "Software Engineer Intern - IT",
-    "location": "Pella, IA (Other)",
-    "url": "https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/IT-Software-Engineer-Internship-Summer-2027_REQ-22178"
-  },
-  {
     "id": "sj:3da73fff-cf02-46b3-b53a-85633a4986ec",
     "company": "Booz Allen",
     "title": "Systems Engineer Intern - Summer Games",
@@ -3498,5 +3491,12 @@
     "title": "Business Analytics Intern - Americas Region",
     "location": "Atlanta, GA (Other)",
     "url": "https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/Americas-Region-Business-Analytics-Summer-2027-Intern_R26030513"
+  },
+  {
+    "id": "sj:21c2dbb5-58dc-42ce-b2f5-f7a3eed6a47f",
+    "company": "Booz Allen",
+    "title": "Data Scientist Intern - University - Summer Games",
+    "location": "Fort Walton Beach, FL (Other)",
+    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Data-Scientist-Intern---Ft-Walton-Beach--FL_R0248409"
   }
 ]
