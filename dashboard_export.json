@@ -63,18 +63,18 @@
     "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391973"
   },
   {
-    "id": "sj:6f68ae24-002f-4c1a-9481-237226b8224a",
-    "company": "Fanatics",
-    "title": "Product Intern",
-    "location": "NYC (New York)",
-    "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507676009"
-  },
-  {
     "id": "sj:da18a6f1-1675-4ee9-addf-e819685c6b7e",
     "company": "Addepar",
     "title": "Product Analyst Intern",
     "location": "NYC (New York)",
     "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910306002"
+  },
+  {
+    "id": "sj:0d0fdb69-72bc-4bfc-bbc6-450f5d8ce54f",
+    "company": "PhysicsX",
+    "title": "Data Science Intern",
+    "location": "NYC (New York)",
+    "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5034033101"
   },
   {
     "id": "sj:40777e16-e8c0-49d2-9b63-a8911984fcc1",
@@ -245,6 +245,27 @@
     "url": "https://lifeattiktok.com/search/7677467375486765317"
   },
   {
+    "id": "sj:78a35ded-3ce4-4799-b09c-79fef31c42f9",
+    "company": "iHeartMedia",
+    "title": "Sales Research Insights Intern",
+    "location": "NYC (New York)",
+    "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3"
+  },
+  {
+    "id": "sj:b251ec7b-f829-40c1-81e0-97f54d07609a",
+    "company": "Gusto",
+    "title": "Software Engineer Intern",
+    "location": "SF; NYC (New York)",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853"
+  },
+  {
+    "id": "sj:646c7c11-75e1-496e-8928-a054ee3286c3",
+    "company": "Thornton Tomasetti",
+    "title": "AI & Computer Vision Intern",
+    "location": "NYC (New York)",
+    "url": "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675"
+  },
+  {
     "id": "sj:fc6955f6-8ff8-4433-b4eb-739c55ab20e0",
     "company": "Atoms",
     "title": "Software Engineer Intern",
@@ -322,13 +343,6 @@
     "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002"
   },
   {
-    "id": "sj:84ac8ab7-abcc-40b8-a4f6-f5d5125165dc",
-    "company": "Formulary Financial",
-    "title": "Software Engineer Intern",
-    "location": "NYC (New York)",
-    "url": "https://jobs.ashbyhq.com/formulary/bbc4fef5-3cff-4879-89bc-65aba1214b04/application?embed=true"
-  },
-  {
     "id": "sj:482492ee-a5b2-4831-a3e9-65a37b6c1a46",
     "company": "Category Labs",
     "title": "Research Intern",
@@ -390,13 +404,6 @@
     "title": "Engineering Intern",
     "location": "NYC (New York)",
     "url": "https://jobs.ashbyhq.com/geniusai/06198681-5c9d-40fa-aa68-ac92b65227c4/application?embed=true"
-  },
-  {
-    "id": "sj:030fdb6b-01ac-436e-9527-c49cc3723afe",
-    "company": "David Yurman",
-    "title": "Strategic Analytics Intern",
-    "location": "NYC (New York)",
-    "url": "https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Strategic-Analytics-Intern_R-101176"
   },
   {
     "id": "sj:95437628-8de3-4f6f-ba65-44f3b0ed0be8",
@@ -812,6 +819,13 @@
     "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4510585009"
   },
   {
+    "id": "sj:47a7afaa-c52b-4d1d-94af-9a9176e50f40",
+    "company": "PhysicsX",
+    "title": "Data Science Intern",
+    "location": "London, UK (London / Paris)",
+    "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5033938101"
+  },
+  {
     "id": "sj:9823b609-27f5-4c61-84a8-4ff83ad1b902",
     "company": "Citi",
     "title": "Summer Analyst Intern - Application Development",
@@ -1036,6 +1050,27 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:47935098-b1fc-4d16-808b-c46b813c503c",
+    "company": "Zoox",
+    "title": "Data Scientist Intern",
+    "location": "Boston, MA; Foster City, CA (Other)",
+    "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply"
+  },
+  {
+    "id": "sj:e8b66aa6-0da6-4d02-8a3d-7db0358873cb",
+    "company": "SPLC",
+    "title": "Development Intern - Systems & Data Integrity",
+    "location": "Atlanta, GA; Montgomery, AL (Other)",
+    "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002"
+  },
+  {
+    "id": "sj:bb96c2ff-3c41-4a41-8347-fec53e23dea8",
+    "company": "Anduril",
+    "title": "Business Systems Engineer Intern",
+    "location": "Costa Mesa, CA (Other)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007"
+  },
+  {
     "id": "sj:764212be-a252-443d-b401-fdf308e980ce",
     "company": "Johns Hopkins Applied Physics Laboratory",
     "title": "Engineer/Analyst Intern - ISRT and BMC2 Applications",
@@ -1055,6 +1090,34 @@
     "title": "Investment Data Analyst Intern",
     "location": "Hartford, CT (Other)",
     "url": "https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136"
+  },
+  {
+    "id": "sj:a5a9e9e0-f41f-40af-a4ab-fbe1e506cb90",
+    "company": "Signet Jewelers",
+    "title": "Business Analyst Intern",
+    "location": "Akron, OH (Other)",
+    "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Business-Analyst-Intern--Remote-_REQ_84702"
+  },
+  {
+    "id": "sj:da867f52-e127-4236-bd9d-00ad6f0e8184",
+    "company": "The Aerospace Corporation",
+    "title": "Data Engineer Intern",
+    "location": "Colorado Springs, CO (Other)",
+    "url": "https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343"
+  },
+  {
+    "id": "sj:35682b42-deb3-4bc9-a414-a447d30bc8d9",
+    "company": "Intermountain Healthcare",
+    "title": "Summer Data Analyst Intern",
+    "location": "Murray, UT (Other)",
+    "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Transformation-Center/Summer-Data-Analyst-Intern_R190445"
+  },
+  {
+    "id": "sj:f37bc8e5-75cf-46b0-88e9-2c69046c694f",
+    "company": "Zebra Technologies",
+    "title": "Product Management Intern - Gen AI",
+    "location": "Holtsville, NY (Other)",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655"
   },
   {
     "id": "sj:b4b316f2-73f4-4cbc-acd9-c0cc67ba0d78",
@@ -1111,13 +1174,6 @@
     "title": "Software Engineering Operating Systems Intern",
     "location": "LA (Other)",
     "url": "https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915/application?embed=true"
-  },
-  {
-    "id": "sj:8609e4f1-e274-4b9c-9dc2-bec25213f987",
-    "company": "Signet Jewelers",
-    "title": "Software Engineer Intern - Digital Commerce",
-    "location": "Irving, TX (Other)",
-    "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84709"
   },
   {
     "id": "sj:75ae59c1-6620-4618-9191-6fc87e899ff2",
@@ -1232,25 +1288,11 @@
     "url": "https://servco.wd5.myworkdayjobs.com/Servco_Careers/job/Honolulu/XMLNAME-2027-Summer-Intern---Vehicle-Data_R4085"
   },
   {
-    "id": "sj:b8549479-150a-4767-bd86-93084fdfb960",
-    "company": "Acuity Insurance",
-    "title": "Data Analytics Intern - Data Science",
-    "location": "Sheboygan, WI (Other)",
-    "url": "https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=3d8a72b0-b464-4ff8-bd58-555a1e640ef7"
-  },
-  {
     "id": "sj:7b120476-ac1e-421a-ba10-52e699d61dde",
     "company": "Great Southern Wood Preserving",
     "title": "Engineering Intern - Data Analyst",
     "location": "Abbeville, AL (Other)",
     "url": "https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=63980dd2-ba31-4338-b0a6-2556736485a1"
-  },
-  {
-    "id": "sj:ab79b84d-56f2-406c-9ebf-574b50094ada",
-    "company": "Mom's Meals",
-    "title": "Data Analytics Intern",
-    "location": "Ankeny, IA (Other)",
-    "url": "https://jobs.lever.co/momsmeals/9cc07826-a8bc-4ad4-a570-b54eabc95774/apply"
   },
   {
     "id": "sj:513802ee-1c64-4abf-bab6-8b1bb6e754ec",
@@ -1328,13 +1370,6 @@
     "title": "Product Development Intern",
     "location": "Huntington Beach, CA (Other)",
     "url": "https://tcbrands.wd1.myworkdayjobs.com/TravisMathew-Careers/job/TM---HQ---Huntington-Beach/Summer-2027-Internship---Product-Development_JR2023-16922"
-  },
-  {
-    "id": "sj:1fc01373-3f95-46c4-839e-7c5f8ae8795c",
-    "company": "State Street",
-    "title": "Product Internship - Data Intelligence",
-    "location": "Cambridge, MA (Other)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/State-Street-Product-Team---Data-Intelligence---2027-Summer-Internship_R-801340"
   },
   {
     "id": "sj:23c15372-9632-404c-a541-af54e55a15f8",
@@ -1489,13 +1524,6 @@
     "title": "Geographic Information Systems Intern",
     "location": "Michigan (Other)",
     "url": "https://rcoc.bamboohr.com/careers/314/"
-  },
-  {
-    "id": "sj:e9eb6d51-8c37-4196-9134-c0b9b44e674b",
-    "company": "State Street",
-    "title": "Data Scientist Intern - Data Scientist",
-    "location": "Boston, MA (Other)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Investment-Management---Data-Scientist---Summer-Internship-2027_R-801213"
   },
   {
     "id": "sj:698ee8e4-6937-4178-bf2c-79763e223213",
@@ -1881,20 +1909,6 @@
     "title": "Managed Data Services Intern - Ilevel - GP Mds",
     "location": "Dallas, TX (Other)",
     "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--iLevel---GP-MDS_332651-1"
-  },
-  {
-    "id": "sj:ef8bdc0e-a54e-411a-9367-999007481d55",
-    "company": "Invesco",
-    "title": "Data Science Intern - Real Estate",
-    "location": "Dallas, TX (Other)",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Intern---Real-Estate--Data-Science-_R-15091"
-  },
-  {
-    "id": "sj:6090cee5-4298-4248-b6a0-246ffc8c6b0c",
-    "company": "Invesco",
-    "title": "Data Science Intern - Real Estate",
-    "location": "Dallas, TX (Other)",
-    "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Intern---Real-Estate--Data-Science-_R-15091-1"
   },
   {
     "id": "sj:895e7a39-8d76-43eb-8176-ea90e58b2223",
@@ -2702,13 +2716,6 @@
     "url": "https://metlife.avature.net/en_US/ml/JobDetail/20702"
   },
   {
-    "id": "sj:ee404af2-610e-42a2-8a2e-cf5fe7ca9de9",
-    "company": "CarGurus",
-    "title": "Product Management Intern",
-    "location": "Boston, MA (Other)",
-    "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230686"
-  },
-  {
     "id": "sj:99fe7134-4906-4bd6-a0ab-47d4ab11103b",
     "company": "CarGurus",
     "title": "Product Data Analyst Intern",
@@ -3017,13 +3024,6 @@
     "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-Texas/XMLNAME-2027-Summer-Internship---Data-Science_REQ-12796"
   },
   {
-    "id": "sj:27bfd64f-188b-4555-b5cf-fc9525cf15c3",
-    "company": "Lowe's",
-    "title": "Store Operations Intern - Retail Facilities Support",
-    "location": "Mooresville, NC (Other)",
-    "url": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Store-Operations-Real-Estate---Undergrad-Internship---Summer-2027_JR-02650537"
-  },
-  {
     "id": "sj:8ead9143-b68f-49cb-8f40-309f4206c39a",
     "company": "ibotta",
     "title": "Data Engineer Intern",
@@ -3162,6 +3162,13 @@
     "title": "Associate Product Manager Intern - Multiple Teams",
     "location": "SF (Other)",
     "url": "https://boards.greenhouse.io/embed/job_app?token=8168322"
+  },
+  {
+    "id": "sj:54dcd92f-28db-48f0-8267-85b52e2840d9",
+    "company": "Barclays",
+    "title": "Technology Analyst Intern",
+    "location": "Northampton, UK (Other)",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/XMLNAME-2027-Technology-Analyst-Summer-Internship-Programme-Northampton_JR-0000129498"
   },
   {
     "id": "sj:619bd52a-9875-4fc1-8397-91599716755c",
@@ -3491,12 +3498,5 @@
     "title": "Product Analyst Intern",
     "location": "Columbus, OH (Other)",
     "url": "https://jobs.ashbyhq.com/telus-digital/e1dfd8b7-fb8a-4ce9-957f-0706b13195c7/application?embed=true"
-  },
-  {
-    "id": "sj:e7293c88-f396-415f-920c-742686dde2e3",
-    "company": "Booz Allen",
-    "title": "Data Scientist Intern - University",
-    "location": "San Diego, CA (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/University---2027-Summer-Games-Data-Scientist-Intern---San-Diego--CA_R0248045"
   }
 ]
