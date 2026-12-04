@@ -840,6 +840,13 @@
     "url": "https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383231008"
   },
   {
+    "id": "sj:0f4fcaea-8176-4204-a787-05029757ebb7",
+    "company": "Ekimetrics",
+    "title": "Data Science & Marketing Effectiveness Intern - 6 Months",
+    "location": "London, UK (London / Paris)",
+    "url": "https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b/apply"
+  },
+  {
     "id": "sj:f7680ba5-f715-4196-b3a1-2142bd71a8a2",
     "company": "Engelhart",
     "title": "Data Engineer Intern",
@@ -1085,6 +1092,20 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:954f9373-fd46-49bf-abea-1414344ef13f",
+    "company": "Chick-fil-A",
+    "title": "Digital Transformation and Technology Software Engineer Intern - Summer 2027",
+    "location": "Atlanta, GA (Other)",
+    "url": "https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us"
+  },
+  {
+    "id": "sj:061220e7-e07e-45f6-bc4e-050062808254",
+    "company": "CoStar Group",
+    "title": "Data Science Intern",
+    "location": "Richmond, VA (Other)",
+    "url": "https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1"
+  },
+  {
     "id": "sj:72a4a02d-2420-406e-a13b-ca4f937fa528",
     "company": "Microsoft",
     "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
@@ -1323,13 +1344,6 @@
     "url": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896"
   },
   {
-    "id": "sj:18309426-977f-4a83-b86f-9b794fadb3e5",
-    "company": "Lettuce Entertain You",
-    "title": "Lettuce Corporate Intern - Marketing Analytics",
-    "location": "Chicago, IL (Other)",
-    "url": "https://leye.jibeapply.com/jobs/3562?icims=1&lang=en-us"
-  },
-  {
     "id": "sj:5c719855-9f43-4ee5-a451-d9fa19557d65",
     "company": "Bandwidth",
     "title": "Data Platform Engineer Intern",
@@ -1433,13 +1447,6 @@
     "title": "Data Engineer Intern",
     "location": "Colorado Springs, CO (Other)",
     "url": "https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343"
-  },
-  {
-    "id": "sj:35682b42-deb3-4bc9-a414-a447d30bc8d9",
-    "company": "Intermountain Healthcare",
-    "title": "Summer Data Analyst Intern",
-    "location": "Murray, UT (Other)",
-    "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Transformation-Center/Summer-Data-Analyst-Intern_R190445"
   },
   {
     "id": "sj:b4b316f2-73f4-4cbc-acd9-c0cc67ba0d78",
@@ -2240,13 +2247,6 @@
     "url": "https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Sales-Analyst-Internship---Summer-2027_R268774"
   },
   {
-    "id": "sj:c24dc4cf-1483-4344-a627-727c9a26aeb3",
-    "company": "Sallie Mae",
-    "title": "Data Science and Engineering Intern",
-    "location": "Newark, DE; Arlington County, Arlington, VA (Other)",
-    "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Data-Science---Engineering-Intern_R26_000659"
-  },
-  {
     "id": "sj:c1ba6f20-fc24-4161-a598-49b44171c273",
     "company": "Great American Insurance Company",
     "title": "IT Data Intern",
@@ -2735,13 +2735,6 @@
     "title": "Data Analytics Engineer Intern",
     "location": "Boston, MA (Other)",
     "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8231510"
-  },
-  {
-    "id": "sj:6545cac1-80c8-4ecb-9b22-e6dc11411f9d",
-    "company": "Life Fitness",
-    "title": "Marketing Analytics Intern",
-    "location": "Rosemont, IL (Other)",
-    "url": "https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Rosemont-IL/Marketing-Analytics-Intern_JR-025253"
   },
   {
     "id": "sj:bf6dc064-bc55-48a6-8d17-7fabcfc86bef",
@@ -3402,13 +3395,6 @@
     "url": "https://jobs.bytedance.com/en/position/7668374190764050741/detail"
   },
   {
-    "id": "sj:7488c664-80c5-4270-8dba-8eeb45c1397a",
-    "company": "TikTok",
-    "title": "Machine Learning Scientist Intern - Content Ecology - LLM Application",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667933770625599749"
-  },
-  {
     "id": "sj:f4b6208a-2701-4f97-bf10-b54704e67c32",
     "company": "Appian",
     "title": "Product Manager Intern",
@@ -3477,6 +3463,20 @@
     "title": "Machine Learning Engineer Intern",
     "location": "Santa Rosa, CA (Other)",
     "url": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us"
+  },
+  {
+    "id": "sj:af7624cf-35ed-44fc-b5b9-2612e3321a9a",
+    "company": "Johnson & Johnson",
+    "title": "AI/ML Intern",
+    "location": "Maidenhead, UK (Other)",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002"
+  },
+  {
+    "id": "sj:3a297c8c-4390-4acd-a606-b59faee647c9",
+    "company": "Abbott",
+    "title": "Commercial Excellence Intern - Ani",
+    "location": "Maidenhead, UK (Other)",
+    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Commercial-Excellence-Internship--ANI-_31169174"
   },
   {
     "id": "sj:ffe8ec63-4d83-4263-bed1-c73d1eaf56c3",
