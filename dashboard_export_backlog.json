@@ -1,577 +1,52 @@
 [
   {
-    "id": "sj:ab6cb65d-01c3-421d-bc8b-48584e8d4cba",
-    "company": "Booz Allen",
-    "title": "Data Scientist Intern - University",
-    "location": "Atlanta, GA (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Atlanta-GA/University--2027-Summer-Games-Data-Scientist-Intern_R0248140"
-  },
-  {
-    "id": "sj:25fa3cf0-19e1-48c4-a10b-cd91ace49138",
-    "company": "TELUS Digital",
-    "title": "Product Analyst Intern",
-    "location": "Columbus, OH (Other)",
-    "url": "https://jobs.ashbyhq.com/telus-digital/e1dfd8b7-fb8a-4ce9-957f-0706b13195c7/application?embed=true"
-  },
-  {
-    "id": "sj:e7293c88-f396-415f-920c-742686dde2e3",
-    "company": "Booz Allen",
-    "title": "Data Scientist Intern - University",
-    "location": "San Diego, CA (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/University---2027-Summer-Games-Data-Scientist-Intern---San-Diego--CA_R0248045"
-  },
-  {
-    "id": "sj:0421e841-beed-4315-83cf-cbc7ffc68617",
-    "company": "WhiteWater Midstream",
-    "title": "Data Science Intern - Summer 2027",
-    "location": "Austin, TX (Other)",
-    "url": "https://job-boards.greenhouse.io/whitewatermidstream/jobs/5217853007"
-  },
-  {
-    "id": "sj:bbd6e777-012d-4311-bbee-2f7372acaa9d",
-    "company": "Brunswick",
-    "title": "Product Management Intern - Oils & Lubricants",
-    "location": "Fond du Lac, WI (Other)",
-    "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Product-Management-Intern---Oils---Lubricants_JR-051213"
-  },
-  {
-    "id": "sj:87b11195-7636-4d15-98ef-a30cea2dff16",
-    "company": "Brunswick",
-    "title": "Systems Engineer Co-op - Software Engineering",
-    "location": "Fond du Lac, WI (Other)",
-    "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine---Systems-Software-Engineering-Co-op_JR-051212"
-  },
-  {
-    "id": "sj:63b147f7-67e5-40ea-bf27-906ad1de151c",
-    "company": "TikTok",
-    "title": "Product Operations Intern",
-    "location": "LA (Other)",
-    "url": "https://lifeattiktok.com/search/7673361736079329541"
-  },
-  {
-    "id": "sj:9461eef2-85ff-4810-8147-6cf294000c7d",
-    "company": "TikTok",
-    "title": "Product Manager Intern - Pgc",
-    "location": "LA (Other)",
-    "url": "https://lifeattiktok.com/search/7673365416605010229"
-  },
-  {
-    "id": "sj:4890aa3f-9b23-4f72-8e21-fa891322a004",
-    "company": "TikTok",
-    "title": "Product Manager Intern - Pgc",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7673365923163638069"
-  },
-  {
-    "id": "sj:cb7c7665-f749-4ac4-82aa-36376548fdc7",
-    "company": "TikTok",
-    "title": "Client Solutions Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7677467052537776437"
-  },
-  {
-    "id": "sj:d5f10439-1231-496b-a535-96be20ab9808",
-    "company": "TikTok",
-    "title": "Client Solutions Intern - Global Business Solutions",
-    "location": "LA (Other)",
-    "url": "https://lifeattiktok.com/search/7677467375487486213"
-  },
-  {
-    "id": "sj:b3e5cba2-cc35-4da5-88b4-0dcc462d5536",
-    "company": "Procter & Gamble",
-    "title": "Data & AI Engineering Intern",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data---AI-Engineering-Internship_R000157499"
-  },
-  {
-    "id": "sj:4a6c8dec-bbc4-43b8-a768-fbedfacf95d3",
-    "company": "Procter & Gamble",
-    "title": "Data Scientist Intern",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Scientist--Master-s-Degree--Internship_R000157504"
-  },
-  {
-    "id": "sj:355a0760-208b-425c-9769-6bd234775cfa",
-    "company": "Procter & Gamble",
-    "title": "IT Engineering Internship - Software, Platform, Network",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503"
-  },
-  {
-    "id": "sj:7fff5796-fc88-4d04-a6fa-be35e0bdb2e0",
-    "company": "TikTok",
-    "title": "AI Product Manager Intern - Product Social",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7675616554318596357"
-  },
-  {
-    "id": "sj:3085d453-c413-4fb3-9fc6-7da1855ee4f1",
-    "company": "TikTok",
-    "title": "Product Manager Intern - Content and Service Ads",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7676283436713593093"
-  },
-  {
-    "id": "sj:fc548cb2-6ef0-4989-985c-dcdcc863281d",
-    "company": "C3.ai",
-    "title": "Data Scientist Intern",
-    "location": "Redwood City, CA (Other)",
-    "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8738917002"
-  },
-  {
-    "id": "sj:a8fce259-7cd2-44ea-a7ab-787260c1308e",
-    "company": "Vanguard",
-    "title": "Data Science Intern - Information Technology",
-    "location": "Malvern, PA (Other)",
-    "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766"
-  },
-  {
-    "id": "sj:b639bba8-cb2b-4262-9125-9b56aeefa4cb",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - TikTok Search Data Infra",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7675128776856029445"
-  },
-  {
-    "id": "sj:5370153e-8623-4e1d-b4f6-986a7ab410a1",
-    "company": "PIMCO",
-    "title": "Software Engineering Intern - Technology Analyst",
-    "location": "Austin, TX (Other)",
-    "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745"
-  },
-  {
-    "id": "sj:e95cee0e-a2ed-44d1-9017-9befd82e1561",
-    "company": "TikTok",
-    "title": "Data Engineer Intern - Data Platform Global Live",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7674032146438162693"
-  },
-  {
-    "id": "sj:d1f12ffa-cc86-44c9-aad3-b6def1a50517",
-    "company": "TikTok",
-    "title": "Product Solutions and Operations Intern - Commerce Ads",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7673340525029673221"
-  },
-  {
-    "id": "sj:a0ec26fd-db0f-4eb4-9bed-73b9409cabc5",
-    "company": "TikTok",
-    "title": "Product Manager Intern - Content and Services",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7673337777708550405"
-  },
-  {
-    "id": "sj:56973e0e-ee92-4898-b2d3-7f5df827f064",
-    "company": "TikTok",
-    "title": "Product Manager Intern - Scaled Growth",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7673559305519794437"
-  },
-  {
-    "id": "sj:5c3d16dc-fd92-4496-aeb5-c3bead9bdd18",
-    "company": "TikTok",
-    "title": "Data Science Intern - Advertisement Team",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7673226686054107445"
-  },
-  {
-    "id": "sj:2546c60d-b4b4-495a-927e-6a112bdefc69",
-    "company": "TikTok",
-    "title": "Product Operations Intern - TikTok Shop Apps and API",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7669705525866383621"
-  },
-  {
-    "id": "sj:e68caf69-cb51-4c52-933d-ace225ef6fb3",
-    "company": "TikTok",
-    "title": "Product Manager Intern - Signal and Identity Product",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7672554809555192117"
-  },
-  {
-    "id": "sj:fc4e61cf-8b0d-41bc-a27f-9081dc511bca",
-    "company": "TikTok",
-    "title": "Product Manager Intern - Commerce Ads",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7672557943224961333"
-  },
-  {
-    "id": "sj:bbd533a0-34b2-491f-a386-2c10df203595",
-    "company": "TikTok",
-    "title": "Product Manager Intern - Ads Interface and Platform",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7672562486917286149"
-  },
-  {
-    "id": "sj:0e6104ee-b59a-435c-af2d-24c7e880c109",
-    "company": "TikTok",
-    "title": "Product Manager Intern - Ads Interface and Platform",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7672569081632229685"
-  },
-  {
-    "id": "sj:37258bf6-9a8c-4245-bc45-0fb8e73fecca",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Foundation",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7672883129493948677"
-  },
-  {
-    "id": "sj:0d1a5d14-2cc4-4c85-a1a6-aa02ecc2b4f8",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Foundation",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7672881840860940597"
-  },
-  {
-    "id": "sj:baeedb05-7415-43b1-a352-ff0efdc23b6b",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7672920375646488885"
-  },
-  {
-    "id": "sj:b560def8-65f9-4a57-a4f0-06cb45b403c3",
-    "company": "Northrop Grumman",
-    "title": "Software Engineer Intern - Aeronautics Systems",
-    "location": "Melbourne, FL (Other)",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10245255"
-  },
-  {
-    "id": "sj:b54ab32d-a9c1-471a-8365-6e0bdc0eaeb0",
-    "company": "TikTok",
-    "title": "AI Safety Evaluation & Governance Product Manager Intern - Multiple Teams",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7670529537944766773"
-  },
-  {
-    "id": "sj:d1768aee-f240-4353-b609-278b04785c95",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Global E-commerce-Search",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7670839727059339525"
-  },
-  {
-    "id": "sj:fdd7e7ec-c300-4a26-931c-56c3adc48425",
-    "company": "TikTok",
-    "title": "Data Engineer Intern - Monetization Data",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7671232204182276405"
-  },
-  {
-    "id": "sj:46e43e77-a583-4b8b-a107-fac3536b5a7c",
-    "company": "LPL Financial Holdings",
-    "title": "Product Intern - Product",
-    "location": "Austin, TX; Fort Mill, SC (Other)",
-    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918"
-  },
-  {
-    "id": "sj:14051ce6-a050-4a8e-851b-555583f7ba2c",
-    "company": "LPL Financial Holdings",
-    "title": "Data Engineer Intern - Data",
-    "location": "Austin, TX; Fort Mill, SC; Charlotte, NC (Other)",
-    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914"
-  },
-  {
-    "id": "sj:34280898-ae52-4450-896d-1e47305b467e",
-    "company": "TikTok",
-    "title": "AI Agent Product Manager Intern - Product Infrastructure-Customer Service Platform",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7670010726514493749"
-  },
-  {
-    "id": "sj:d18679b9-d87f-4ffd-a1c2-72c408274aba",
-    "company": "TikTok",
-    "title": "AI/ML Infrastructure Engineer Intern - Data-Arch-Tiktok Live",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7670876223732762933"
-  },
-  {
-    "id": "sj:3eeac721-35f3-4f16-9019-05cfc80ad251",
-    "company": "TikTok",
-    "title": "Fullstack Software Engineer Intern - Global E-Commerce - 2027 Summer",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7670738362521520437"
-  },
-  {
-    "id": "sj:fad1406c-cd92-4587-b376-d9839b629e3c",
-    "company": "TikTok",
-    "title": "LLM Post-training Engineer Intern - Research & Product",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7670285031018432773"
-  },
-  {
-    "id": "sj:b6cb7794-c736-4019-b882-94ec5758132d",
-    "company": "TikTok",
-    "title": "Strategy Product Manager Intern - Platform Responsibility",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7670420287191517493"
-  },
-  {
-    "id": "sj:34fa4813-bc92-4deb-8987-cf33bc625246",
-    "company": "ByteDance",
-    "title": "GPU/AI Application System Software Engineer Intern - System Technologies and Engineering",
-    "location": "San Jose, CA (Other)",
-    "url": "https://jobs.bytedance.com/en/position/7668464504736876853/detail"
-  },
-  {
-    "id": "sj:861c7a8a-d9c3-4137-b070-331f0d26e5b3",
-    "company": "TikTok",
-    "title": "Data Scientist Intern - VOD Data",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7670287013157095733"
-  },
-  {
-    "id": "sj:7fdf2de6-75ca-4715-8764-720c7cc52695",
-    "company": "TikTok",
-    "title": "Data Engineer Intern - Ads Targeting",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668533140146817333"
-  },
-  {
-    "id": "sj:3b700557-5c32-4773-8cfe-f11a66b71a4f",
-    "company": "TikTok",
-    "title": "Data Science Intern - TikTok Product",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7669683639101884725"
-  },
-  {
-    "id": "sj:f7298edb-1fb0-4e58-bc88-d30b54d9deea",
-    "company": "TikTok",
-    "title": "Product Operations Intern - Apps and API",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7669927344569764101"
-  },
-  {
-    "id": "sj:14af9b4a-6b3e-473b-844f-542a89afb184",
-    "company": "TikTok",
-    "title": "Recommendation Product Manager Intern - Content Ecosystem",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667874197682899205"
-  },
-  {
-    "id": "sj:b05ba4c5-016d-48b3-888c-f09fa7f253ad",
-    "company": "TikTok",
-    "title": "Frontend Engineer Intern - Global CRM",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7669711026846058757"
-  },
-  {
-    "id": "sj:b6428bbb-bf53-4e9c-8121-3217159bb9b6",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Data Search Recommendation Global E-Commerce",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7668383643375257909"
-  },
-  {
-    "id": "sj:0fb5cd0a-2141-450b-b5c0-d7a1d71036dd",
-    "company": "TikTok",
-    "title": "Data Science Intern - TikTok Live",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7669700822370945333"
-  },
-  {
-    "id": "sj:3b44efc2-7d58-43bc-a375-21f4344932d3",
-    "company": "TikTok",
-    "title": "Data Science Intern - Integrity and Safety",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7669682935444900149"
-  },
-  {
-    "id": "sj:6dabe551-58cb-4dd5-9ba4-5656067dd84a",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Brand Ads",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668654528822954245"
-  },
-  {
-    "id": "sj:04eb8758-e0be-4ae4-aca7-40e1626d3e24",
-    "company": "TikTok",
-    "title": "Backend Software Engineer Intern - Product Infrastructure",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667935633764370741"
-  },
-  {
-    "id": "sj:b8f5c841-1a67-4b15-bb05-70d871b0ab77",
-    "company": "TikTok",
-    "title": "Backend Software Engineer Intern - Global E-Commerce",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668834837268138293"
-  },
-  {
-    "id": "sj:08be4cf5-fcc4-47ed-82fc-2dc64c84d1b4",
-    "company": "TikTok",
-    "title": "Backend Software Engineer Intern - Global E-Commerce",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7668834837268416821"
-  },
-  {
-    "id": "sj:8b95003b-f01d-4d6b-a4d2-1e4c6d890df5",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Global CRM",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7669711844487399685"
-  },
-  {
-    "id": "sj:b1a212f9-bfdc-4a20-bc91-e34800cb57f6",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Commercial AI-CRM and Transaction",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7669702702763018501"
-  },
-  {
-    "id": "sj:14e4cecc-8df0-4784-b302-5fa8e96fae39",
-    "company": "TikTok",
-    "title": "Research Engineer Intern - Monetization Technology - Business Integrity",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668202602270951733"
-  },
-  {
-    "id": "sj:aa3ae48a-c50e-4ccf-ad24-b0dee7dbdabc",
-    "company": "TikTok",
-    "title": "Research Scientist Intern - Monetization Technology - Business Integrity",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668202600147552517"
-  },
-  {
-    "id": "sj:04b480ff-ebb0-42e4-b8b2-91fc9a145fe2",
-    "company": "TikTok",
-    "title": "Research Scientist Intern - Monetization Technology - Business Integrity",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668204438271969589"
-  },
-  {
-    "id": "sj:7a3479e6-fa2c-40d9-b917-c42922bfeaf1",
-    "company": "ByteDance",
-    "title": "Software Engineer Intern - Distributed NoSQL Database Systems",
-    "location": "San Jose, CA (Other)",
-    "url": "https://jobs.bytedance.com/en/position/7668374190764050741/detail"
-  },
-  {
-    "id": "sj:54936466-1738-4f96-99aa-7dca5c1c5fb1",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Data Search Search Quality",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7665475888805611781"
-  },
-  {
-    "id": "sj:475c6e64-fc16-434f-a3fc-59634cda73e3",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Data Search - Visual Search",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667349591727278341"
-  },
-  {
-    "id": "sj:06c11bb5-43c4-40be-8e95-f79d8f4b6ee6",
-    "company": "TikTok",
-    "title": "Backend Software Engineer Intern - Innovative Growth",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667934860750063925"
-  },
-  {
-    "id": "sj:2e35f7c5-6439-4055-8645-1f6e1035fcd6",
-    "company": "TikTok",
-    "title": "Backend Software Engineer Intern - Digital Content Center",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667934302872537397"
-  },
-  {
-    "id": "sj:c03b7a2c-d1b6-4e44-bfc8-e638eeb45dac",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Social Friending",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667935399050692917"
-  },
-  {
-    "id": "sj:7488c664-80c5-4270-8dba-8eeb45c1397a",
-    "company": "TikTok",
-    "title": "Machine Learning Scientist Intern - Content Ecology - LLM Application",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667933770625599749"
-  },
-  {
-    "id": "sj:ac3e3883-21b0-4ad1-8011-bf5060c01aab",
-    "company": "TikTok",
-    "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7667934792727906565"
-  },
-  {
-    "id": "sj:b39e7951-0395-4c53-8303-28b2f26bd237",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Data Architecture - E-commerce",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7668582146236631349"
-  },
-  {
-    "id": "sj:7ebfe14e-9cc5-4d58-a36d-60f66838f248",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Business Integrity",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668584916620527925"
-  },
-  {
-    "id": "sj:9019bee1-e862-4a98-8ce2-db27dfc5283a",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Creative Intelligence and Brand Innovation",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668642761473902901"
-  },
-  {
-    "id": "sj:f4b6208a-2701-4f97-bf10-b54704e67c32",
-    "company": "Appian",
-    "title": "Product Manager Intern",
-    "location": "McLean, VA (Other)",
-    "url": "https://job-boards.greenhouse.io/appian/jobs/8041243"
-  },
-  {
-    "id": "sj:ae507b57-02d4-4bfc-a7e8-6e6d6c0a6521",
-    "company": "Databricks",
-    "title": "Product Management Intern",
-    "location": "SF; Bellevue, WA; Mountain View, CA (Other)",
-    "url": "https://boards.greenhouse.io/embed/job_app?token=6883068002"
-  },
-  {
-    "id": "sj:04c61af9-3fff-42ea-b8cb-7e2f17ca3778",
-    "company": "Marmon Holdings",
-    "title": "Data Engineering Intern Co-op",
-    "location": "Milwaukee, WI (Other)",
-    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Milwaukee-WI/Data-Engineering-Intern-OR-Student-Co-Op_JR0000037453-1"
-  },
-  {
-    "id": "wd:nvidia:/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538",
-    "company": "nvidia",
-    "title": "Silicon Software Engineer - System and AI (RDSS Intern)",
-    "location": "2 Locations (Other)",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538"
-  },
-  {
-    "id": "wd:nvidia:/job/US-CA-Santa-Clara/Product-Design-Intern--AI-Infrastructure---Summer-2027_JR2025784",
-    "company": "nvidia",
-    "title": "Product Design Intern, AI Infrastructure - Summer 2027",
-    "location": "2 Locations (Other)",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Design-Intern--AI-Infrastructure---Summer-2027_JR2025784"
-  },
-  {
-    "id": "wd:nvidia:/job/Germany-Munich/Data-Processing-Developer-Technology-Intern---2027_JR2024708",
-    "company": "nvidia",
-    "title": "Data Processing Developer Technology Intern - 2027",
-    "location": "6 Locations (Other)",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Munich/Data-Processing-Developer-Technology-Intern---2027_JR2024708"
-  },
-  {
-    "id": "wd:nvidia:/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334",
-    "company": "nvidia",
-    "title": "System Software Engineering Intern, GPU - 2027",
-    "location": "2 Locations (Other)",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334"
-  },
-  {
     "id": "sj:cc8cd3c9-85fc-446e-bdce-945de6ee24c5",
     "company": "GoFundMe",
     "title": "Software Engineer Intern",
     "location": "SF (Other)",
     "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380406"
+  },
+  {
+    "id": "sj:47f4d842-bdf7-4093-a623-835fb32cc792",
+    "company": "General Dynamics Information Technology",
+    "title": "Software Development Intern",
+    "location": "Falls Church, VA (Other)",
+    "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1"
+  },
+  {
+    "id": "sj:aa04f716-ba64-4c51-98d2-011762d2b46a",
+    "company": "Environmental Defense Fund",
+    "title": "Flood Resilience Intern",
+    "location": "New Orleans, LA; Remote in USA (Other)",
+    "url": "https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801"
+  },
+  {
+    "id": "sj:e9e2ec9c-5503-428a-8e79-a1f6cbd3fedd",
+    "company": "Zebra Technologies",
+    "title": "Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing",
+    "location": "Holtsville, NY (Other)",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933"
+  },
+  {
+    "id": "sj:56078e96-cea7-4dc4-a285-c79e13e91786",
+    "company": "GE Appliances",
+    "title": "AI Lab Co-op: Synthetic Crowds & AI for Insights",
+    "location": "Louisville, KY (Other)",
+    "url": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/AI-Lab-Co-op-Synthetic-Crowds---AI-for-Insights_REQ-27474"
+  },
+  {
+    "id": "sj:cd1367e5-3901-4191-a371-333c94139364",
+    "company": "The Andersons",
+    "title": "Application Development Intern - Information Services",
+    "location": "Maumee, OH (Other)",
+    "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469"
+  },
+  {
+    "id": "sj:0bdc204b-b384-47e0-a000-c153b92520c6",
+    "company": "The Andersons",
+    "title": "AI Development Intern - Information Services",
+    "location": "Maumee, OH (Other)",
+    "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472"
   },
   {
     "id": "sj:04e3e709-6116-4827-8ce4-ca1cdfcfa6cf",
@@ -798,13 +273,6 @@
     "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591"
   },
   {
-    "id": "sj:7eefc824-293e-4ae5-82c9-871fd604a774",
-    "company": "Tokio Marine North America Services",
-    "title": "Information Technology Intern",
-    "location": "Bala Cynwyd, PA (Other)",
-    "url": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209"
-  },
-  {
     "id": "sj:daf99b0e-4371-462e-b53a-e14ed9293896",
     "company": "RaceTrac",
     "title": "Retail Technologies Intern",
@@ -831,13 +299,6 @@
     "title": "Summer Intern - Index Design",
     "location": "Dallas, TX (Other)",
     "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2"
-  },
-  {
-    "id": "sj:7c45a350-47ac-49d8-a0df-c58b8c558049",
-    "company": "Leidos",
-    "title": "Aviation Software Engineer Intern",
-    "location": "Huntsville, AL (Other)",
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1"
   },
   {
     "id": "sj:acdde243-0f17-46cc-91ac-b5f567a5d43a",
@@ -1134,13 +595,6 @@
     "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023"
   },
   {
-    "id": "sj:02188847-698e-475f-b547-99379addbfe8",
-    "company": "Motorola Solutions",
-    "title": "Software Engineer Intern",
-    "location": "Salt Lake City, UT (Other)",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Salt-Lake-City-UT-UT17/Software-Engineering-Intern---2027-Internship-Program_R70950"
-  },
-  {
     "id": "sj:133e6e5a-9134-41aa-8944-c19c3b6eb635",
     "company": "Cadence Design Systems",
     "title": "Software Engineer Intern",
@@ -1393,67 +847,11 @@
     "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Software-Engineering-Intern_R26_000688"
   },
   {
-    "id": "sj:f1261251-8510-4ae7-9b97-a5e245799187",
-    "company": "State Street",
-    "title": "Agentic AI Engineer Intern",
-    "location": "Quincy, MA; Burlington, MA (Other)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277"
-  },
-  {
-    "id": "sj:9eedabd2-5065-42a7-85b6-681f7d4d0dc9",
-    "company": "State Street",
-    "title": "AI Engineer Intern",
-    "location": "Cambridge, MA (Other)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273"
-  },
-  {
-    "id": "sj:3e811bdb-1ce3-43d7-a618-e245b46faddf",
-    "company": "State Street",
-    "title": "Software Engineer Intern",
-    "location": "Boston, MA (Other)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272"
-  },
-  {
-    "id": "sj:8fe31177-83d4-4a22-8933-38b9e57d0314",
-    "company": "State Street",
-    "title": "Agentic AI Engineering Intern",
-    "location": "Quincy, MA; Burlington, MA (Other)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801282"
-  },
-  {
-    "id": "sj:467d5f13-7617-4683-a767-6f2732f8a20b",
-    "company": "State Street",
-    "title": "Software Engineer Intern",
-    "location": "Boston, MA (Other)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1"
-  },
-  {
     "id": "sj:00b1c762-9ca4-4c23-afff-d070ee8279e6",
     "company": "Anduril",
     "title": "Machine Learning Engineer Intern",
     "location": "Santa Ana, CA (Other)",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007"
-  },
-  {
-    "id": "sj:d0993388-3885-4832-906b-e548b1224d09",
-    "company": "State Street",
-    "title": "Software Engineer Intern - Integration Services",
-    "location": "Quincy, MA (Other)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234"
-  },
-  {
-    "id": "sj:0020fd6d-343e-4c17-ab41-a9d3d7c6c648",
-    "company": "State Street",
-    "title": "Software Engineer Intern",
-    "location": "Quincy, MA (Other)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236"
-  },
-  {
-    "id": "sj:88be1e49-fd4a-47e7-b619-2ae077b5a9b4",
-    "company": "State Street",
-    "title": "Software Engineer Intern",
-    "location": "Quincy, MA (Other)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241"
   },
   {
     "id": "sj:75561522-d04f-4b4c-a0a7-667fef0736ba",
@@ -1540,13 +938,6 @@
     "url": "https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364"
   },
   {
-    "id": "sj:d80df633-aba8-4523-8b32-569f18ec0677",
-    "company": "LabCorp",
-    "title": "People Analytics Intern",
-    "location": "Durham, NC (Other)",
-    "url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Durham-NC/Intern---People-Analytics_2640527"
-  },
-  {
     "id": "sj:f8463480-8941-40af-8b73-163d87c37eea",
     "company": "Regeneron Pharmaceuticals",
     "title": "Environment Intern - Health & Safety Training & Analytics",
@@ -1566,20 +957,6 @@
     "title": "Performance Engineer Intern",
     "location": "Boston, MA (Other)",
     "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Onshape-Performance-Engineering-Intern--Summer-2027-_JR112929"
-  },
-  {
-    "id": "sj:0a8f361d-eac9-4e93-9219-0611e828cf85",
-    "company": "TikTok",
-    "title": "Machine Learning Scientist Intern - Local Services",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7703925583541979445"
-  },
-  {
-    "id": "sj:8f47d73c-faa0-4332-89e2-eebc74191786",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7698822572474583301"
   },
   {
     "id": "sj:8daf03b5-e8f4-406c-b376-92657de28640",
@@ -1608,13 +985,6 @@
     "title": "Research Intern - Autonomy",
     "location": "Remote in USA; Pittsburgh, PA (Other)",
     "url": "https://job-boards.greenhouse.io/stackav/jobs/5287594007"
-  },
-  {
-    "id": "sj:7be3b067-334e-4e71-9af4-fa7933195bdb",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - TikTok Search",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7704696088079010053"
   },
   {
     "id": "sj:6b04973d-41fd-4c44-990d-0a01f8ce700e",
@@ -1764,25 +1134,11 @@
     "url": "https://careers.haskell.com/jobs/7415?icims=1&lang=en-us"
   },
   {
-    "id": "sj:037bf10a-d9b6-4735-a4b0-9100908f3657",
-    "company": "TikTok",
-    "title": "Research Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7704986879082907909"
-  },
-  {
     "id": "sj:85e39c78-3214-458c-8c40-cb7cf34d83a1",
     "company": "Persona AI",
     "title": "Humanoid Robotics Software Intern",
     "location": "Houston, TX; Pensacola, FL (Other)",
     "url": "https://jobs.ashbyhq.com/persona.ai/8a866ae6-613e-4d46-af2d-7dc13eb926bb/application?embed=true"
-  },
-  {
-    "id": "sj:ff4d41a0-0915-46b2-a488-12a97e51ea51",
-    "company": "CSAA Insurance Group",
-    "title": "Advanced Analysis Intern",
-    "location": "Phoenix, AZ (Other)",
-    "url": "https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Arizona---Home-Teleworkers/Advanced-Analysis-Intern_R8005-1"
   },
   {
     "id": "sj:60fd1301-4412-4891-b853-6eec26f242df",
@@ -1797,13 +1153,6 @@
     "title": "Safety Reporting & Benchmarking Intern",
     "location": "Foster City, CA (Other)",
     "url": "https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db/apply"
-  },
-  {
-    "id": "sj:9c92be34-fc24-4149-8e94-eea572329c07",
-    "company": "TikTok",
-    "title": "Software Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7705012688944810245"
   },
   {
     "id": "sj:4adacc63-a1b4-4e24-ab5d-71dd70cd760b",
@@ -1902,13 +1251,6 @@
     "title": "Human-Centered AI Research Intern - Human Language Models",
     "location": "Los Altos, CA (Other)",
     "url": "https://jobs.lever.co/tri/d4184c04-b963-489a-9a0b-91bc57d6267e/apply"
-  },
-  {
-    "id": "sj:34d5b977-2661-420f-8b7b-cd912b8eecb7",
-    "company": "TikTok",
-    "title": "Research Scientist Intern - Monetization Technology - Ads Core",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7703777085291415813"
   },
   {
     "id": "sj:e60dfb39-6279-46ca-9802-7328d053355a",
@@ -2084,20 +1426,6 @@
     "title": "Value Based Care Finance Intern",
     "location": "Louisville, KY (Other)",
     "url": "https://jobs.trilogyhs.com/jobs/213634?icims=1&lang=en-us"
-  },
-  {
-    "id": "sj:570083cf-94ad-40b3-ae98-cbb61d20eee7",
-    "company": "ParetoHealth",
-    "title": "Software Engineer Intern",
-    "location": "Philadelphia, PA (Other)",
-    "url": "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4726117006"
-  },
-  {
-    "id": "sj:b1d9f56a-e2f8-42b6-ac39-13079b471af8",
-    "company": "ParetoHealth",
-    "title": "Analytics Intern",
-    "location": "Philadelphia, PA (Other)",
-    "url": "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725326006"
   },
   {
     "id": "sj:51857daa-a08e-4fc3-b2a7-48385a53d13c",
@@ -2366,13 +1694,6 @@
     "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Emerging-Technology-Intern---Summer-2027_R9801"
   },
   {
-    "id": "sj:36f067d2-5ba6-440a-9dcf-1e2fd5f4ba50",
-    "company": "Great American Insurance Company",
-    "title": "Claims Lab Developer Intern",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Claims-Lab-Developer-Intern---Summer-2027_R9803"
-  },
-  {
     "id": "sj:d1904255-ff24-4a54-948f-1b66a6a7a370",
     "company": "Chatham Financial",
     "title": "Software Engineer Intern",
@@ -2413,27 +1734,6 @@
     "title": "Software Engineer Intern",
     "location": "Boston, MA (Other)",
     "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Software-Engineer-Intern--Summer-2027-_JR112943"
-  },
-  {
-    "id": "sj:c033b014-3543-4799-8be7-042be636bc14",
-    "company": "Booz Allen",
-    "title": "Summer Games Software Developer Intern",
-    "location": "Detroit, MI (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Detroit-MI/University---2027-Summer-Games-Software-Developer-Intern---Royal-Oaks--MI_R0252340"
-  },
-  {
-    "id": "sj:8ebd0a44-2e7c-4174-adf7-a6c4c147af85",
-    "company": "Booz Allen",
-    "title": "Software Developer Intern",
-    "location": "Lexington, MA (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Lexington-MA/University---2027-Summer-Games-Software-Developer-Intern---Lexington--MA_R0252274"
-  },
-  {
-    "id": "sj:21c18eb8-3afc-47cf-8cb6-7ee1838386b5",
-    "company": "Booz Allen",
-    "title": "Software Developer Intern",
-    "location": "Albuquerque, NM (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Albuquerque-NM/University---2027-Summer-Games-Software-Developer-Intern---Albuquerque--NM_R0252335"
   },
   {
     "id": "sj:b3b5266a-b857-4999-8c6f-daa45fa2c9e6",
@@ -2772,13 +2072,6 @@
     "url": "https://impulsespace.pinpointhq.com/en/postings/66981a77-8e79-4050-9818-4ed4209c5579?ats=pinpointhq"
   },
   {
-    "id": "sj:c6cf89af-fd3e-48e3-b886-b14efade21e6",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Recommendation Performance Efficiency",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7673636206961641781"
-  },
-  {
     "id": "sj:4cc3f124-5683-4993-b06a-196a262faaaa",
     "company": "Healthpeak Properties",
     "title": "Forward Deployed Software Engineer Intern",
@@ -3038,27 +2331,6 @@
     "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774"
   },
   {
-    "id": "sj:5b324f86-93db-4206-a6be-2406d36267e0",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Monetization Technology - Ads Core Global",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7687630614472149301"
-  },
-  {
-    "id": "sj:c86990e8-5906-48ea-8deb-30f4e1e7d069",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7694045969156426037"
-  },
-  {
-    "id": "sj:168a65f0-560f-4f1d-bdb8-105eaa141d0f",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7694044547207268661"
-  },
-  {
     "id": "sj:6ef197b4-1ae6-4a42-a81e-80e6283959fd",
     "company": "Lowe's",
     "title": "PRO Services Reporting Intern",
@@ -3253,13 +2525,6 @@
     "title": "Intern - Multiple Teams",
     "location": "Mountain View, CA (Other)",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556"
-  },
-  {
-    "id": "sj:4fda6f3c-c073-469a-90b9-cb1d79c5f369",
-    "company": "Pinterest",
-    "title": "Software Engineer Intern",
-    "location": "SF; Remote in USA (Other)",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838577"
   },
   {
     "id": "sj:35d12704-75f4-4a19-8d57-c70563db0263",
@@ -3465,20 +2730,6 @@
     "url": "https://greenheckgroup.wd5.myworkdayjobs.com/external/job/Schofield-WI/Application-Developer-Co-op_JR104721"
   },
   {
-    "id": "sj:10a6747a-1b41-4024-955f-6b38e46e5a4d",
-    "company": "Rockwell Automation",
-    "title": "AI Software Engineering Co-op - 6 months - 8 months",
-    "location": "Mayfield Heights, OH; Milwaukee, WI (Other)",
-    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Co-op--AI-Software-Engineering--6-8-months-_R26-6982"
-  },
-  {
-    "id": "sj:f9cecf37-3d67-4284-acf1-bce7d8f9994e",
-    "company": "Rockwell Automation",
-    "title": "AI Software Engineer Intern",
-    "location": "Mayfield Heights, OH; Milwaukee, WI (Other)",
-    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Intern--AI-Software-Engineering--June-August-2027-_R26-6980"
-  },
-  {
     "id": "sj:2f66f3c8-4ff6-4ae9-a40e-ab8552e65340",
     "company": "Motorola",
     "title": "Software Engineer Intern - Summer 2027",
@@ -3491,20 +2742,6 @@
     "title": "Software Engineering Intern",
     "location": "Newport Beach, CA (Other)",
     "url": "https://pacificlife.wd1.myworkdayjobs.com/en-US/PacificLifeCareers/job/Newport-Beach-CA-700/Summer-2027-Software-Engineering-Internship_R17826"
-  },
-  {
-    "id": "sj:ba129f03-7efb-479d-b7d3-24cd6f2bff90",
-    "company": "Rockwell Automation",
-    "title": "AI Software Engineering Co-op - 6 months - 8 months",
-    "location": "Mayfield Heights, OH; Milwaukee, WI (Other)",
-    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Co-op--AI-Software-Engineering--6-8-months-_R26-6982-1"
-  },
-  {
-    "id": "sj:b5399343-6879-4858-98ed-d087567c8913",
-    "company": "Rockwell Automation",
-    "title": "AI Software Engineer Intern",
-    "location": "Mayfield Heights, OH; Milwaukee, WI (Other)",
-    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Intern--AI-Software-Engineering--June-August-2027-_R26-6980-1"
   },
   {
     "id": "sj:a27b01fe-9ba5-4ec8-894b-61cfd1f1fdf6",
@@ -3603,13 +2840,6 @@
     "title": "Software Engineer Intern - Simulation Evaluation ML Model",
     "location": "Mountain View, CA (Other)",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8221795"
-  },
-  {
-    "id": "sj:6747a804-3d64-4369-a51e-9309bb720e0c",
-    "company": "Epic Games",
-    "title": "Engine Programmer Intern",
-    "location": "Cary, NC (Other)",
-    "url": "https://epicgames.com/careers/jobs/6202659004?gh_jid=6202659004"
   },
   {
     "id": "sj:5a7c2b4d-1df9-478c-b742-c98a38d125ee",
@@ -3799,13 +3029,6 @@
     "title": "Information Technology Software Development Intern",
     "location": "Baltimore, MD (Other)",
     "url": "https://jobs.constellationenergy.com/jobs/138708?icims=1"
-  },
-  {
-    "id": "sj:eb4588fd-1b28-4f95-b27c-2742b4ca906e",
-    "company": "ibotta",
-    "title": "Software Engineer Intern",
-    "location": "Denver, CO (Other)",
-    "url": "https://jobs.ashbyhq.com/ibotta/3130669e-16aa-4f63-834d-b83571c8d269/application?embed=true"
   },
   {
     "id": "sj:2e3471cf-662d-486a-853c-85c6a9936243",
@@ -4186,27 +3409,6 @@
     "url": "https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Energy-Intern--T047-_JR100217"
   },
   {
-    "id": "sj:c067fe94-7764-4b4b-b95a-74df217fe320",
-    "company": "Booz Allen",
-    "title": "Software Developer Intern",
-    "location": "Huntsville, AL (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---2027-Summer-Games-Software-Developer-Intern---Huntsville--AL_R0248394"
-  },
-  {
-    "id": "sj:a6206b6e-60eb-4a46-b839-118d12bfeb6a",
-    "company": "Booz Allen",
-    "title": "Software Developer Intern - University",
-    "location": "Honolulu, HI (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University---2027-Summer-Games-Software-Developer-Intern---Honolulu--HI_R0248393"
-  },
-  {
-    "id": "sj:f5f6acb8-6462-4878-a7a4-60a67c219943",
-    "company": "Booz Allen",
-    "title": "Software Developer Intern - University",
-    "location": "Annapolis Junction, MD (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/University---2027-Summer-Games-Software-Developer-Intern---Annapolis-Junction--MD_R0248403"
-  },
-  {
     "id": "sj:df045001-6540-4f6a-989a-92d2042973dd",
     "company": "Newrez",
     "title": "Software Developer Intern",
@@ -4312,34 +3514,6 @@
     "url": "https://www.zipline.com/open-roles?gh_jid=7980866003"
   },
   {
-    "id": "sj:c36ab777-30bb-4843-9f8e-eb51269d6083",
-    "company": "Booz Allen",
-    "title": "Software Developer Intern - University - 2027 Summer Games",
-    "location": "Colorado Springs, CO (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Colorado-Springs-CO/University--2027-Summer-Games-Software-Developer-Intern_R0248130"
-  },
-  {
-    "id": "sj:c7d3b494-6183-4201-ae92-c7ddbae1ae27",
-    "company": "Booz Allen",
-    "title": "Software Developer Intern - Summer Games",
-    "location": "Rome, NY (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/University--2027-Summer-Games-Software-Developer-Intern_R0248141"
-  },
-  {
-    "id": "sj:1253e2b5-8a22-4c0e-bcd9-e44d32ecfc90",
-    "company": "Booz Allen",
-    "title": "Software Developer Intern - University",
-    "location": "Charleston, SC (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Charleston-SC/University---2027-Summer-Games-Software-Developer-Intern_R0248134"
-  },
-  {
-    "id": "sj:0b789ff7-5e0b-41ba-98b2-35370afdd223",
-    "company": "Booz Allen",
-    "title": "Software Developer Intern - University",
-    "location": "Atlanta, GA (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Atlanta-GA/University---2027-Summer-Games-Software-Developer-Intern---Atlanta--GA_R0248138"
-  },
-  {
     "id": "sj:445f9e1d-29ba-4695-b3b0-60111cfbd03b",
     "company": "TELUS Digital",
     "title": "Software Engineer Intern - US - Summer 2027",
@@ -4359,13 +3533,6 @@
     "title": "Software Developer Intern - Summer 2027",
     "location": "Lansing, MI (Other)",
     "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Software-Developer-Internship_R_2121"
-  },
-  {
-    "id": "sj:841e2cd6-9fb6-4ffd-adb4-671a6b81ade2",
-    "company": "Booz Allen",
-    "title": "Software Developer Intern - Summer Games",
-    "location": "San Diego, CA (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/University---2027-Summer-Games-Software-Developer-Intern---San-Diego--CA_R0248038"
   },
   {
     "id": "sj:76570b32-69dc-4557-ad0d-dfd2480f1605",
@@ -4438,13 +3605,6 @@
     "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Oshkosh-WI/Mercury-Marine--Software-Validation-Intern_JR-051160"
   },
   {
-    "id": "sj:b9776d83-bf68-42d9-88e2-4ebdd4ffda09",
-    "company": "TikTok",
-    "title": "Software Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7676276048527214901"
-  },
-  {
     "id": "sj:52280fbc-05cd-4714-a6fa-72ff9c3d0f9f",
     "company": "Auto-Owners Insurance",
     "title": "Predictive Modeler Intern - Summer 2027",
@@ -4457,48 +3617,6 @@
     "title": "Project Engineer Intern - Summer 2027",
     "location": "Bellevue, WA (Other)",
     "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050023-2"
-  },
-  {
-    "id": "sj:a908b011-3049-4c5c-831e-b0a4e17ddebf",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7675847556668295429"
-  },
-  {
-    "id": "sj:f9783cfd-0933-41da-8102-1c15ae7d9c3c",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Recommendation Infra - Performance Efficiency",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7675159726676101381"
-  },
-  {
-    "id": "sj:dcab0a63-0790-4990-ad6c-517c42b6436b",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7672926068681951493"
-  },
-  {
-    "id": "sj:7a6d014a-e6ad-4587-8acf-9acfe710342d",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7672930401597671733"
-  },
-  {
-    "id": "sj:c2b2c451-d750-4afe-a76b-18cec45fff86",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - TikTok Search Architecture",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7675517686256863541"
-  },
-  {
-    "id": "sj:af0078da-4418-4e04-afb5-17ec87e8381a",
-    "company": "TikTok",
-    "title": "Machine Learning MLOps Intern - Global Site Reliability Engineering",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7670875283026053381"
   },
   {
     "id": "sj:a0cb4ae7-f3b0-46e6-837b-2e442908bf9b",
@@ -4613,13 +3731,6 @@
     "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921"
   },
   {
-    "id": "sj:5cd02bbb-4f1e-49d8-a75c-44f5f6e2e968",
-    "company": "TikTok",
-    "title": "Frontend Engineer Intern - Ads Interface",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7671211313289398581"
-  },
-  {
     "id": "sj:768f4b89-5b54-45bb-9e39-72e0b86c8110",
     "company": "ByteDance",
     "title": "Machine Learning Research Scientist Intern - Seed AI for Science - Atomistic AI",
@@ -4639,20 +3750,6 @@
     "title": "Network Software Engineer Intern - Network Observation",
     "location": "San Jose, CA (Other)",
     "url": "https://jobs.bytedance.com/en/position/7670772641439041797/detail"
-  },
-  {
-    "id": "sj:fa4acb7b-e2c6-4b0a-8f93-4d09b537db1b",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Foundation Platform",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7670281449668905269"
-  },
-  {
-    "id": "sj:0673c550-4c1f-4d6c-b03d-e2185d8183b0",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Media Engine",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7670295535077427509"
   },
   {
     "id": "sj:6f26ea4e-9081-475e-a1fa-ab0a978643f5",
@@ -4676,41 +3773,6 @@
     "url": "https://jobs.bytedance.com/en/position/7670354800621603125/detail"
   },
   {
-    "id": "sj:633fde2a-eea3-462a-91b6-f0c8025fba8d",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Search",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7668396597746862341"
-  },
-  {
-    "id": "sj:ec44a0f2-7cf0-4dd9-84b2-cdc746efb42e",
-    "company": "TikTok",
-    "title": "Backend Software Engineer Intern - Creation Platform",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7670289874020993285"
-  },
-  {
-    "id": "sj:6c0be2d1-eac9-429a-b900-df719577d679",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Commerce Ads - Summer 2027",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7669711968043092229"
-  },
-  {
-    "id": "sj:6454b1b2-6daf-4a13-9e9f-47209a333d39",
-    "company": "TikTok",
-    "title": "Backend Software Engineer Intern - LIVE Foundation Governance Engineering",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667935150530840837"
-  },
-  {
-    "id": "sj:e6fd79b5-22a9-40cb-a2a0-896d01ebf44b",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Lead Ads",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7669707492914727221"
-  },
-  {
     "id": "sj:722bb14f-670f-48c9-8320-e07db2eff930",
     "company": "TikTok",
     "title": "Software Engineer Intern",
@@ -4718,46 +3780,11 @@
     "url": "https://lifeattiktok.com/search/7669712589169117445"
   },
   {
-    "id": "sj:f3e5daf4-604e-43d1-9fbc-8dc1c33b4ec5",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Performance Monetization",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7669693205558561077"
-  },
-  {
-    "id": "sj:b11dddb4-7bc4-4864-8ee8-ab5d5bb12c9a",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - App Ads and Gaming",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7669709472078170373"
-  },
-  {
-    "id": "sj:fb88f1c3-967a-419b-8ac4-535d941480ac",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Search Ads",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7669698648817305909"
-  },
-  {
-    "id": "sj:dde435d3-0494-49e6-bba7-811e7131b9be",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Intelligent Creation-Camera",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668862422178318597"
-  },
-  {
     "id": "sj:708992c3-129c-4bbd-9c10-a0ae59f29fd2",
     "company": "TikTok",
     "title": "Machine Learning Engineer Intern - Performance Monetization",
     "location": "San Jose, CA (Other)",
     "url": "https://lifeattiktok.com/search/7669693163422845237"
-  },
-  {
-    "id": "sj:5182ae3f-a0b7-4e07-80fd-25a69767ee5d",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Transaction Platform",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7669943120351906053"
   },
   {
     "id": "sj:14e4b536-7764-4b98-b518-83d0feea8ec0",
@@ -4788,39 +3815,11 @@
     "url": "https://lifeattiktok.com/search/7668379675467761925"
   },
   {
-    "id": "sj:4ef18c97-61e7-45fb-96b5-55d9163a1786",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Effects Performance",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668725183121000757"
-  },
-  {
-    "id": "sj:44dacd86-f76d-414d-9cb5-9dd6a0211b2d",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Ads Signal & Measurement",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7669700361976809733"
-  },
-  {
-    "id": "sj:20754e5e-e165-40e6-b859-c1dca81f7bdf",
-    "company": "TikTok",
-    "title": "Machine Learning Infrastructure Engineer Intern - Ads Infrastructure",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668881813744191749"
-  },
-  {
     "id": "sj:6fa46b99-9c48-44b2-8d38-e17ef2651837",
     "company": "TikTok",
     "title": "Software Engineer Intern - Ads Interface",
     "location": "San Jose, CA (Other)",
     "url": "https://lifeattiktok.com/search/7669705785962727733"
-  },
-  {
-    "id": "sj:1b288e59-0885-4ce7-bd60-b7cdda93c8bc",
-    "company": "TikTok",
-    "title": "Software Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668921505254410549"
   },
   {
     "id": "sj:cef354bd-2b12-4392-972a-2a70f24ca3c6",
@@ -4877,188 +3876,6 @@
     "title": "Software Engineer Intern",
     "location": "Seattle, WA (Other)",
     "url": "https://jobs.bytedance.com/en/position/7668373268886161669/detail"
-  },
-  {
-    "id": "sj:1fb1e49e-1a9d-40ea-9146-1df231b49971",
-    "company": "TikTok",
-    "title": "Software Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7662700594251958581"
-  },
-  {
-    "id": "sj:aa8461e0-479c-42e8-b21c-4489e4881002",
-    "company": "TikTok",
-    "title": "Research Scientist Intern - Trust and Safety",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7662672903447988485"
-  },
-  {
-    "id": "sj:ff726677-73d4-416f-9342-25617fee706e",
-    "company": "TikTok",
-    "title": "Research Scientist Intern - Foundations & Intelligence Service",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7662677746436524293"
-  },
-  {
-    "id": "sj:32e32073-854a-4b16-8adf-f981a6901e09",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Recommendation",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7662653087863081221"
-  },
-  {
-    "id": "sj:c61645da-785b-4921-a413-a019a2fd8b4e",
-    "company": "TikTok",
-    "title": "Machine Learning Scientist Intern - Recommendation",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7662657855099357493"
-  },
-  {
-    "id": "sj:3a5ca7be-fe69-4dc6-90df-9bdae4a796cc",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Trust and Safety",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7662672554084059445"
-  },
-  {
-    "id": "sj:69040dc4-2a49-4a97-8a41-75f8926c7b5a",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667338938890930437"
-  },
-  {
-    "id": "sj:55417269-0302-4607-96a4-1ed2b420ba05",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Trust and Safety Engineering",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7662684280234232117"
-  },
-  {
-    "id": "sj:1c50abfc-6825-4aa2-8dff-f244f74c75bf",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Search Quality",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7665475460339665157"
-  },
-  {
-    "id": "sj:f5390082-331a-4384-ba8f-6385c2291080",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern - Basic Ranking",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667339583362025781"
-  },
-  {
-    "id": "sj:583da786-a806-4182-a9ea-6299307644ac",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667350291952765237"
-  },
-  {
-    "id": "sj:9b049391-06b9-426f-8b33-6c1b1de9fca8",
-    "company": "TikTok",
-    "title": "Machine Learning Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667346576033777925"
-  },
-  {
-    "id": "sj:1f8cd2ed-d3dd-41e6-b73e-dd4305de1590",
-    "company": "TikTok",
-    "title": "Backend Software Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667933335084124469"
-  },
-  {
-    "id": "sj:f1a4558f-cc89-48e1-8df1-49420374b44d",
-    "company": "TikTok",
-    "title": "Backend Software Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667934635573692725"
-  },
-  {
-    "id": "sj:df848f9e-ca3e-4ea9-ac5c-e1e9596730ba",
-    "company": "TikTok",
-    "title": "Machine Learning Scientist Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667934169444485429"
-  },
-  {
-    "id": "sj:b810a416-7ff9-4dd2-9bee-5b5b5ca5e317",
-    "company": "TikTok",
-    "title": "Frontend Engineer Intern - Open Platform",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667935739300792629"
-  },
-  {
-    "id": "sj:092fac4b-3753-4d79-b797-cb3aac771420",
-    "company": "TikTok",
-    "title": "Backend Software Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667935739300317493"
-  },
-  {
-    "id": "sj:0311ac29-d2ee-4cf9-ae1e-28a3abdb428c",
-    "company": "TikTok",
-    "title": "Research Scientist Intern - Neural Graphics and World Models",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7667935738840090933"
-  },
-  {
-    "id": "sj:8f05dd2f-befa-4ddd-8488-134b03cc716d",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Agentic Creation-Effect Platform",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668445566565321013"
-  },
-  {
-    "id": "sj:53d06972-e847-4ab6-baf8-27f2642beba6",
-    "company": "TikTok",
-    "title": "Software Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668581636242016565"
-  },
-  {
-    "id": "sj:07a9c26b-bccd-44eb-8314-fee1a7513235",
-    "company": "TikTok",
-    "title": "Software Engineer Intern - Ads Measurement Signal and Privacy",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668582031916435717"
-  },
-  {
-    "id": "sj:53a8204a-f36a-48a4-acc6-87134c891a73",
-    "company": "TikTok",
-    "title": "Software Engineer Intern",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7668582086899763461"
-  },
-  {
-    "id": "sj:21843187-b30d-4873-8247-27a9a3d7b05d",
-    "company": "TikTok",
-    "title": "Frontend Software Engineer Intern - Ads Measurement Signal and Privacy",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668584161852229893"
-  },
-  {
-    "id": "sj:91782cd8-b605-4363-a260-dc99dd6c6413",
-    "company": "TikTok",
-    "title": "Software Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668675500744837381"
-  },
-  {
-    "id": "sj:d7b543a2-bef9-431a-a9cb-81bf06aa067b",
-    "company": "TikTok",
-    "title": "Generative AI Researcher Intern - Intelligent Creation-Vision and Graphics",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7668183035989281029"
-  },
-  {
-    "id": "sj:ddf32c68-191e-4c33-a7b3-7b2db5f7e5a1",
-    "company": "TikTok",
-    "title": "Research Scientist Intern - Recommendation",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7662661203281447221"
   },
   {
     "id": "sj:86e907c2-6aef-4071-ae6c-20a9c6b7306c",
@@ -5124,13 +3941,6 @@
     "url": "https://job-boards.greenhouse.io/quantiq/jobs/4287936009"
   },
   {
-    "id": "sj:959910b0-58e2-40fa-be1a-bb91cbb1a2e9",
-    "company": "TikTok",
-    "title": "Applied Scientist Intern - Multiple Teams",
-    "location": "Seattle, WA (Other)",
-    "url": "https://lifeattiktok.com/search/7633668456744503557"
-  },
-  {
     "id": "sj:c1623229-faaa-4f1d-bdd8-fc0b46bc74a0",
     "company": "Anduril",
     "title": "Software Engineer Intern",
@@ -5150,27 +3960,6 @@
     "title": "Student Researcher Intern",
     "location": "Seattle, WA (Other)",
     "url": "https://jobs.bytedance.com/en/position/7623552947364317445/detail"
-  },
-  {
-    "id": "sj:810e50c9-00ba-458d-bdb0-89ae72adc9f9",
-    "company": "TikTok",
-    "title": "Research Scientist Intern - Nextgen LLM",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7633668061979543813"
-  },
-  {
-    "id": "sj:03b14945-e476-4afb-92ea-e05ca0993e9a",
-    "company": "TikTok",
-    "title": "Applied Scientist Intern - Multiple Teams",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7633670871815670069"
-  },
-  {
-    "id": "sj:0774f31a-26bd-433d-bc51-3d4bbb820b0d",
-    "company": "TikTok",
-    "title": "Research Scientist Intern - TikTok Search / Generative AI - LLM",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7629250876813642037"
   },
   {
     "id": "sj:a713c0fc-8fe6-4def-ab15-d55db5742ac4",
@@ -5332,6 +4121,13 @@
     "title": "Software Engineer Intern - Robotics - Lab Automation",
     "location": "South SF (Other)",
     "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Software-Engineer--Robotics----Lab-Automation_202611-129832"
+  },
+  {
+    "id": "sj:11944d5e-3511-4bc4-aaa8-6fb9baeb6f1f",
+    "company": "Cell Signaling Technology",
+    "title": "Automation Intern",
+    "location": "Danvers, MA; Beverly, MA (Other)",
+    "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731465006"
   },
   {
     "id": "sj:7e72d2cd-9045-4a9f-951e-e816064fd1cd",
