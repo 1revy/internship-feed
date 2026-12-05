@@ -1120,6 +1120,13 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:c877731f-88a4-44d1-85b7-eab9d5e72212",
+    "company": "TerraPower",
+    "title": "Operations Technical Data Intern",
+    "location": "Everett, WA (Other)",
+    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009"
+  },
+  {
     "id": "sj:5b5c0a7b-0ccc-4995-b825-529ecad4e2f1",
     "company": "TikTok",
     "title": "Product Operations Project Intern - Search Model Data",
@@ -1216,6 +1223,13 @@
     "title": "Software Engineering AI & Data Intelligence Intern",
     "location": "Bellevue, WA (Other)",
     "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364"
+  },
+  {
+    "id": "sj:1ef13ad3-5d4b-4911-8d51-49546d1b1efa",
+    "company": "Applied Materials",
+    "title": "Product Line Management Intern",
+    "location": "Santa Clara, CA (Other)",
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872"
   },
   {
     "id": "sj:72a4a02d-2420-406e-a13b-ca4f937fa528",
@@ -2373,13 +2387,6 @@
     "url": "https://jobs.constellationenergy.com/jobs/140400?icims=1&lang=en-us"
   },
   {
-    "id": "sj:429206eb-1f40-45d7-b889-7f15adca52b5",
-    "company": "Applied Materials",
-    "title": "Data Scientist Intern",
-    "location": "Austin, TX (Other)",
-    "url": "https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Summer-2027-Data-Scientist-Intern--Bachelor-s--Austin--TX-_R2627409"
-  },
-  {
     "id": "sj:01d6a7ab-cfb5-4eec-8014-19bba35efccb",
     "company": "Great American Insurance Company",
     "title": "Cloud Data Platform Intern",
@@ -3491,12 +3498,5 @@
     "title": "GPU/AI Application System Software Engineer Intern - System Technologies and Engineering",
     "location": "San Jose, CA (Other)",
     "url": "https://jobs.bytedance.com/en/position/7668464504736876853/detail"
-  },
-  {
-    "id": "sj:7a3479e6-fa2c-40d9-b917-c42922bfeaf1",
-    "company": "ByteDance",
-    "title": "Software Engineer Intern - Distributed NoSQL Database Systems",
-    "location": "San Jose, CA (Other)",
-    "url": "https://jobs.bytedance.com/en/position/7668374190764050741/detail"
   }
 ]
