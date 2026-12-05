@@ -1,5 +1,12 @@
 [
   {
+    "id": "sj:7a3479e6-fa2c-40d9-b917-c42922bfeaf1",
+    "company": "ByteDance",
+    "title": "Software Engineer Intern - Distributed NoSQL Database Systems",
+    "location": "San Jose, CA (Other)",
+    "url": "https://jobs.bytedance.com/en/position/7668374190764050741/detail"
+  },
+  {
     "id": "sj:f4b6208a-2701-4f97-bf10-b54704e67c32",
     "company": "Appian",
     "title": "Product Manager Intern",
@@ -40,6 +47,20 @@
     "title": "System Software Engineering Intern, GPU - 2027",
     "location": "2 Locations (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334"
+  },
+  {
+    "id": "sj:f19abac7-34db-421e-bbfb-6b4bf288fca8",
+    "company": "Starfish Space",
+    "title": "Software Engineer Intern",
+    "location": "Tukwila, WA (Other)",
+    "url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true"
+  },
+  {
+    "id": "sj:bc6d749e-26aa-45ee-8c96-5b92e6a1846b",
+    "company": "Preference Model",
+    "title": "Research Fellow - Alignment & Safety",
+    "location": "SF (Other)",
+    "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true"
   },
   {
     "id": "sj:c9d27c80-dd80-4ceb-9270-c5a733dfbfeb",
@@ -950,13 +971,6 @@
     "title": "Autonomy Intern - Autonomy - Path Planning",
     "location": "Palo Alto, CA (Other)",
     "url": "https://jobs.lever.co/pivotal/092eb283-16ac-4f68-a6e9-b6a0a9564067/apply"
-  },
-  {
-    "id": "sj:62a276ae-a9d7-4971-91d6-af6673585530",
-    "company": "Waymo",
-    "title": "Agentic AI Intern",
-    "location": "Mountain View, CA (Other)",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8401116"
   },
   {
     "id": "sj:607497f0-972c-423b-b3f6-8b9572402c4a",
@@ -2520,13 +2534,6 @@
     "url": "https://careers.itw.com/global/en/job/JR10491"
   },
   {
-    "id": "sj:c8f21f2d-6090-47e0-9b3c-d232b71af4e6",
-    "company": "Waymo",
-    "title": "Perception Intern - Robotics",
-    "location": "Mountain View, CA (Other)",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8227633"
-  },
-  {
     "id": "sj:a6a5ed46-6265-445b-abcd-f0a3316ee4ec",
     "company": "Waymo",
     "title": "Research Intern - Perception Foundation Models",
@@ -2861,13 +2868,6 @@
     "title": "GIS Intern",
     "location": "Seattle, WA; Houston, TX; Lakewood, CO; Raleigh, NC; Chicago, IL; Phoenix, AZ (Other)",
     "url": "https://careers.trccompanies.com/jobs/26961?icims=1"
-  },
-  {
-    "id": "sj:f8aa999f-66d3-4ae6-b0bf-286944064197",
-    "company": "Greenheck Group",
-    "title": "Application Developer Co-op",
-    "location": "Schofield, WI (Other)",
-    "url": "https://greenheckgroup.wd5.myworkdayjobs.com/external/job/Schofield-WI/Application-Developer-Co-op_JR104721"
   },
   {
     "id": "sj:2f66f3c8-4ff6-4ae9-a40e-ab8552e65340",
@@ -3225,13 +3225,6 @@
     "title": "Software Engineer Intern",
     "location": "Philadelphia, PA (Other)",
     "url": "https://job-boards.greenhouse.io/perpay/jobs/4076988007"
-  },
-  {
-    "id": "sj:a9bfa56a-2b9d-4f54-922b-5a88a03a6af6",
-    "company": "National Information Solutions Cooperative",
-    "title": "Database Conversion Programming Intern",
-    "location": "Lake St Louis, MO (Other)",
-    "url": "https://job-boards.greenhouse.io/testnisc/jobs/8191885"
   },
   {
     "id": "sj:36ded0a7-bb49-4395-ad3a-32a1fa86b8b2",
