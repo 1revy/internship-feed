@@ -1,5 +1,12 @@
 [
   {
+    "id": "sj:34fa4813-bc92-4deb-8987-cf33bc625246",
+    "company": "ByteDance",
+    "title": "GPU/AI Application System Software Engineer Intern - System Technologies and Engineering",
+    "location": "San Jose, CA (Other)",
+    "url": "https://jobs.bytedance.com/en/position/7668464504736876853/detail"
+  },
+  {
     "id": "sj:7a3479e6-fa2c-40d9-b917-c42922bfeaf1",
     "company": "ByteDance",
     "title": "Software Engineer Intern - Distributed NoSQL Database Systems",
@@ -189,6 +196,13 @@
     "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169"
   },
   {
+    "id": "sj:d3e4e5ce-da04-4b63-8271-001ce4b0123c",
+    "company": "Roche",
+    "title": "Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution",
+    "location": "Santa Clara, CA (Other)",
+    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666"
+  },
+  {
     "id": "sj:ffe8ec63-4d83-4263-bed1-c73d1eaf56c3",
     "company": "Synopsys",
     "title": "Research and Development Intern",
@@ -201,6 +215,13 @@
     "title": "Software Engineer Intern",
     "location": "Atlanta, GA (Other)",
     "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply"
+  },
+  {
+    "id": "sj:04c53469-2eb9-4dfa-9c39-559e2833adfd",
+    "company": "Tactile Medical",
+    "title": "Payer Relations Intern",
+    "location": "Minneapolis, MN (Other)",
+    "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009"
   },
   {
     "id": "sj:cc8cd3c9-85fc-446e-bdce-945de6ee24c5",
@@ -334,13 +355,6 @@
     "title": "Technology Intern",
     "location": "Buffalo, NY (Other)",
     "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627"
-  },
-  {
-    "id": "sj:e4d5b49b-34d0-46d7-9e4a-94eef0443516",
-    "company": "Northrop Grumman",
-    "title": "Software Engineer Intern",
-    "location": "Chandler, AZ (Other)",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1"
   },
   {
     "id": "sj:e850a99d-7f37-46b4-b5ee-f9b8a7a2f4d4",
