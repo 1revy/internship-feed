@@ -1,5 +1,187 @@
 [
   {
+    "id": "sj:f4b6208a-2701-4f97-bf10-b54704e67c32",
+    "company": "Appian",
+    "title": "Product Manager Intern",
+    "location": "McLean, VA (Other)",
+    "url": "https://job-boards.greenhouse.io/appian/jobs/8041243"
+  },
+  {
+    "id": "sj:04c61af9-3fff-42ea-b8cb-7e2f17ca3778",
+    "company": "Marmon Holdings",
+    "title": "Data Engineering Intern Co-op",
+    "location": "Milwaukee, WI (Other)",
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Milwaukee-WI/Data-Engineering-Intern-OR-Student-Co-Op_JR0000037453-1"
+  },
+  {
+    "id": "wd:nvidia:/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538",
+    "company": "nvidia",
+    "title": "Silicon Software Engineer - System and AI (RDSS Intern)",
+    "location": "2 Locations (Other)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538"
+  },
+  {
+    "id": "wd:nvidia:/job/US-CA-Santa-Clara/Product-Design-Intern--AI-Infrastructure---Summer-2027_JR2025784",
+    "company": "nvidia",
+    "title": "Product Design Intern, AI Infrastructure - Summer 2027",
+    "location": "2 Locations (Other)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Design-Intern--AI-Infrastructure---Summer-2027_JR2025784"
+  },
+  {
+    "id": "wd:nvidia:/job/Germany-Munich/Data-Processing-Developer-Technology-Intern---2027_JR2024708",
+    "company": "nvidia",
+    "title": "Data Processing Developer Technology Intern - 2027",
+    "location": "6 Locations (Other)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Munich/Data-Processing-Developer-Technology-Intern---2027_JR2024708"
+  },
+  {
+    "id": "wd:nvidia:/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334",
+    "company": "nvidia",
+    "title": "System Software Engineering Intern, GPU - 2027",
+    "location": "2 Locations (Other)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334"
+  },
+  {
+    "id": "sj:c9d27c80-dd80-4ceb-9270-c5a733dfbfeb",
+    "company": "McKinstry",
+    "title": "AI Software Development Intern",
+    "location": "Seattle, WA (Other)",
+    "url": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false"
+  },
+  {
+    "id": "sj:50d57005-a641-4086-83a9-eb863993571d",
+    "company": "McKinstry",
+    "title": "AI Intern",
+    "location": "Seattle, WA (Other)",
+    "url": "https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false"
+  },
+  {
+    "id": "sj:718f24a3-ca6d-488a-b40a-15dfb8673aae",
+    "company": "Tactile Medical",
+    "title": "Salesforce Software Engineer Intern",
+    "location": "Minneapolis, MN (Other)",
+    "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009"
+  },
+  {
+    "id": "sj:b3ddfe2a-6c3c-4af3-a41f-84b7188f6f29",
+    "company": "TerraPower",
+    "title": "AI Developer Intern - Finance",
+    "location": "Bellevue, WA (Other)",
+    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"
+  },
+  {
+    "id": "sj:d97fdebd-ff83-49bc-be7c-ef097c4ef136",
+    "company": "Johns Hopkins Applied Physics Laboratory",
+    "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
+    "location": "Laurel, MD (Other)",
+    "url": "https://careers.jhuapl.edu/jobs/61308?icims=1&lang=en-us"
+  },
+  {
+    "id": "sj:3dae7c70-da42-46cf-b5cd-6111792c080c",
+    "company": "Integration Innovation (i3)",
+    "title": "Software Engineering Intern",
+    "location": "Huntsville, AL (Other)",
+    "url": "https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us"
+  },
+  {
+    "id": "sj:1e4feefc-c4b1-43be-9809-42cd9459bded",
+    "company": "Synopsys",
+    "title": "Software Engineering Intern - Year in Industry",
+    "location": "Horsham, UK (Other)",
+    "url": "https://synopsys.avature.net/careers/JobDetail/19805"
+  },
+  {
+    "id": "sj:11dd9b32-ae9e-460c-958f-69deff33ee49",
+    "company": "Tesla",
+    "title": "Software Engineer Intern - Robotaxi",
+    "location": "Austin, TX (Other)",
+    "url": "https://www.tesla.com/careers/search/job/291830"
+  },
+  {
+    "id": "sj:e5cc359d-79a3-484b-9f12-003d6f474ad2",
+    "company": "Keysight Technologies",
+    "title": "Machine Learning Engineer Intern",
+    "location": "Santa Rosa, CA (Other)",
+    "url": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us"
+  },
+  {
+    "id": "sj:af7624cf-35ed-44fc-b5b9-2612e3321a9a",
+    "company": "Johnson & Johnson",
+    "title": "AI/ML Intern",
+    "location": "Maidenhead, UK (Other)",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002"
+  },
+  {
+    "id": "sj:3a297c8c-4390-4acd-a606-b59faee647c9",
+    "company": "Abbott",
+    "title": "Commercial Excellence Intern - Ani",
+    "location": "Maidenhead, UK (Other)",
+    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Commercial-Excellence-Internship--ANI-_31169174"
+  },
+  {
+    "id": "sj:6b40d21a-c1fb-40c7-867b-c093208634df",
+    "company": "US Foods",
+    "title": "Application Developer Intern",
+    "location": "Rosemont, IL (Other)",
+    "url": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447"
+  },
+  {
+    "id": "sj:4d5e8fe5-0c60-403c-9925-d819eab7129b",
+    "company": "Draper",
+    "title": "Machine Intelligence Intern",
+    "location": "Cambridge, MA; Remote in USA (Other)",
+    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212"
+  },
+  {
+    "id": "sj:693a5e35-7838-4182-8279-b68c6b1d4762",
+    "company": "NCR Voyix",
+    "title": "Software Engineer Intern",
+    "location": "Atlanta, GA (Other)",
+    "url": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3"
+  },
+  {
+    "id": "sj:4abe913c-5aad-4235-8bd4-15ae51ff9496",
+    "company": "University Corporation for Atmospheric Research",
+    "title": "Student Intern",
+    "location": "Remote in USA; Boulder, CO (Other)",
+    "url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1"
+  },
+  {
+    "id": "sj:f43aa93b-60a2-4c8c-b8f9-498eaf454462",
+    "company": "General Motors",
+    "title": "AI Acceleration Engineering Intern",
+    "location": "Warren, MI (Other)",
+    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048"
+  },
+  {
+    "id": "sj:000a3aae-8aed-4224-9d84-d8e642e92b34",
+    "company": "Crane Co.",
+    "title": "Software Engineer Intern",
+    "location": "Lynnwood, WA (Other)",
+    "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036"
+  },
+  {
+    "id": "sj:68e52937-1caf-43ac-914a-cb537094b82a",
+    "company": "T-Mobile",
+    "title": "Software Engineer Intern",
+    "location": "Atlanta, GA (Other)",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169"
+  },
+  {
+    "id": "sj:ffe8ec63-4d83-4263-bed1-c73d1eaf56c3",
+    "company": "Synopsys",
+    "title": "Research and Development Intern",
+    "location": "Marlborough, MA (Other)",
+    "url": "https://synopsys.avature.net/careers/JobDetail/19962"
+  },
+  {
+    "id": "sj:e1413004-a2f7-419b-a867-841a5275d405",
+    "company": "Sonatype",
+    "title": "Software Engineer Intern",
+    "location": "Atlanta, GA (Other)",
+    "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply"
+  },
+  {
     "id": "sj:cc8cd3c9-85fc-446e-bdce-945de6ee24c5",
     "company": "GoFundMe",
     "title": "Software Engineer Intern",
@@ -26,13 +208,6 @@
     "title": "Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing",
     "location": "Holtsville, NY (Other)",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933"
-  },
-  {
-    "id": "sj:56078e96-cea7-4dc4-a285-c79e13e91786",
-    "company": "GE Appliances",
-    "title": "AI Lab Co-op: Synthetic Crowds & AI for Insights",
-    "location": "Louisville, KY (Other)",
-    "url": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/AI-Lab-Co-op-Synthetic-Crowds---AI-for-Insights_REQ-27474"
   },
   {
     "id": "sj:cd1367e5-3901-4191-a371-333c94139364",
@@ -3052,32 +3227,11 @@
     "url": "https://job-boards.greenhouse.io/perpay/jobs/4076988007"
   },
   {
-    "id": "sj:18f5abd9-952b-44fb-9486-05eb2fbf3ff7",
-    "company": "National Information Solutions Cooperative",
-    "title": "Database Conversion Programming Intern",
-    "location": "Mandan, ND (Other)",
-    "url": "https://job-boards.greenhouse.io/testnisc/jobs/8191898"
-  },
-  {
-    "id": "sj:5c09b44a-a348-477f-927a-d9a8aabe0645",
-    "company": "National Information Solutions Cooperative",
-    "title": "Database Conversion Programming Intern",
-    "location": "Lake St Louis, MO; Mandan, ND (Other)",
-    "url": "https://job-boards.greenhouse.io/nisc/jobs/8094408"
-  },
-  {
     "id": "sj:a9bfa56a-2b9d-4f54-922b-5a88a03a6af6",
     "company": "National Information Solutions Cooperative",
     "title": "Database Conversion Programming Intern",
     "location": "Lake St Louis, MO (Other)",
     "url": "https://job-boards.greenhouse.io/testnisc/jobs/8191885"
-  },
-  {
-    "id": "sj:146e2884-2956-4a84-9f53-3abbc462c608",
-    "company": "Bracco",
-    "title": "Software Engineer Intern/Co-op - R&D Sustaining",
-    "location": "Eden Prairie, MN (Other)",
-    "url": "https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Software-Engineering-Intern--Co-op--R-D-Sustaining-_JR100327"
   },
   {
     "id": "sj:36ded0a7-bb49-4395-ad3a-32a1fa86b8b2",
@@ -3176,13 +3330,6 @@
     "title": "Software Engineer Intern",
     "location": "Eden Prairie, MN (Other)",
     "url": "https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Eden-Prairie-MN-United-States-of-America/Software-Engineering-Internship-2027_R49323"
-  },
-  {
-    "id": "sj:8de05538-819d-40af-a938-46dd512caaeb",
-    "company": "Burlington Stores",
-    "title": "Sustainability Intern",
-    "location": "Burlington, VT (Other)",
-    "url": "https://burlington.wd5.myworkdayjobs.com/BurlingtonCareers/job/00000---Burlington-Corporate-Office/Sustainability-Intern---Summer-2027_R104521"
   },
   {
     "id": "sj:107f6694-f8a2-45ff-bb58-e77552dc317c",
@@ -3745,13 +3892,6 @@
     "url": "https://jobs.bytedance.com/en/position/7668802153418475829/detail"
   },
   {
-    "id": "sj:cef354bd-2b12-4392-972a-2a70f24ca3c6",
-    "company": "StepStone Group",
-    "title": "AI Intern",
-    "location": "La Jolla, San Diego, CA (Other)",
-    "url": "https://boards.greenhouse.io/embed/job_app?token=8096268"
-  },
-  {
     "id": "sj:6339287b-3f1f-45ea-964d-65549925660a",
     "company": "SpaceX",
     "title": "Software Engineering Intern/Co-op",
@@ -4065,13 +4205,6 @@
     "title": "AI Governance & Automation Intern",
     "location": "Louisville, KY; Providence, RI; Allentown, PA (Other)",
     "url": "https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us"
-  },
-  {
-    "id": "sj:6bd2bc4c-a45f-43fc-85b7-a95cc3796271",
-    "company": "Waymo",
-    "title": "Depot Automation Intern",
-    "location": "SF (Other)",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8350687"
   },
   {
     "id": "sj:1aa6e8d4-d2f5-4576-aa40-3d90a8e9e209",
