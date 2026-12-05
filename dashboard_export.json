@@ -273,6 +273,13 @@
     "url": "https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q"
   },
   {
+    "id": "sj:a6f10414-dfbf-4fec-8640-f1df227b5458",
+    "company": "Seven Research",
+    "title": "Machine Learning Engineer Intern",
+    "location": "NYC (New York)",
+    "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"
+  },
+  {
     "id": "sj:7f4dc211-3083-47ef-b735-5eec82d0a212",
     "company": "Spotify",
     "title": "Research Scientist Intern - Personalization",
@@ -3491,12 +3498,5 @@
     "title": "Data Engineer Intern - Data",
     "location": "Austin, TX; Fort Mill, SC; Charlotte, NC (Other)",
     "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914"
-  },
-  {
-    "id": "sj:34fa4813-bc92-4deb-8987-cf33bc625246",
-    "company": "ByteDance",
-    "title": "GPU/AI Application System Software Engineer Intern - System Technologies and Engineering",
-    "location": "San Jose, CA (Other)",
-    "url": "https://jobs.bytedance.com/en/position/7668464504736876853/detail"
   }
 ]
