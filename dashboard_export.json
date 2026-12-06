@@ -1407,13 +1407,6 @@
     "url": "https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134"
   },
   {
-    "id": "sj:91abd7d8-1609-416d-86c1-d39cb2d3ddf4",
-    "company": "Raymond James Financial",
-    "title": "Enterprise Data Office Summer Associate Intern",
-    "location": "Pittsburgh, PA (Other)",
-    "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Enterprise-Data-Office-Summer-Associate---Pittsburgh--PA_R-0013980"
-  },
-  {
     "id": "sj:9deff1e0-ad41-4a4f-a38c-3f693e931328",
     "company": "Arkansas Blue Cross",
     "title": "Data Integration Developer Intern",
@@ -2329,13 +2322,6 @@
     "title": "Operations Metrics and Reporting Intern",
     "location": "Scottsdale, AZ (Other)",
     "url": "https://careers.axa.com/jobs/25497?icims=1"
-  },
-  {
-    "id": "sj:150a2f8b-ff3c-4b5e-b0e9-62ac7286a822",
-    "company": "ParetoHealth",
-    "title": "Product Manager Intern",
-    "location": "Philadelphia, PA (Other)",
-    "url": "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006"
   },
   {
     "id": "sj:e607654c-f29c-4661-80c6-08643000d167",
@@ -3498,5 +3484,19 @@
     "title": "Data Engineer Intern - Data",
     "location": "Austin, TX; Fort Mill, SC; Charlotte, NC (Other)",
     "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914"
+  },
+  {
+    "id": "sj:34fa4813-bc92-4deb-8987-cf33bc625246",
+    "company": "ByteDance",
+    "title": "GPU/AI Application System Software Engineer Intern - System Technologies and Engineering",
+    "location": "San Jose, CA (Other)",
+    "url": "https://jobs.bytedance.com/en/position/7668464504736876853/detail"
+  },
+  {
+    "id": "sj:7a3479e6-fa2c-40d9-b917-c42922bfeaf1",
+    "company": "ByteDance",
+    "title": "Software Engineer Intern - Distributed NoSQL Database Systems",
+    "location": "San Jose, CA (Other)",
+    "url": "https://jobs.bytedance.com/en/position/7668374190764050741/detail"
   }
 ]
