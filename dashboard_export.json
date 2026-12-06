@@ -1253,6 +1253,13 @@
     "url": "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816"
   },
   {
+    "id": "sj:d5d8d2c7-783e-454c-af38-273cd79f2bf4",
+    "company": "TE Connectivity",
+    "title": "Product Management Intern",
+    "location": "Middletown, PA (Other)",
+    "url": "https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors"
+  },
+  {
     "id": "sj:db31bbf9-580a-478b-90cd-271c77d5ec39",
     "company": "Reyes Coca-Cola",
     "title": "Data Science Intern",
@@ -1475,13 +1482,6 @@
     "title": "Data Scientist Intern",
     "location": "Boston, MA; Foster City, CA (Other)",
     "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply"
-  },
-  {
-    "id": "sj:b583180c-e8d7-4c11-8a03-422d2c997de6",
-    "company": "Verizon Communications",
-    "title": "Marketing Technology Engineering Intern",
-    "location": "Basking Ridge, Bernards, NJ (Other)",
-    "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Engineering-Summer-2027-Internship_R-1104284"
   },
   {
     "id": "sj:1de88da3-9849-47b8-b2bf-7ca023a49967",
@@ -2905,6 +2905,27 @@
     "url": "https://franklin-electric.pinpointhq.com/en/postings/a8e0afdd-63ce-4817-aaca-056018010f06?ats=pinpointhq"
   },
   {
+    "id": "sj:b4aee133-62d1-422b-906d-3ccb6a5e95e4",
+    "company": "Colgate-Palmolive",
+    "title": "Digital Product Management Intern",
+    "location": "Overland Park, KS (Other)",
+    "url": "https://jobs.colgate.com/job/Overland-Park-Digital-Product-Management-Intern-KS-66062/1433024300/?ats=successfactors"
+  },
+  {
+    "id": "sj:2c39041e-16a9-4628-af94-d7b2bf79c76a",
+    "company": "Colgate-Palmolive",
+    "title": "Customer Experience Service Center Analyst Intern",
+    "location": "Overland Park, KS (Other)",
+    "url": "https://jobs.colgate.com/job/Overland-Park-CXEC-Analyst-Intern-KS-66062/1433011900/?ats=successfactors"
+  },
+  {
+    "id": "sj:261810ee-5952-4ed0-af3b-7fcf80ba1220",
+    "company": "Colgate-Palmolive",
+    "title": "CX Measurement Analyst Intern",
+    "location": "Overland Park, KS (Other)",
+    "url": "https://jobs.colgate.com/job/Overland-Park-CX-Measurement-Analyst-Intern-KS-66062/1432946400/?ats=successfactors"
+  },
+  {
     "id": "sj:5b597914-e71c-489d-b3ad-77a3e48f7c58",
     "company": "Astranis",
     "title": "Software Engineer Enterprise Systems Intern - Summer 2027",
@@ -3402,6 +3423,13 @@
     "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Northfield-Illinois/Product-Management-Intern---Summer-2027_R2616983"
   },
   {
+    "id": "sj:6fdf122b-0104-4446-9555-cc2d2eb22573",
+    "company": "Skyworks",
+    "title": "Data Engineering Co-op",
+    "location": "United States (Other)",
+    "url": "https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors"
+  },
+  {
     "id": "sj:25fa3cf0-19e1-48c4-a10b-cd91ace49138",
     "company": "TELUS Digital",
     "title": "Product Analyst Intern",
@@ -3470,33 +3498,5 @@
     "title": "Software Engineering Intern - Technology Analyst",
     "location": "Austin, TX (Other)",
     "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745"
-  },
-  {
-    "id": "sj:46e43e77-a583-4b8b-a107-fac3536b5a7c",
-    "company": "LPL Financial Holdings",
-    "title": "Product Intern - Product",
-    "location": "Austin, TX; Fort Mill, SC (Other)",
-    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918"
-  },
-  {
-    "id": "sj:14051ce6-a050-4a8e-851b-555583f7ba2c",
-    "company": "LPL Financial Holdings",
-    "title": "Data Engineer Intern - Data",
-    "location": "Austin, TX; Fort Mill, SC; Charlotte, NC (Other)",
-    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914"
-  },
-  {
-    "id": "sj:34fa4813-bc92-4deb-8987-cf33bc625246",
-    "company": "ByteDance",
-    "title": "GPU/AI Application System Software Engineer Intern - System Technologies and Engineering",
-    "location": "San Jose, CA (Other)",
-    "url": "https://jobs.bytedance.com/en/position/7668464504736876853/detail"
-  },
-  {
-    "id": "sj:7a3479e6-fa2c-40d9-b917-c42922bfeaf1",
-    "company": "ByteDance",
-    "title": "Software Engineer Intern - Distributed NoSQL Database Systems",
-    "location": "San Jose, CA (Other)",
-    "url": "https://jobs.bytedance.com/en/position/7668374190764050741/detail"
   }
 ]
