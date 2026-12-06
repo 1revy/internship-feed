@@ -1,5 +1,33 @@
 [
   {
+    "id": "sj:46e43e77-a583-4b8b-a107-fac3536b5a7c",
+    "company": "LPL Financial Holdings",
+    "title": "Product Intern - Product",
+    "location": "Austin, TX; Fort Mill, SC (Other)",
+    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918"
+  },
+  {
+    "id": "sj:14051ce6-a050-4a8e-851b-555583f7ba2c",
+    "company": "LPL Financial Holdings",
+    "title": "Data Engineer Intern - Data",
+    "location": "Austin, TX; Fort Mill, SC; Charlotte, NC (Other)",
+    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914"
+  },
+  {
+    "id": "sj:34fa4813-bc92-4deb-8987-cf33bc625246",
+    "company": "ByteDance",
+    "title": "GPU/AI Application System Software Engineer Intern - System Technologies and Engineering",
+    "location": "San Jose, CA (Other)",
+    "url": "https://jobs.bytedance.com/en/position/7668464504736876853/detail"
+  },
+  {
+    "id": "sj:7a3479e6-fa2c-40d9-b917-c42922bfeaf1",
+    "company": "ByteDance",
+    "title": "Software Engineer Intern - Distributed NoSQL Database Systems",
+    "location": "San Jose, CA (Other)",
+    "url": "https://jobs.bytedance.com/en/position/7668374190764050741/detail"
+  },
+  {
     "id": "sj:f4b6208a-2701-4f97-bf10-b54704e67c32",
     "company": "Appian",
     "title": "Product Manager Intern",
@@ -47,13 +75,6 @@
     "title": "Software Engineer Intern",
     "location": "Tukwila, WA (Other)",
     "url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true"
-  },
-  {
-    "id": "sj:bc6d749e-26aa-45ee-8c96-5b92e6a1846b",
-    "company": "Preference Model",
-    "title": "Research Fellow - Alignment & Safety",
-    "location": "SF (Other)",
-    "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true"
   },
   {
     "id": "sj:c9d27c80-dd80-4ceb-9270-c5a733dfbfeb",
@@ -397,13 +418,6 @@
     "title": "Sales Analytics Intern",
     "location": "Phoenix, AZ (Other)",
     "url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf"
-  },
-  {
-    "id": "sj:e501a2aa-2c41-4e32-96d8-08df2a35aeb0",
-    "company": "Synopsys",
-    "title": "Technical-Engineering Intern",
-    "location": "Sunnyvale, CA (Other)",
-    "url": "https://synopsys.avature.net/careers/JobDetail/19905"
   },
   {
     "id": "sj:a42c08df-6da1-4ea8-90a9-c393162acdc4",
@@ -2884,6 +2898,13 @@
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8227640"
   },
   {
+    "id": "sj:930d3a8d-8b5a-4a93-8042-36c829121162",
+    "company": "Skyworks",
+    "title": "AI/ML Intern",
+    "location": "United States (Other)",
+    "url": "https://careers.skyworksinc.com/job/Irvine-AIML-Intern-CA-92617/1433610500/?ats=successfactors"
+  },
+  {
     "id": "sj:6aab9099-e210-40cb-8088-d27b253dd0a7",
     "company": "Radiance Technologies",
     "title": "Modeling Engineer Intern - Analytics, Simulation Sciences, Mass",
@@ -3729,6 +3750,13 @@
     "title": "Software Engineer Intern - Global Traffic Architecture",
     "location": "San Jose, CA (Other)",
     "url": "https://jobs.bytedance.com/en/position/7672557061679483189/detail"
+  },
+  {
+    "id": "sj:35ea42df-d69b-4926-b15d-6c676e955727",
+    "company": "Skyworks",
+    "title": "Audio AI Engineer Intern",
+    "location": "Hillsboro, OR (Other)",
+    "url": "https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors"
   },
   {
     "id": "sj:a46d596b-c711-4444-99f7-3c846ae35bb6",
