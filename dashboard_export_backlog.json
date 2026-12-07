@@ -1,89 +1,5 @@
 [
   {
-    "id": "sj:7a3479e6-fa2c-40d9-b917-c42922bfeaf1",
-    "company": "ByteDance",
-    "title": "Software Engineer Intern - Distributed NoSQL Database Systems",
-    "location": "San Jose, CA (Other)",
-    "url": "https://jobs.bytedance.com/en/position/7668374190764050741/detail"
-  },
-  {
-    "id": "sj:f4b6208a-2701-4f97-bf10-b54704e67c32",
-    "company": "Appian",
-    "title": "Product Manager Intern",
-    "location": "McLean, VA (Other)",
-    "url": "https://job-boards.greenhouse.io/appian/jobs/8041243"
-  },
-  {
-    "id": "sj:04c61af9-3fff-42ea-b8cb-7e2f17ca3778",
-    "company": "Marmon Holdings",
-    "title": "Data Engineering Intern Co-op",
-    "location": "Milwaukee, WI (Other)",
-    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Milwaukee-WI/Data-Engineering-Intern-OR-Student-Co-Op_JR0000037453-1"
-  },
-  {
-    "id": "wd:nvidia:/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538",
-    "company": "nvidia",
-    "title": "Silicon Software Engineer - System and AI (RDSS Intern)",
-    "location": "2 Locations (Other)",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538"
-  },
-  {
-    "id": "wd:nvidia:/job/US-CA-Santa-Clara/Product-Design-Intern--AI-Infrastructure---Summer-2027_JR2025784",
-    "company": "nvidia",
-    "title": "Product Design Intern, AI Infrastructure - Summer 2027",
-    "location": "2 Locations (Other)",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Design-Intern--AI-Infrastructure---Summer-2027_JR2025784"
-  },
-  {
-    "id": "wd:nvidia:/job/Germany-Munich/Data-Processing-Developer-Technology-Intern---2027_JR2024708",
-    "company": "nvidia",
-    "title": "Data Processing Developer Technology Intern - 2027",
-    "location": "6 Locations (Other)",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Munich/Data-Processing-Developer-Technology-Intern---2027_JR2024708"
-  },
-  {
-    "id": "wd:nvidia:/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334",
-    "company": "nvidia",
-    "title": "System Software Engineering Intern, GPU - 2027",
-    "location": "2 Locations (Other)",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334"
-  },
-  {
-    "id": "sj:f19abac7-34db-421e-bbfb-6b4bf288fca8",
-    "company": "Starfish Space",
-    "title": "Software Engineer Intern",
-    "location": "Tukwila, WA (Other)",
-    "url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true"
-  },
-  {
-    "id": "sj:c9d27c80-dd80-4ceb-9270-c5a733dfbfeb",
-    "company": "McKinstry",
-    "title": "AI Software Development Intern",
-    "location": "Seattle, WA (Other)",
-    "url": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false"
-  },
-  {
-    "id": "sj:50d57005-a641-4086-83a9-eb863993571d",
-    "company": "McKinstry",
-    "title": "AI Intern",
-    "location": "Seattle, WA (Other)",
-    "url": "https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false"
-  },
-  {
-    "id": "sj:718f24a3-ca6d-488a-b40a-15dfb8673aae",
-    "company": "Tactile Medical",
-    "title": "Salesforce Software Engineer Intern",
-    "location": "Minneapolis, MN (Other)",
-    "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009"
-  },
-  {
-    "id": "sj:b3ddfe2a-6c3c-4af3-a41f-84b7188f6f29",
-    "company": "TerraPower",
-    "title": "AI Developer Intern - Finance",
-    "location": "Bellevue, WA (Other)",
-    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"
-  },
-  {
     "id": "sj:d97fdebd-ff83-49bc-be7c-ef097c4ef136",
     "company": "Johns Hopkins Applied Physics Laboratory",
     "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
@@ -532,20 +448,6 @@
     "url": "https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802"
   },
   {
-    "id": "sj:df49dd9f-acb2-4bb4-9e85-d547b3605d9e",
-    "company": "RTX",
-    "title": "Software Developer Intern",
-    "location": "Tewksbury, MA (Other)",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492"
-  },
-  {
-    "id": "sj:f8d0c3c7-a74e-4878-9f9c-9e5c57b9ed37",
-    "company": "Sallie Mae",
-    "title": "Analytics Intern",
-    "location": "Newark, DE (Other)",
-    "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Analytics-Summer-Intern_R26_000738"
-  },
-  {
     "id": "sj:2eb8f69c-6ffc-48aa-b698-e8a3431fd625",
     "company": "RaceTrac",
     "title": "Payment Analytics Intern",
@@ -873,13 +775,6 @@
     "title": "Research Intern - Quantum Applications",
     "location": "Redmond, WA (Other)",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525"
-  },
-  {
-    "id": "sj:6b449a8b-e1a2-4ab1-984d-36413f2940f2",
-    "company": "Avista",
-    "title": "Central Analytics Intern - Multiple Teams",
-    "location": "Spokane, WA (Other)",
-    "url": "https://recruiting2.ultipro.com/avi1000amast/JobBoard/362abf68-95c3-4b17-a39d-76a6efe5ff18/OpportunityDetail?opportunityId=6985c6f8-7b03-4906-8c45-1636863e8a58"
   },
   {
     "id": "sj:4639a999-7834-40d5-a4ab-f1da249fc026",
@@ -1421,27 +1316,6 @@
     "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Computer-Science-Internship_R3001231-1"
   },
   {
-    "id": "sj:078a0d59-f760-49ed-85e4-bee8ad39b32e",
-    "company": "PayPal",
-    "title": "Software Engineer Intern",
-    "location": "Austin, TX; San Jose, CA; Chicago, IL; Omaha, NE; Scottsdale, AZ (Other)",
-    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586"
-  },
-  {
-    "id": "sj:6ddc96e7-7a03-45dd-8835-d381761c26d0",
-    "company": "PayPal",
-    "title": "Machine Learning Engineer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581"
-  },
-  {
-    "id": "sj:243281e3-c7a9-42b8-a213-52ebfb710113",
-    "company": "PayPal",
-    "title": "Mobile Engineer Intern",
-    "location": "Austin, TX; San Jose, CA; Chicago, IL; Omaha, NE; Scottsdale, AZ (Other)",
-    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583"
-  },
-  {
     "id": "sj:b1426836-12a4-4ad5-8a7f-bea74b0446eb",
     "company": "Constellation Energy",
     "title": "Renewable Energy Intern",
@@ -1883,13 +1757,6 @@
     "url": "https://jobs.lever.co/SimbeRobotics/d8e862ca-212d-4a88-af74-de400b0c6bf8/apply"
   },
   {
-    "id": "sj:f0f5bd69-8f2a-4aef-ba3a-87a576d04121",
-    "company": "Intercontinental Exchange",
-    "title": "Software Engineering Intern",
-    "location": "Jacksonville, FL (Other)",
-    "url": "https://ice.jibeapply.com/jobs/14075?icims=1"
-  },
-  {
     "id": "sj:edd669e1-e493-4446-99d3-e8e668188696",
     "company": "Intercontinental Exchange",
     "title": "Integration Intern",
@@ -2322,13 +2189,6 @@
     "title": "Geospatial Intern",
     "location": "Boulder, CO (Other)",
     "url": "https://apply.workable.com/scout-clean-energy/j/56C8F2E503/apply"
-  },
-  {
-    "id": "sj:551b27cd-0375-45c3-8b66-039b365faebc",
-    "company": "LSEG",
-    "title": "Engineering Intern",
-    "location": "Nottingham, UK (Other)",
-    "url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/Nottingham-United-Kingdom/Engineering-Summer-Internship-Programme_R0124221"
   },
   {
     "id": "sj:62b7f5e9-28d4-49af-9472-5ff6473b22b3",
@@ -2973,13 +2833,6 @@
     "title": "Research Intern - Robotics",
     "location": "Seattle, WA; Santa Clara, CA (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Intern--Robotics---Summer-2027_JR2025647"
-  },
-  {
-    "id": "sj:bbe59360-d6e5-4189-9126-da097b9c93c6",
-    "company": "RTX",
-    "title": "Software Engineer Intern",
-    "location": "Cambridge, MA (Other)",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Software-Engineer-Intern--Summer-2027----Onsite_01873017"
   },
   {
     "id": "sj:f42adf96-f242-4f29-8953-d237b9a04ad2",
@@ -4135,13 +3988,6 @@
     "title": "AI and Automation Intern",
     "location": "Charlottesville, VA (Other)",
     "url": "https://csptest2025.applytojob.com/apply/zkjZABQZka/AI-And-Automation-Intern-Summer-2027"
-  },
-  {
-    "id": "sj:049e7c3d-16e1-4ab9-adde-4ece12c192be",
-    "company": "Genentech",
-    "title": "Software Engineer Intern - Robotics - Lab Automation",
-    "location": "South SF (Other)",
-    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Software-Engineer--Robotics----Lab-Automation_202611-129832"
   },
   {
     "id": "sj:11944d5e-3511-4bc4-aaa8-6fb9baeb6f1f",
