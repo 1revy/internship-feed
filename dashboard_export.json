@@ -1127,6 +1127,34 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:3aa5e0ec-86fc-4b98-8172-3e97fe27c59a",
+    "company": "Philips",
+    "title": "Service Operations Intern",
+    "location": "Bedford, MA (Other)",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710"
+  },
+  {
+    "id": "sj:d399c341-4a3c-4c0f-96e3-69859255bb3e",
+    "company": "Solventum",
+    "title": "Data Science Intern",
+    "location": "Eagan, MN (Other)",
+    "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929"
+  },
+  {
+    "id": "sj:861a6ed1-bad9-4d89-bc7e-5e8c2022ddb1",
+    "company": "RTX",
+    "title": "Engine Diagnostics Analytics and Data Engineer Intern",
+    "location": "Connecticut; East Hartford, CT (Other)",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654"
+  },
+  {
+    "id": "sj:7dc4ec01-5082-4ac8-a68a-fe8400ca9bae",
+    "company": "RTX",
+    "title": "Statistics & Data Analytics Intern",
+    "location": "East Hartford, CT (Other)",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089"
+  },
+  {
     "id": "sj:c877731f-88a4-44d1-85b7-eab9d5e72212",
     "company": "TerraPower",
     "title": "Operations Technical Data Intern",
@@ -1181,13 +1209,6 @@
     "title": "Product Management Intern",
     "location": "Durham, NC; Walnut Creek, CA; Bellevue, WA; Addison, TX (Other)",
     "url": "https://job-boards.greenhouse.io/tanium/jobs/8181019"
-  },
-  {
-    "id": "sj:954f9373-fd46-49bf-abea-1414344ef13f",
-    "company": "Chick-fil-A",
-    "title": "Digital Transformation and Technology Software Engineer Intern - Summer 2027",
-    "location": "Atlanta, GA (Other)",
-    "url": "https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us"
   },
   {
     "id": "sj:061220e7-e07e-45f6-bc4e-050062808254",
@@ -1293,13 +1314,6 @@
     "title": "Digital Engineering Intern",
     "location": "New Freedom, PA (Other)",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512"
-  },
-  {
-    "id": "sj:6ca248a0-0aef-43d6-b39a-2a3fef4b3775",
-    "company": "Northrop Grumman",
-    "title": "Computer Systems Analyst Intern",
-    "location": "Linthicum Heights, MD (Other)",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887"
   },
   {
     "id": "sj:6ee86cce-994f-4bd6-84a4-30d100dce5fc",
@@ -1764,13 +1778,6 @@
     "url": "https://recruiting2.ultipro.com/goo1038gomn/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=016d2b83-b435-4bb0-bb74-cb0555970a87"
   },
   {
-    "id": "sj:aa0bb621-9994-4c59-bf19-588c3ec268c6",
-    "company": "Advance Auto Parts",
-    "title": "Data Science Intern",
-    "location": "Raleigh, NC (Other)",
-    "url": "https://advanceauto.wd5.myworkdayjobs.com/advanceexternalcareers/job/Raleigh-NC/Data-Science-Intern_R-0620261-1"
-  },
-  {
     "id": "sj:c4789610-8d62-4348-8bfe-4437a419921e",
     "company": "CSAA Insurance Group",
     "title": "Product Strategy & Development Intern",
@@ -1811,13 +1818,6 @@
     "title": "Data Science and Analytics Intern",
     "location": "Chicago, IL (Other)",
     "url": "https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450"
-  },
-  {
-    "id": "sj:6833143b-60fe-448d-82ed-097ea19d1645",
-    "company": "LabCorp",
-    "title": "IT Product Owner Intern",
-    "location": "Durham, NC (Other)",
-    "url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Durham-NC/Intern---Product-Owner_2638059"
   },
   {
     "id": "sj:a0de0241-28d4-4bd8-92dc-bcf180391490",
@@ -2224,13 +2224,6 @@
     "title": "Managed Data Services Intern - Ilevel - GP Mds",
     "location": "Dallas, TX (Other)",
     "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--iLevel---GP-MDS_332651-1"
-  },
-  {
-    "id": "sj:895e7a39-8d76-43eb-8176-ea90e58b2223",
-    "company": "PayPal",
-    "title": "Data Scientist Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://paypal.eightfold.ai/careers/job/274922982821"
   },
   {
     "id": "sj:30f3d124-8689-4553-8520-4e6bfee3b9a6",
@@ -3498,5 +3491,12 @@
     "title": "Data Engineer Intern - Data",
     "location": "Austin, TX; Fort Mill, SC; Charlotte, NC (Other)",
     "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914"
+  },
+  {
+    "id": "sj:34fa4813-bc92-4deb-8987-cf33bc625246",
+    "company": "ByteDance",
+    "title": "GPU/AI Application System Software Engineer Intern - System Technologies and Engineering",
+    "location": "San Jose, CA (Other)",
+    "url": "https://jobs.bytedance.com/en/position/7668464504736876853/detail"
   }
 ]
