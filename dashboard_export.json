@@ -14,6 +14,13 @@
     "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56/apply"
   },
   {
+    "id": "sj:35f2c989-1d86-4986-be67-77d0282e5c50",
+    "company": "Nestle",
+    "title": "Ecommerce Intern",
+    "location": "NYC (New York)",
+    "url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors"
+  },
+  {
     "id": "sj:31f13c49-c4eb-48c8-b7d1-6223d71e641d",
     "company": "Live Nation Entertainment",
     "title": "Product Management Intern - Festiverse - College Associate",
@@ -369,13 +376,6 @@
     "title": "SI and Annuities Intern",
     "location": "NYC (New York)",
     "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002"
-  },
-  {
-    "id": "sj:a5b1e709-3c40-4f69-9d26-a662fedb49e8",
-    "company": "Playfly Sports",
-    "title": "Research & Insights Intern",
-    "location": "NYC (New York)",
-    "url": "https://www.playfly.com/careers?gh_jid=4486378009"
   },
   {
     "id": "sj:b0a65ac1-33c7-4ae4-a6e5-f8891c8b8bb2",
@@ -819,13 +819,6 @@
     "url": "https://jobs.ashbyhq.com/ellipsislabs/02136b22-35b1-4b3d-8bef-567c3380a849/application"
   },
   {
-    "id": "sj:1e295cb0-851c-4444-95da-daa70198fa7d",
-    "company": "Apple Bank",
-    "title": "IT Data Intern - Analytics, & Automation",
-    "location": "NYC (New York)",
-    "url": "https://applebank.wd5.myworkdayjobs.com/applebankcareers/job/New-York-NY/XMLNAME-2027-Summer-Intern--IT-Data--Analytics----Automation_2026-1414"
-  },
-  {
     "id": "sj:bceab5b7-3998-40bc-a91d-81acecd26776",
     "company": "PNC Financial Services",
     "title": "Data, Modeling, and Analytics Intern - Modeling",
@@ -1139,6 +1132,27 @@
     "title": "Software Engineer Intern",
     "location": "London, UK; Chicago, IL (London / Paris)",
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
+  },
+  {
+    "id": "sj:4682a951-aa3a-4995-b3ec-2054fa633b00",
+    "company": "National Life",
+    "title": "Data Science Intern - Summer 2027",
+    "location": "Montpelier, VT; Addison, TX (Other)",
+    "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009"
+  },
+  {
+    "id": "sj:cc17add4-62e6-4e8e-9cda-57b5b7f0f02d",
+    "company": "Marmon Holdings",
+    "title": "ERP Data Reporting Intern",
+    "location": "Chicago, IL (Other)",
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1"
+  },
+  {
+    "id": "sj:bd306e49-f421-4641-bfb3-23ea37ddb4e4",
+    "company": "Marmon Holdings",
+    "title": "AI Development Intern - Data Services",
+    "location": "Chicago, IL (Other)",
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1"
   },
   {
     "id": "sj:4f4c81e3-a2cb-4366-9461-dbdbe0d9527b",
@@ -2030,13 +2044,6 @@
     "url": "https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727"
   },
   {
-    "id": "sj:31c47d4d-261e-4d94-a922-da1d8e31f5f2",
-    "company": "L.L.Bean",
-    "title": "Marketing Analytics Intern",
-    "location": "Freeport, ME (Other)",
-    "url": "https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305"
-  },
-  {
     "id": "sj:f7c4221f-6c64-4799-8157-8a32799d7e85",
     "company": "Fanatics",
     "title": "Product Management Intern",
@@ -2485,13 +2492,6 @@
     "url": "https://amazon.jobs/en/jobs/10491935/2027-amazon-leadership-accelerator-ala-product-manager-internship"
   },
   {
-    "id": "sj:69f01b48-7d56-4df4-946d-c163ffc2eacc",
-    "company": "Auto-Owners Insurance",
-    "title": "Business Intelligence Developer Intern",
-    "location": "Lansing, MI (Other)",
-    "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer-Internship---Summer-2027_R_14772"
-  },
-  {
     "id": "sj:f4efdf50-f493-45be-a118-8178438f8958",
     "company": "Citi",
     "title": "Technology Summer Analyst Intern - Application Development",
@@ -2646,13 +2646,6 @@
     "url": "https://koch.avature.net/en_US/careers/JobDetail/195465"
   },
   {
-    "id": "sj:9c64ea05-ef86-4f4e-a20c-74a25b071a10",
-    "company": "Electronic Arts",
-    "title": "Data and AI Engineer Intern",
-    "location": "Austin, TX (Other)",
-    "url": "https://jobs.ea.com/en_US/careers/JobDetail/Data-AI-Engineering-Intern-Summer-2027/216238"
-  },
-  {
     "id": "sj:27adb757-bad5-4f3b-b9d6-3995cfd4e90b",
     "company": "Nissan Global",
     "title": "Data Science Intern",
@@ -2721,13 +2714,6 @@
     "title": "Data Scientist Intern - Product Analytics",
     "location": "Menlo Park, CA (Other)",
     "url": "https://www.metacareers.com/jobs/929757023499411"
-  },
-  {
-    "id": "sj:26dd2b73-7f9e-47f3-8c63-9003aec2977e",
-    "company": "Auto-Owners Insurance",
-    "title": "Business Intelligence Engineer Intern",
-    "location": "Lansing, MI (Other)",
-    "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Engineering-Intern---Summer-2027_R_14662"
   },
   {
     "id": "sj:9d58c016-deec-47ad-adab-db768f2e513e",
@@ -3498,5 +3484,19 @@
     "title": "Data Processing Developer Technology Intern - 2027",
     "location": "6 Locations (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Munich/Data-Processing-Developer-Technology-Intern---2027_JR2024708"
+  },
+  {
+    "id": "wd:nvidia:/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334",
+    "company": "nvidia",
+    "title": "System Software Engineering Intern, GPU - 2027",
+    "location": "2 Locations (Other)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334"
+  },
+  {
+    "id": "sj:b1159376-0ef1-49f2-8839-3f739344085a",
+    "company": "Medpace",
+    "title": "Software Development Co-op",
+    "location": "Cincinnati, OH (Other)",
+    "url": "https://careers.medpace.com/jobs/14082?icims=1&lang=en-us"
   }
 ]
