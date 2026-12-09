@@ -1,17 +1,17 @@
 [
   {
+    "id": "sj:59f715e6-566f-4ef8-864c-49081924e9d2",
+    "company": "iCapital Network",
+    "title": "Business Solutions Intern",
+    "location": "NYC (New York)",
+    "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002"
+  },
+  {
     "id": "sj:7d9eccdc-eab4-44b8-a9e5-1371d3561fad",
     "company": "iCapital Network",
     "title": "Data Governance Intern - Engineering and Analytics",
     "location": "NYC (New York)",
     "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002"
-  },
-  {
-    "id": "sj:f7d970b3-6428-41b9-8d83-9ea6dfeb6448",
-    "company": "Spotify",
-    "title": "Research Scientist Intern - Content Platform",
-    "location": "NYC (New York)",
-    "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56/apply"
   },
   {
     "id": "sj:35f2c989-1d86-4986-be67-77d0282e5c50",
@@ -287,6 +287,13 @@
     "url": "https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q"
   },
   {
+    "id": "sj:0202748c-c745-4e92-8873-dc9b1b466891",
+    "company": "iCapital Network",
+    "title": "Post-Investments Technology Intern",
+    "location": "NYC (New York)",
+    "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002"
+  },
+  {
     "id": "sj:8e2ce667-3da1-43a7-830c-fde0332fdb2c",
     "company": "Mercury",
     "title": "Software Engineer Intern",
@@ -320,13 +327,6 @@
     "title": "Machine Learning Engineer Intern",
     "location": "NYC (New York)",
     "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"
-  },
-  {
-    "id": "sj:7f4dc211-3083-47ef-b735-5eec82d0a212",
-    "company": "Spotify",
-    "title": "Research Scientist Intern - Personalization",
-    "location": "NYC (New York)",
-    "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94/apply"
   },
   {
     "id": "sj:6a27c24e-5ebf-445d-a7eb-c49b619a7279",
@@ -665,13 +665,6 @@
     "url": "https://boards.greenhouse.io/embed/job_app?token=8175517"
   },
   {
-    "id": "sj:536606c4-92da-492e-9413-10a39c4c011b",
-    "company": "Viam",
-    "title": "Software Engineer Intern",
-    "location": "NYC (New York)",
-    "url": "https://job-boards.greenhouse.io/viamrobotics/jobs/6185046004"
-  },
-  {
     "id": "sj:3bf3d7c6-3d8d-41c3-98eb-a48df978d6e4",
     "company": "Two Sigma",
     "title": "Software Engineering Intern - Summer 2027",
@@ -896,25 +889,11 @@
     "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4537613009"
   },
   {
-    "id": "sj:83f43a2a-0275-4d45-85e6-55aa2fadccac",
-    "company": "Spotify",
-    "title": "Research Scientist Intern - Content Platform",
-    "location": "London, UK (London / Paris)",
-    "url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply"
-  },
-  {
     "id": "sj:0f4fcaea-8176-4204-a787-05029757ebb7",
     "company": "Ekimetrics",
     "title": "Data Science & Marketing Effectiveness Intern - 6 Months",
     "location": "London, UK (London / Paris)",
     "url": "https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b/apply"
-  },
-  {
-    "id": "sj:f7680ba5-f715-4196-b3a1-2142bd71a8a2",
-    "company": "Engelhart",
-    "title": "Data Engineer Intern",
-    "location": "London, UK (London / Paris)",
-    "url": "https://job-boards.greenhouse.io/engelhart/jobs/8430171"
   },
   {
     "id": "sj:9cefb324-625f-4e0a-b668-b60187a04b61",
@@ -980,11 +959,11 @@
     "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Data-Science-Internship_R3679"
   },
   {
-    "id": "sj:49e292fb-c35c-4df2-9cbd-38de9fbb65b0",
-    "company": "Spotify",
-    "title": "Research Scientist Intern - Personalization",
+    "id": "sj:b3620f7a-f3b8-4a1e-aa91-b5c371abafe5",
+    "company": "Javelin Global Commodities",
+    "title": "Software Engineering Intern",
     "location": "London, UK (London / Paris)",
-    "url": "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304/apply"
+    "url": "https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply"
   },
   {
     "id": "sj:bf0a420a-c1b4-4de1-8526-e6d4a334ce0c",
@@ -1099,13 +1078,6 @@
     "url": "https://boards.greenhouse.io/figma/jobs/6152695004"
   },
   {
-    "id": "sj:49740871-4c1c-4e2d-9d6d-42cca17e1b2f",
-    "company": "Lendable",
-    "title": "Intern",
-    "location": "London, UK (London / Paris)",
-    "url": "https://jobs.ashbyhq.com/lendable/e001dc0b-6e0f-46a7-95ba-38a3733db2f4/application?embed=true"
-  },
-  {
     "id": "sj:b723e864-0d78-4dec-835e-0f2da12a40db",
     "company": "Optiver",
     "title": "Software Engineer Intern",
@@ -1146,6 +1118,55 @@
     "title": "Software Engineer Intern",
     "location": "London, UK; Chicago, IL (London / Paris)",
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
+  },
+  {
+    "id": "sj:23ea0c88-6c4a-40e3-b961-b506a58cf873",
+    "company": "EPRI",
+    "title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
+    "location": "Remote in USA; Charlotte, NC (Other)",
+    "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209"
+  },
+  {
+    "id": "sj:f10cafac-55ca-4bef-a9a3-c9695d03f192",
+    "company": "Sallie Mae",
+    "title": "College Intern - Product Management - Student Lending",
+    "location": "Newark, DE (Other)",
+    "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743"
+  },
+  {
+    "id": "sj:e4adab82-583a-4d06-b95c-2358c7a9de2f",
+    "company": "Booz Allen",
+    "title": "Systems Engineer Intern",
+    "location": "Fort Walton Beach, FL (Other)",
+    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0254672"
+  },
+  {
+    "id": "sj:357a8995-a39b-432c-8928-9a27d752fd0f",
+    "company": "QTS",
+    "title": "Software Product Development Intern",
+    "location": "Ashburn, VA (Other)",
+    "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684"
+  },
+  {
+    "id": "sj:8f7a152e-df8a-4c50-b1b2-54907d40b0ee",
+    "company": "General Motors",
+    "title": "Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
+    "location": "Warren, MI (Other)",
+    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575"
+  },
+  {
+    "id": "sj:f6d3db40-4cc1-4bf9-b809-a3cc4fa9660b",
+    "company": "Persona AI",
+    "title": "Data Collection Engineer Intern",
+    "location": "Houston, TX (Other)",
+    "url": "https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true"
+  },
+  {
+    "id": "sj:64fc9e4f-45be-4e8b-96fc-534ec549c7dd",
+    "company": "Sanofi",
+    "title": "Operational Excellence Digital Analytics Co-op",
+    "location": "Framingham, MA (Other)",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1"
   },
   {
     "id": "sj:2a42badc-de5c-481a-993f-c607f45945db",
@@ -1267,13 +1288,6 @@
     "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Recovery-Court-Data-Support_JR-129901"
   },
   {
-    "id": "sj:23962888-a6cd-4b93-b3fd-b71932cee564",
-    "company": "State of North Carolina",
-    "title": "Groundwater Quality Data & Visualization Intern",
-    "location": "Raleigh, NC (Other)",
-    "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687"
-  },
-  {
     "id": "sj:ea9d4219-7ae7-4a81-ac83-0ba6b66216b2",
     "company": "State of North Carolina",
     "title": "Geographic Information System Intern",
@@ -1365,11 +1379,11 @@
     "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009"
   },
   {
-    "id": "sj:5b5c0a7b-0ccc-4995-b825-529ecad4e2f1",
+    "id": "sj:848ed207-eb0f-4844-9f78-2f4090ddc535",
     "company": "TikTok",
     "title": "Product Operations Project Intern - Search Model Data",
-    "location": "San Jose, CA (Other)",
-    "url": "https://lifeattiktok.com/search/7715241627905100037"
+    "location": "SF (Other)",
+    "url": "https://lifeattiktok.com/search/7715247750312544517"
   },
   {
     "id": "sj:e48f9440-9bcc-4b3a-8972-a54fc764bbc1",
@@ -1412,13 +1426,6 @@
     "title": "Product Management Intern",
     "location": "Durham, NC; Walnut Creek, CA; Bellevue, WA; Addison, TX (Other)",
     "url": "https://job-boards.greenhouse.io/tanium/jobs/8181019"
-  },
-  {
-    "id": "sj:1bfa7089-c40d-47eb-9d3b-26036b03d2c0",
-    "company": "First Financial Bank",
-    "title": "Advanced Analytics & Product Delivery Intern",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461"
   },
   {
     "id": "sj:72af3309-5d59-49ab-85b3-78fd0a27b5bf",
@@ -1559,13 +1566,6 @@
     "title": "Data Scientist Intern",
     "location": "Schaumburg, IL (Other)",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024"
-  },
-  {
-    "id": "sj:c30b4911-944f-40f8-8749-f247e99a100a",
-    "company": "The Andersons",
-    "title": "Data Analytics Intern - Information Services",
-    "location": "Maumee, OH (Other)",
-    "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474"
   },
   {
     "id": "sj:d056788a-e4f4-44fe-ba90-162030a2fa6c",
@@ -2051,13 +2051,6 @@
     "url": "https://rcoc.bamboohr.com/careers/314/"
   },
   {
-    "id": "sj:698ee8e4-6937-4178-bf2c-79763e223213",
-    "company": "Great American Insurance Company",
-    "title": "Technical Product Management Intern - Summer 2027",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Product-Management-Intern---Summer-2027_R9883-1"
-  },
-  {
     "id": "sj:409234c7-ba68-4f69-9989-b96ed2ba2479",
     "company": "Nelnet",
     "title": "IT Software Engineer Intern",
@@ -2380,13 +2373,6 @@
     "url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Dorchester-MA/XMLNAME-2027-Summer--Electric-Operations-Intern--MA-_R-032507"
   },
   {
-    "id": "sj:5007bf51-0f41-454c-9a44-5031a3f369ab",
-    "company": "CrowdStrike",
-    "title": "Sales Data Analytics Intern",
-    "location": "Arlington County, Arlington, VA; Sunnyvale, CA (Other)",
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sales-Data-Analytics-Intern_R30801"
-  },
-  {
     "id": "sj:0c7e5252-d2b8-45c7-880c-9923fc29984a",
     "company": "NVIDIA",
     "title": "Research and Engineering Intern - Agentic Systems Intelligence",
@@ -2492,13 +2478,6 @@
     "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Cloud-Data-Platform-Intern---Summer-2027_R9795"
   },
   {
-    "id": "sj:29d4669a-675b-4d18-914c-50fdee2a6431",
-    "company": "Great American Insurance Company",
-    "title": "Data Engineer Intern",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Engineering-Intern---Summer-2027_R9794"
-  },
-  {
     "id": "sj:d1eb886b-0de3-4b44-a75f-e5b3c10bdb23",
     "company": "Great American Insurance Company",
     "title": "Data Application Engineer Intern",
@@ -2574,13 +2553,6 @@
     "title": "Product Manager Intern - ALA",
     "location": "Seattle, WA (Other)",
     "url": "https://amazon.jobs/en/jobs/10491935/2027-amazon-leadership-accelerator-ala-product-manager-internship"
-  },
-  {
-    "id": "sj:f4efdf50-f493-45be-a118-8178438f8958",
-    "company": "Citi",
-    "title": "Technology Summer Analyst Intern - Application Development",
-    "location": "Tampa, FL (Other)",
-    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Technology--Application-Development--Summer-Analyst--Tampa---USA--2027_261004395"
   },
   {
     "id": "sj:dbf537c0-6832-44db-a0c1-b567faf0971d",
@@ -3498,5 +3470,33 @@
     "title": "Software Engineering Intern - Technology Analyst",
     "location": "Austin, TX (Other)",
     "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745"
+  },
+  {
+    "id": "sj:46e43e77-a583-4b8b-a107-fac3536b5a7c",
+    "company": "LPL Financial Holdings",
+    "title": "Product Intern - Product",
+    "location": "Austin, TX; Fort Mill, SC (Other)",
+    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918"
+  },
+  {
+    "id": "sj:14051ce6-a050-4a8e-851b-555583f7ba2c",
+    "company": "LPL Financial Holdings",
+    "title": "Data Engineer Intern - Data",
+    "location": "Austin, TX; Fort Mill, SC; Charlotte, NC (Other)",
+    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914"
+  },
+  {
+    "id": "sj:34fa4813-bc92-4deb-8987-cf33bc625246",
+    "company": "ByteDance",
+    "title": "GPU/AI Application System Software Engineer Intern - System Technologies and Engineering",
+    "location": "San Jose, CA (Other)",
+    "url": "https://jobs.bytedance.com/en/position/7668464504736876853/detail"
+  },
+  {
+    "id": "sj:7a3479e6-fa2c-40d9-b917-c42922bfeaf1",
+    "company": "ByteDance",
+    "title": "Software Engineer Intern - Distributed NoSQL Database Systems",
+    "location": "San Jose, CA (Other)",
+    "url": "https://jobs.bytedance.com/en/position/7668374190764050741/detail"
   }
 ]
