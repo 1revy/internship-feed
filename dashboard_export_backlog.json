@@ -1,5 +1,152 @@
 [
   {
+    "id": "sj:46e43e77-a583-4b8b-a107-fac3536b5a7c",
+    "company": "LPL Financial Holdings",
+    "title": "Product Intern - Product",
+    "location": "Austin, TX; Fort Mill, SC (Other)",
+    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918"
+  },
+  {
+    "id": "sj:14051ce6-a050-4a8e-851b-555583f7ba2c",
+    "company": "LPL Financial Holdings",
+    "title": "Data Engineer Intern - Data",
+    "location": "Austin, TX; Fort Mill, SC; Charlotte, NC (Other)",
+    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914"
+  },
+  {
+    "id": "sj:34fa4813-bc92-4deb-8987-cf33bc625246",
+    "company": "ByteDance",
+    "title": "GPU/AI Application System Software Engineer Intern - System Technologies and Engineering",
+    "location": "San Jose, CA (Other)",
+    "url": "https://jobs.bytedance.com/en/position/7668464504736876853/detail"
+  },
+  {
+    "id": "sj:7a3479e6-fa2c-40d9-b917-c42922bfeaf1",
+    "company": "ByteDance",
+    "title": "Software Engineer Intern - Distributed NoSQL Database Systems",
+    "location": "San Jose, CA (Other)",
+    "url": "https://jobs.bytedance.com/en/position/7668374190764050741/detail"
+  },
+  {
+    "id": "sj:f4b6208a-2701-4f97-bf10-b54704e67c32",
+    "company": "Appian",
+    "title": "Product Manager Intern",
+    "location": "McLean, VA (Other)",
+    "url": "https://job-boards.greenhouse.io/appian/jobs/8041243"
+  },
+  {
+    "id": "sj:04c61af9-3fff-42ea-b8cb-7e2f17ca3778",
+    "company": "Marmon Holdings",
+    "title": "Data Engineering Intern Co-op",
+    "location": "Milwaukee, WI (Other)",
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Milwaukee-WI/Data-Engineering-Intern-OR-Student-Co-Op_JR0000037453-1"
+  },
+  {
+    "id": "wd:nvidia:/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538",
+    "company": "nvidia",
+    "title": "Silicon Software Engineer - System and AI (RDSS Intern)",
+    "location": "2 Locations (Other)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538"
+  },
+  {
+    "id": "wd:nvidia:/job/US-CA-Santa-Clara/Product-Design-Intern--AI-Infrastructure---Summer-2027_JR2025784",
+    "company": "nvidia",
+    "title": "Product Design Intern, AI Infrastructure - Summer 2027",
+    "location": "2 Locations (Other)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Design-Intern--AI-Infrastructure---Summer-2027_JR2025784"
+  },
+  {
+    "id": "wd:nvidia:/job/Germany-Munich/Data-Processing-Developer-Technology-Intern---2027_JR2024708",
+    "company": "nvidia",
+    "title": "Data Processing Developer Technology Intern - 2027",
+    "location": "6 Locations (Other)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Munich/Data-Processing-Developer-Technology-Intern---2027_JR2024708"
+  },
+  {
+    "id": "wd:nvidia:/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334",
+    "company": "nvidia",
+    "title": "System Software Engineering Intern, GPU - 2027",
+    "location": "2 Locations (Other)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334"
+  },
+  {
+    "id": "sj:8383d2e6-d632-42ce-a63a-7b25c42295fd",
+    "company": "Samsung Research America",
+    "title": "Machine Learning Research Engineer Intern - AI Agent Security",
+    "location": "Mountain View, CA (Other)",
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002"
+  },
+  {
+    "id": "sj:0858e5e0-a1c9-426b-b27f-8cbcd6a9e53d",
+    "company": "Synopsys",
+    "title": "DME Intern",
+    "location": "Exton, PA (Other)",
+    "url": "https://synopsys.avature.net/careers/JobDetail/19985"
+  },
+  {
+    "id": "sj:bd5bcba3-bc5c-484a-a92c-e9c440439f68",
+    "company": "Gordon Food Service",
+    "title": "MMSC Category Technology Intern",
+    "location": "Wyoming, MI (Other)",
+    "url": "https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Wyoming-Michigan/MMSC-Category-Technology-Internship_R-57187-2"
+  },
+  {
+    "id": "sj:010e6455-86be-4519-b8c5-1333cb629853",
+    "company": "Tesla",
+    "title": "Automated Diagnostics Intern",
+    "location": "Palo Alto, CA (Other)",
+    "url": "https://www.tesla.com/careers/search/job/292511"
+  },
+  {
+    "id": "sj:675405b2-e4f7-4869-9ceb-4f75fd56f458",
+    "company": "Virginia Green",
+    "title": "Applications & Analytics Intern",
+    "location": "Richmond, VA (Other)",
+    "url": "https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply"
+  },
+  {
+    "id": "sj:a244530a-4306-47c3-819c-b7e18872fe23",
+    "company": "Boston Scientific",
+    "title": "Software Engineer Intern",
+    "location": "Arden Hills, MN (Other)",
+    "url": "https://bostonscientific.eightfold.ai/careers/job/563602813542891"
+  },
+  {
+    "id": "sj:9c49ae01-fe12-4e12-9ae0-16207c1aacae",
+    "company": "Waymo",
+    "title": "Intern",
+    "location": "Mountain View, CA (Other)",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008"
+  },
+  {
+    "id": "sj:fdfdd0e9-5dd3-4fd0-bbdf-5d31d4438d18",
+    "company": "Smartsheet",
+    "title": "Software Engineering Intern - Knowledge Graph Team",
+    "location": "Bellevue, WA (Other)",
+    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"
+  },
+  {
+    "id": "sj:f0eb5bc6-cb94-40a9-a671-c6dab889e43f",
+    "company": "Samsung Research America",
+    "title": "Computational Designer Intern - 3D Specialist",
+    "location": "SF (Other)",
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002"
+  },
+  {
+    "id": "sj:c068686b-eb1a-4870-b76a-bb2eced6c0a9",
+    "company": "Samsung Research America",
+    "title": "Computational Designer Intern",
+    "location": "SF (Other)",
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002"
+  },
+  {
+    "id": "sj:b1159376-0ef1-49f2-8839-3f739344085a",
+    "company": "Medpace",
+    "title": "Software Development Co-op",
+    "location": "Cincinnati, OH (Other)",
+    "url": "https://careers.medpace.com/jobs/14082?icims=1&lang=en-us"
+  },
+  {
     "id": "sj:49777806-d11d-4a4b-8912-8f746f402c4e",
     "company": "Thorlabs",
     "title": "Graduate Software Engineering Scholarship Programme Intern",
@@ -19,6 +166,48 @@
     "title": "Software Engineering Intern - Vsactual",
     "location": "Bellevue, WA (Other)",
     "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"
+  },
+  {
+    "id": "sj:e46b796d-3a5e-43ec-be4c-45c497099aa1",
+    "company": "The American Housing Corporation",
+    "title": "Software Engineering Intern",
+    "location": "Austin, TX (Other)",
+    "url": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true"
+  },
+  {
+    "id": "sj:739ae24d-f265-4a6f-94a3-78e4e1ae573e",
+    "company": "Eversource Energy",
+    "title": "GIS Intern",
+    "location": "Springfield, MA (Other)",
+    "url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/East-Springfield-MA/XMLNAME-2027-Summer--GIS-Intern--Western-MA-_R-032636"
+  },
+  {
+    "id": "sj:7e9e8b87-0fde-4f29-9cc6-fe864d7ce501",
+    "company": "T-Mobile",
+    "title": "Software Engineer Intern",
+    "location": "Frisco, TX (Other)",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ383602"
+  },
+  {
+    "id": "sj:5b886f7c-08b3-4429-93f8-9cb0480fe658",
+    "company": "T-Mobile",
+    "title": "Software Engineering Intern",
+    "location": "Frisco, TX; Overland Park, KS (Other)",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ382319"
+  },
+  {
+    "id": "sj:1f4532b7-e752-421a-b3d7-e6730be2f4c4",
+    "company": "T-Mobile",
+    "title": "Software Engineering Intern",
+    "location": "Atlanta, GA (Other)",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383978"
+  },
+  {
+    "id": "sj:baff9cfe-e20f-4d09-a6fd-3ae6f3e514e3",
+    "company": "NVIDIA",
+    "title": "Research Intern - Monai-Physio",
+    "location": "Durham, NC (Other)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436"
   },
   {
     "id": "sj:ba74c644-11a0-4ad4-8c21-43724acf6fdc",
@@ -117,13 +306,6 @@
     "title": "Statistical Programming Intern - Statistical Programming",
     "location": "Boston, MA (Other)",
     "url": "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1"
-  },
-  {
-    "id": "sj:69b6db54-d859-42cf-a7c4-4b4c481a2b2a",
-    "company": "Ally Financial",
-    "title": "Technology Intern - Software Engineering",
-    "location": "Detroit, MI; Charlotte, NC (Other)",
-    "url": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501"
   },
   {
     "id": "sj:3d456d2f-2661-4823-aeb9-5b07e34b4c3a",
@@ -418,13 +600,6 @@
     "title": "Software Engineer Intern",
     "location": "Overland Park, KS (Other)",
     "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ383981"
-  },
-  {
-    "id": "sj:10d7abf4-c261-40b5-b8ed-9b5fca7435cd",
-    "company": "T-Mobile",
-    "title": "Software Engineering Intern",
-    "location": "Atlanta, GA (Other)",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974"
   },
   {
     "id": "sj:6636783e-d3e6-4159-8e47-6741855ccaea",
@@ -2443,13 +2618,6 @@
     "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Farmington-Hills-Michigan---United-States-of-America/AI-Agent-Architect---Summer-2027---Farmington-Hills--MI_R00214218"
   },
   {
-    "id": "sj:1ec2496b-4201-4388-920c-918002942b70",
-    "company": "Nissan Global",
-    "title": "National and Regional Carflow Intern",
-    "location": "Franklin, TN (Other)",
-    "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/National-and-Regional-Carflow-Intern---Summer-2027---Franklin--TN_R00214227"
-  },
-  {
     "id": "sj:9336555d-472f-4804-b5f7-a1e52e004ac6",
     "company": "General Motors",
     "title": "Autonomous Driving Software Engineer Intern",
@@ -2504,13 +2672,6 @@
     "title": "Software Engineer Intern",
     "location": "Santa Clara, CA (Other)",
     "url": "https://job-boards.greenhouse.io/purestorage/jobs/8249749"
-  },
-  {
-    "id": "sj:1fd32548-9b70-43de-815b-740a8ac20359",
-    "company": "F5",
-    "title": "Software Developer Intern",
-    "location": "San Jose, CA (Other)",
-    "url": "https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/San-Jose/Software-Development-Engineer-Intern--San-Jose--CA-_RP1039076"
   },
   {
     "id": "sj:ec223388-d88d-4b7b-ad95-bc08ce04bd3c",
@@ -3409,13 +3570,6 @@
     "url": "https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Energy-Intern--T047-_JR100217"
   },
   {
-    "id": "sj:df045001-6540-4f6a-989a-92d2042973dd",
-    "company": "Newrez",
-    "title": "Software Developer Intern",
-    "location": "Coppell, TX (Other)",
-    "url": "https://newrez.wd1.myworkdayjobs.com/NRZ/job/TX-Coppell/XMLNAME-2027-Summer-Internship---Software-Developer_R10390"
-  },
-  {
     "id": "sj:34237b64-67e9-4cd9-be04-b033bc4dfe90",
     "company": "AeroVironment",
     "title": "Machine Learning Intern",
@@ -4058,6 +4212,13 @@
     "title": "AI Developer Technology Engineering Intern - 2027",
     "location": "3 Locations (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shenzhen/AI-Developer-Technology-Engineering-Intern---2027_JR2024818"
+  },
+  {
+    "id": "sj:280e9ae1-d77e-4c80-b2db-6c5e063e2e48",
+    "company": "Tesla",
+    "title": "Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering",
+    "location": "Palo Alto, CA; Fremont, CA; California (Other)",
+    "url": "https://www.tesla.com/careers/search/job/291577"
   },
   {
     "id": "sj:5c0ca6e7-2d0d-47b7-8a9f-a63ee891f860",
