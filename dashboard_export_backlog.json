@@ -1,33 +1,5 @@
 [
   {
-    "id": "sj:46e43e77-a583-4b8b-a107-fac3536b5a7c",
-    "company": "LPL Financial Holdings",
-    "title": "Product Intern - Product",
-    "location": "Austin, TX; Fort Mill, SC (Other)",
-    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918"
-  },
-  {
-    "id": "sj:14051ce6-a050-4a8e-851b-555583f7ba2c",
-    "company": "LPL Financial Holdings",
-    "title": "Data Engineer Intern - Data",
-    "location": "Austin, TX; Fort Mill, SC; Charlotte, NC (Other)",
-    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914"
-  },
-  {
-    "id": "sj:34fa4813-bc92-4deb-8987-cf33bc625246",
-    "company": "ByteDance",
-    "title": "GPU/AI Application System Software Engineer Intern - System Technologies and Engineering",
-    "location": "San Jose, CA (Other)",
-    "url": "https://jobs.bytedance.com/en/position/7668464504736876853/detail"
-  },
-  {
-    "id": "sj:7a3479e6-fa2c-40d9-b917-c42922bfeaf1",
-    "company": "ByteDance",
-    "title": "Software Engineer Intern - Distributed NoSQL Database Systems",
-    "location": "San Jose, CA (Other)",
-    "url": "https://jobs.bytedance.com/en/position/7668374190764050741/detail"
-  },
-  {
     "id": "sj:f4b6208a-2701-4f97-bf10-b54704e67c32",
     "company": "Appian",
     "title": "Product Manager Intern",
@@ -70,11 +42,25 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334"
   },
   {
+    "id": "sj:d7921e2b-0c8a-4d12-8423-ca53451054b6",
+    "company": "Persona AI",
+    "title": "Reinforcement Learning Engineer Intern",
+    "location": "Houston, TX; Pensacola, FL (Other)",
+    "url": "https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb/application?embed=true"
+  },
+  {
     "id": "sj:8383d2e6-d632-42ce-a63a-7b25c42295fd",
     "company": "Samsung Research America",
     "title": "Machine Learning Research Engineer Intern - AI Agent Security",
     "location": "Mountain View, CA (Other)",
     "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002"
+  },
+  {
+    "id": "sj:c4a06386-3bb3-43fb-9952-3b64ef117cc6",
+    "company": "Persona AI",
+    "title": "Perception Engineer Intern",
+    "location": "Houston, TX; Pensacola, FL (Other)",
+    "url": "https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true"
   },
   {
     "id": "sj:0858e5e0-a1c9-426b-b27f-8cbcd6a9e53d",
@@ -103,13 +89,6 @@
     "title": "Applications & Analytics Intern",
     "location": "Richmond, VA (Other)",
     "url": "https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply"
-  },
-  {
-    "id": "sj:a244530a-4306-47c3-819c-b7e18872fe23",
-    "company": "Boston Scientific",
-    "title": "Software Engineer Intern",
-    "location": "Arden Hills, MN (Other)",
-    "url": "https://bostonscientific.eightfold.ai/careers/job/563602813542891"
   },
   {
     "id": "sj:9c49ae01-fe12-4e12-9ae0-16207c1aacae",
@@ -371,13 +350,6 @@
     "url": "https://synopsys.avature.net/careers/JobDetail/19805"
   },
   {
-    "id": "sj:11dd9b32-ae9e-460c-958f-69deff33ee49",
-    "company": "Tesla",
-    "title": "Software Engineer Intern - Robotaxi",
-    "location": "Austin, TX (Other)",
-    "url": "https://www.tesla.com/careers/search/job/291830"
-  },
-  {
     "id": "sj:e5cc359d-79a3-484b-9f12-003d6f474ad2",
     "company": "Keysight Technologies",
     "title": "Machine Learning Engineer Intern",
@@ -404,13 +376,6 @@
     "title": "Application Developer Intern",
     "location": "Rosemont, IL (Other)",
     "url": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447"
-  },
-  {
-    "id": "sj:4d5e8fe5-0c60-403c-9925-d819eab7129b",
-    "company": "Draper",
-    "title": "Machine Intelligence Intern",
-    "location": "Cambridge, MA; Remote in USA (Other)",
-    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212"
   },
   {
     "id": "sj:4abe913c-5aad-4235-8bd4-15ae51ff9496",
@@ -462,13 +427,6 @@
     "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply"
   },
   {
-    "id": "sj:04c53469-2eb9-4dfa-9c39-559e2833adfd",
-    "company": "Tactile Medical",
-    "title": "Payer Relations Intern",
-    "location": "Minneapolis, MN (Other)",
-    "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009"
-  },
-  {
     "id": "sj:cc8cd3c9-85fc-446e-bdce-945de6ee24c5",
     "company": "GoFundMe",
     "title": "Software Engineer Intern",
@@ -481,20 +439,6 @@
     "title": "Flood Resilience Intern",
     "location": "New Orleans, LA; Remote in USA (Other)",
     "url": "https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801"
-  },
-  {
-    "id": "sj:cd1367e5-3901-4191-a371-333c94139364",
-    "company": "The Andersons",
-    "title": "Application Development Intern - Information Services",
-    "location": "Maumee, OH (Other)",
-    "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469"
-  },
-  {
-    "id": "sj:0bdc204b-b384-47e0-a000-c153b92520c6",
-    "company": "The Andersons",
-    "title": "AI Development Intern - Information Services",
-    "location": "Maumee, OH (Other)",
-    "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472"
   },
   {
     "id": "sj:04e3e709-6116-4827-8ce4-ca1cdfcfa6cf",
@@ -593,13 +537,6 @@
     "title": "Technology Intern",
     "location": "Richardson, TX (Other)",
     "url": "https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1"
-  },
-  {
-    "id": "sj:6d8b9ac1-5223-4135-bdb4-8a08d699aa00",
-    "company": "T-Mobile",
-    "title": "Software Engineer Intern",
-    "location": "Overland Park, KS (Other)",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ383981"
   },
   {
     "id": "sj:6636783e-d3e6-4159-8e47-6741855ccaea",
@@ -768,13 +705,6 @@
     "title": "Payment Analytics Intern",
     "location": "Atlanta, GA (Other)",
     "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043"
-  },
-  {
-    "id": "sj:8048e503-59e2-4c77-8cc6-ed34bd08e038",
-    "company": "CareSource",
-    "title": "Software Engineer Intern",
-    "location": "Remote in USA (Other)",
-    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137"
   },
   {
     "id": "sj:d4ead39b-0538-4ca5-a4e9-c6892b0ac882",
@@ -1897,13 +1827,6 @@
     "url": "https://job-boards.greenhouse.io/gardacp/jobs/6238021004"
   },
   {
-    "id": "sj:b8ebd7b8-bd94-4af7-8d80-9bdd6cfa8c52",
-    "company": "Infleqtion",
-    "title": "Quantum Software Intern - Quantum Software",
-    "location": "Chicago, IL (Other)",
-    "url": "https://apply.workable.com/coldquanta/j/EB77DE8198/apply"
-  },
-  {
     "id": "sj:4f0257bc-0588-4ab9-b230-b1111acb93ed",
     "company": "FUTO",
     "title": "Software Engineer Intern",
@@ -2490,13 +2413,6 @@
     "title": "Financial AI Engineer Intern",
     "location": "Franklin, TN (Other)",
     "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Financial-AI-Engineering-Intern---Summer-2027---Franklin--TN_R00214241"
-  },
-  {
-    "id": "sj:e37213e4-b577-4fe8-8489-091b1ea2837b",
-    "company": "Life Fitness",
-    "title": "Android Software Engineer Intern",
-    "location": "Schaumburg, IL (Other)",
-    "url": "https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Schaumburg-IL-60173/Android-Software-Intern_JR-025277"
   },
   {
     "id": "sj:a5a56d2e-e396-48fb-a44e-ddd1461cf086",
