@@ -287,6 +287,27 @@
     "url": "https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q"
   },
   {
+    "id": "sj:8e2ce667-3da1-43a7-830c-fde0332fdb2c",
+    "company": "Mercury",
+    "title": "Software Engineer Intern",
+    "location": "SF; NYC (New York)",
+    "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004"
+  },
+  {
+    "id": "sj:d17e5d11-0c99-4b04-8f93-f236cbf56190",
+    "company": "Absci",
+    "title": "AI Research Intern - Antibody Design",
+    "location": "NYC (New York)",
+    "url": "https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true"
+  },
+  {
+    "id": "sj:d14b5b14-0f14-471d-a7f2-84f89afe4ccd",
+    "company": "GEICO",
+    "title": "TDP Software and AI Intern",
+    "location": "Palo Alto, CA; NYC; Bethesda, MD (New York)",
+    "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024"
+  },
+  {
     "id": "sj:68caa801-ba48-4584-94dd-655e4aa29e97",
     "company": "Microsoft",
     "title": "Software Engineer Intern - CoreAI",
@@ -502,20 +523,6 @@
     "title": "Machine Learning Research Intern",
     "location": "SF; NYC (New York)",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735665005"
-  },
-  {
-    "id": "sj:f6a2b87f-8d79-42e5-b672-1818e34256c5",
-    "company": "Patreon",
-    "title": "Software Engineer Intern",
-    "location": "SF; NYC (New York)",
-    "url": "https://jobs.ashbyhq.com/patreon/71f644bc-0873-4d62-a599-bd64405d6587/application?embed=true"
-  },
-  {
-    "id": "sj:55628d30-a337-40eb-9aa0-d4fe2dc1d4ff",
-    "company": "Patreon",
-    "title": "Software Engineer Intern",
-    "location": "NYC (New York)",
-    "url": "https://jobs.ashbyhq.com/patreon/cefe07ab-ba4f-48cc-86b9-a88b1859a95c/application?embed=true"
   },
   {
     "id": "sj:db93ac45-a63e-477d-bd8f-98cf17ca4fd7",
@@ -882,6 +889,13 @@
     "url": "https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383231008"
   },
   {
+    "id": "sj:e79c841a-de36-4d81-a7a8-20c83c0c0398",
+    "company": "Nasdaq",
+    "title": "Product Strategy Intern",
+    "location": "London, UK (London / Paris)",
+    "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4537613009"
+  },
+  {
     "id": "sj:83f43a2a-0275-4d45-85e6-55aa2fadccac",
     "company": "Spotify",
     "title": "Research Scientist Intern - Content Platform",
@@ -1134,6 +1148,41 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:2a42badc-de5c-481a-993f-c607f45945db",
+    "company": "FieldPulse",
+    "title": "AI Product Manager Intern",
+    "location": "Dallas, TX (Other)",
+    "url": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3"
+  },
+  {
+    "id": "sj:6fa6e980-b34d-494b-8bcb-f5e1a79e30ea",
+    "company": "Tesla",
+    "title": "Product Support Engineer Intern - Service Engineering",
+    "location": "Palo Alto, CA (Other)",
+    "url": "https://www.tesla.com/careers/search/job/292388"
+  },
+  {
+    "id": "sj:ab7db137-6bfb-44c8-b942-65fa917594d7",
+    "company": "Viking Forest Products",
+    "title": "Business Analytics Intern - Trading Operations",
+    "location": "Eden Prairie, MN (Other)",
+    "url": "https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern"
+  },
+  {
+    "id": "sj:24f80a07-2d53-4894-b292-c388a8f82102",
+    "company": "Shamrock Foods Company",
+    "title": "Business Analytics Intern - Commercial Sales",
+    "location": "Phoenix, AZ (Other)",
+    "url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07"
+  },
+  {
+    "id": "sj:cd1635db-f68a-41ed-bd09-35ef6a9800e9",
+    "company": "Lucid Motors",
+    "title": "IT AI Engineering Intern",
+    "location": "Newark, CA (Other)",
+    "url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007"
+  },
+  {
     "id": "sj:4682a951-aa3a-4995-b3ec-2054fa633b00",
     "company": "National Life",
     "title": "Data Science Intern - Summer 2027",
@@ -1153,6 +1202,48 @@
     "title": "AI Development Intern - Data Services",
     "location": "Chicago, IL (Other)",
     "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1"
+  },
+  {
+    "id": "sj:03cdd392-654a-4971-938f-f6e941666ffe",
+    "company": "ASML",
+    "title": "Proto Operations Engineer Intern",
+    "location": "Wilton, CT (Other)",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449"
+  },
+  {
+    "id": "sj:a6041d81-7399-4bcf-9d31-70bb0e2e6228",
+    "company": "Barclays",
+    "title": "Customer and Digital Data Scientist Intern",
+    "location": "Glasgow, UK (Other)",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-Glasgow_JR-0000129291"
+  },
+  {
+    "id": "sj:34c3e163-4f55-4740-b4d7-42f6d824a310",
+    "company": "Baxter International",
+    "title": "Data Science Intern",
+    "location": "Round Lake, IL (Other)",
+    "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1"
+  },
+  {
+    "id": "sj:bf36b43d-bda0-4f54-846e-46777f3e9fe7",
+    "company": "The Aerospace Corporation",
+    "title": "Data Engineer Intern",
+    "location": "Chantilly, VA (Other)",
+    "url": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396"
+  },
+  {
+    "id": "sj:918eeed3-726a-4b94-9ff7-6bf65eae0840",
+    "company": "T-Mobile",
+    "title": "Product Owner Intern",
+    "location": "Bellevue, WA; Overland Park, KS (Other)",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605"
+  },
+  {
+    "id": "sj:42318e96-d742-4296-a6bd-0882841b3b66",
+    "company": "Amgen",
+    "title": "R&D Business Insights & Performance Intern",
+    "location": "Remote in USA (Other)",
+    "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---R-D-Business-Insights---Performance--Summer-2027-_R-263375"
   },
   {
     "id": "sj:4f4c81e3-a2cb-4366-9461-dbdbe0d9527b",
@@ -1433,13 +1524,6 @@
     "title": "Commercial Data & Insights Intern",
     "location": "Austin, TX; Santa Clara, CA (Other)",
     "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230"
-  },
-  {
-    "id": "sj:00883d20-21fc-4f74-a246-04ef12615a6c",
-    "company": "CME Group",
-    "title": "Data & Analytics Intern",
-    "location": "Chicago, IL (Other)",
-    "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094"
   },
   {
     "id": "sj:4d983fc4-cb1d-4620-8477-d1ebed7446d2",
@@ -3360,13 +3444,6 @@
     "url": "https://jobs.ashbyhq.com/telus-digital/e1dfd8b7-fb8a-4ce9-957f-0706b13195c7/application?embed=true"
   },
   {
-    "id": "sj:0421e841-beed-4315-83cf-cbc7ffc68617",
-    "company": "WhiteWater Midstream",
-    "title": "Data Science Intern - Summer 2027",
-    "location": "Austin, TX (Other)",
-    "url": "https://job-boards.greenhouse.io/whitewatermidstream/jobs/5217853007"
-  },
-  {
     "id": "sj:bbd6e777-012d-4311-bbee-2f7372acaa9d",
     "company": "Brunswick",
     "title": "Product Management Intern - Oils & Lubricants",
@@ -3421,82 +3498,5 @@
     "title": "Software Engineering Intern - Technology Analyst",
     "location": "Austin, TX (Other)",
     "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745"
-  },
-  {
-    "id": "sj:46e43e77-a583-4b8b-a107-fac3536b5a7c",
-    "company": "LPL Financial Holdings",
-    "title": "Product Intern - Product",
-    "location": "Austin, TX; Fort Mill, SC (Other)",
-    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918"
-  },
-  {
-    "id": "sj:14051ce6-a050-4a8e-851b-555583f7ba2c",
-    "company": "LPL Financial Holdings",
-    "title": "Data Engineer Intern - Data",
-    "location": "Austin, TX; Fort Mill, SC; Charlotte, NC (Other)",
-    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914"
-  },
-  {
-    "id": "sj:34fa4813-bc92-4deb-8987-cf33bc625246",
-    "company": "ByteDance",
-    "title": "GPU/AI Application System Software Engineer Intern - System Technologies and Engineering",
-    "location": "San Jose, CA (Other)",
-    "url": "https://jobs.bytedance.com/en/position/7668464504736876853/detail"
-  },
-  {
-    "id": "sj:7a3479e6-fa2c-40d9-b917-c42922bfeaf1",
-    "company": "ByteDance",
-    "title": "Software Engineer Intern - Distributed NoSQL Database Systems",
-    "location": "San Jose, CA (Other)",
-    "url": "https://jobs.bytedance.com/en/position/7668374190764050741/detail"
-  },
-  {
-    "id": "sj:f4b6208a-2701-4f97-bf10-b54704e67c32",
-    "company": "Appian",
-    "title": "Product Manager Intern",
-    "location": "McLean, VA (Other)",
-    "url": "https://job-boards.greenhouse.io/appian/jobs/8041243"
-  },
-  {
-    "id": "sj:04c61af9-3fff-42ea-b8cb-7e2f17ca3778",
-    "company": "Marmon Holdings",
-    "title": "Data Engineering Intern Co-op",
-    "location": "Milwaukee, WI (Other)",
-    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Milwaukee-WI/Data-Engineering-Intern-OR-Student-Co-Op_JR0000037453-1"
-  },
-  {
-    "id": "wd:nvidia:/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538",
-    "company": "nvidia",
-    "title": "Silicon Software Engineer - System and AI (RDSS Intern)",
-    "location": "2 Locations (Other)",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538"
-  },
-  {
-    "id": "wd:nvidia:/job/US-CA-Santa-Clara/Product-Design-Intern--AI-Infrastructure---Summer-2027_JR2025784",
-    "company": "nvidia",
-    "title": "Product Design Intern, AI Infrastructure - Summer 2027",
-    "location": "2 Locations (Other)",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Design-Intern--AI-Infrastructure---Summer-2027_JR2025784"
-  },
-  {
-    "id": "wd:nvidia:/job/Germany-Munich/Data-Processing-Developer-Technology-Intern---2027_JR2024708",
-    "company": "nvidia",
-    "title": "Data Processing Developer Technology Intern - 2027",
-    "location": "6 Locations (Other)",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Munich/Data-Processing-Developer-Technology-Intern---2027_JR2024708"
-  },
-  {
-    "id": "wd:nvidia:/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334",
-    "company": "nvidia",
-    "title": "System Software Engineering Intern, GPU - 2027",
-    "location": "2 Locations (Other)",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334"
-  },
-  {
-    "id": "sj:b1159376-0ef1-49f2-8839-3f739344085a",
-    "company": "Medpace",
-    "title": "Software Development Co-op",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://careers.medpace.com/jobs/14082?icims=1&lang=en-us"
   }
 ]
