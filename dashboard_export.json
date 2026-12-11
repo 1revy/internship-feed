@@ -14,13 +14,6 @@
     "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002"
   },
   {
-    "id": "sj:35f2c989-1d86-4986-be67-77d0282e5c50",
-    "company": "Nestle",
-    "title": "Ecommerce Intern",
-    "location": "NYC (New York)",
-    "url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors"
-  },
-  {
     "id": "sj:31f13c49-c4eb-48c8-b7d1-6223d71e641d",
     "company": "Live Nation Entertainment",
     "title": "Product Management Intern - Festiverse - College Associate",
@@ -40,13 +33,6 @@
     "title": "CUNY Sophomore Intern - Technology - Data Analytics & Modeling",
     "location": "NYC (New York)",
     "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344"
-  },
-  {
-    "id": "sj:730cf9ce-5005-438e-925b-5b713dc4cbbe",
-    "company": "PricewaterhouseCoopers (PwC)",
-    "title": "State and Local Tax Intern - Salt - Data Engineering",
-    "location": "Houston, TX; Washington, DC; Dallas, TX; Rosemont, IL; Chicago, IL; NYC (New York)",
-    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD"
   },
   {
     "id": "sj:3563c76a-b34e-4368-8653-6f067348425a",
@@ -280,6 +266,13 @@
     "url": "https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q"
   },
   {
+    "id": "sj:0f917758-1fe5-43b0-9b33-f121566196ba",
+    "company": "Genius Sports",
+    "title": "Engineering Intern",
+    "location": "NYC (New York)",
+    "url": "https://boards.greenhouse.io/geniussports/jobs/7988854003"
+  },
+  {
     "id": "sj:14310319-b6b8-43fb-a35c-ed6927541957",
     "company": "Port Authority NY NJ",
     "title": "Summer Intern - Regional Planning",
@@ -327,13 +320,6 @@
     "title": "Software Engineer Intern",
     "location": "SF; NYC (New York)",
     "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004"
-  },
-  {
-    "id": "sj:d17e5d11-0c99-4b04-8f93-f236cbf56190",
-    "company": "Absci",
-    "title": "AI Research Intern - Antibody Design",
-    "location": "NYC (New York)",
-    "url": "https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true"
   },
   {
     "id": "sj:d14b5b14-0f14-471d-a7f2-84f89afe4ccd",
@@ -875,6 +861,13 @@
     "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254832"
   },
   {
+    "id": "sj:7a2b98bd-4c92-48a7-b78c-d42a8b3530fd",
+    "company": "Booz Allen",
+    "title": "Quantum Computing Research Intern",
+    "location": "Washington, DC (Washington DC / Central NJ)",
+    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254831"
+  },
+  {
     "id": "sj:da1913e7-ef1a-4e83-a101-c84476090344",
     "company": "Samsung Research America",
     "title": "AI Wireless Research Intern",
@@ -1134,6 +1127,55 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:eea8be04-2efd-449f-a4cf-c568e500fdf4",
+    "company": "Allianz",
+    "title": "Performance Analyst Intern",
+    "location": "Richmond, VA (Other)",
+    "url": "https://internal-careers.allianz.com/job/Richmond-Performance-Analyst-Intern-VA-23233/1460035833/?ats=successfactors"
+  },
+  {
+    "id": "sj:6f447642-ee1c-4555-959c-ac12be73db57",
+    "company": "Allianz",
+    "title": "AIM Investment Systems Analyst Intern",
+    "location": "Minneapolis, MN (Other)",
+    "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors"
+  },
+  {
+    "id": "sj:b8483b05-2c3b-464c-98b4-68b2beede3ad",
+    "company": "Allianz",
+    "title": "Graduate Data Science Intern",
+    "location": "Minneapolis, MN (Other)",
+    "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors"
+  },
+  {
+    "id": "sj:81260ca4-f97c-40e1-81ba-3cfe99d0315a",
+    "company": "Allianz",
+    "title": "Digital Platforms Intern",
+    "location": "Richmond, VA (Other)",
+    "url": "https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors"
+  },
+  {
+    "id": "sj:1649ce2c-8189-4cc5-b591-00ee9542d7fc",
+    "company": "Allianz",
+    "title": "Business Analyst Intern",
+    "location": "Richmond, VA (Other)",
+    "url": "https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors"
+  },
+  {
+    "id": "sj:3d203165-dae4-4ac1-a4df-77c86f832af6",
+    "company": "Allianz",
+    "title": "Data Science Intern",
+    "location": "Richmond, VA (Other)",
+    "url": "https://internal-careers.allianz.com/job/Richmond-Data-Science-Intern-VA-23233/1460032433/?ats=successfactors"
+  },
+  {
+    "id": "sj:f644a733-2af7-4cd0-9f5d-a5c4cf759466",
+    "company": "TikTok",
+    "title": "Machine Learning Engineer Project Intern - Global Monetization Product and Technology",
+    "location": "San Jose, CA (Other)",
+    "url": "https://lifeattiktok.com/search/7716921021072296245"
+  },
+  {
     "id": "sj:f6922c6c-c6de-4955-8617-ed66b1eea2a6",
     "company": "BioMarin",
     "title": "Data Management Science Intern",
@@ -1146,6 +1188,20 @@
     "title": "ADAS Product Benchmarking & Analytics Intern",
     "location": "Newark, CA (Other)",
     "url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007"
+  },
+  {
+    "id": "sj:b7f20f74-eee3-46f2-89dc-422b1b41baf1",
+    "company": "Motorola Solutions",
+    "title": "SES Support Operations Analyst Intern",
+    "location": "Rugby, UK (Other)",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Rugby-UK-ZUK107/SES-Support-Operations-Analyst----Intern-Placement-12-Months---Summer-27_R70829"
+  },
+  {
+    "id": "sj:e7e8da9f-9121-4252-b228-ed5715169dc6",
+    "company": "Elevance Health",
+    "title": "Commercial Product Development Intern",
+    "location": "Atlanta, GA (Other)",
+    "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994"
   },
   {
     "id": "sj:abdc6f0c-f102-47d3-b0c6-7a9378a2ba73",
@@ -1505,13 +1561,6 @@
     "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929"
   },
   {
-    "id": "sj:861a6ed1-bad9-4d89-bc7e-5e8c2022ddb1",
-    "company": "RTX",
-    "title": "Engine Diagnostics Analytics and Data Engineer Intern",
-    "location": "Connecticut; East Hartford, CT (Other)",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654"
-  },
-  {
     "id": "sj:7dc4ec01-5082-4ac8-a68a-fe8400ca9bae",
     "company": "RTX",
     "title": "Statistics & Data Analytics Intern",
@@ -1594,13 +1643,6 @@
     "title": "Data Science Intern",
     "location": "Huntsville, AL (Other)",
     "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304"
-  },
-  {
-    "id": "sj:b3ab30a1-a798-4bfe-a142-e67222dc89b9",
-    "company": "T-Mobile",
-    "title": "Software Engineering AI & Data Intelligence Intern",
-    "location": "Bellevue, WA (Other)",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364"
   },
   {
     "id": "sj:1ef13ad3-5d4b-4911-8d51-49546d1b1efa",
@@ -1867,13 +1909,6 @@
     "title": "Business Analyst Intern",
     "location": "Akron, OH (Other)",
     "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Business-Analyst-Intern--Remote-_REQ_84702"
-  },
-  {
-    "id": "sj:da867f52-e127-4236-bd9d-00ad6f0e8184",
-    "company": "The Aerospace Corporation",
-    "title": "Data Engineer Intern",
-    "location": "Colorado Springs, CO (Other)",
-    "url": "https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343"
   },
   {
     "id": "sj:b4b316f2-73f4-4cbc-acd9-c0cc67ba0d78",
@@ -2287,13 +2322,6 @@
     "title": "Software Engineer Intern - Information Systems",
     "location": "San Jose, CA (Other)",
     "url": "https://job-boards.greenhouse.io/muonspace/jobs/5293973007"
-  },
-  {
-    "id": "sj:d3d5d456-9dea-4206-a7a1-3c53ec6ba1c4",
-    "company": "Stratolaunch",
-    "title": "Business Intelligence & Systems Analyst Intern",
-    "location": "Mojave, CA (Other)",
-    "url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5480612008"
   },
   {
     "id": "sj:e3e929ab-e394-4415-9e80-2b0eba7fbeea",
@@ -3470,33 +3498,5 @@
     "title": "Product Analyst Intern",
     "location": "Columbus, OH (Other)",
     "url": "https://jobs.ashbyhq.com/telus-digital/e1dfd8b7-fb8a-4ce9-957f-0706b13195c7/application?embed=true"
-  },
-  {
-    "id": "sj:bbd6e777-012d-4311-bbee-2f7372acaa9d",
-    "company": "Brunswick",
-    "title": "Product Management Intern - Oils & Lubricants",
-    "location": "Fond du Lac, WI (Other)",
-    "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Product-Management-Intern---Oils---Lubricants_JR-051213"
-  },
-  {
-    "id": "sj:b3e5cba2-cc35-4da5-88b4-0dcc462d5536",
-    "company": "Procter & Gamble",
-    "title": "Data & AI Engineering Intern",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data---AI-Engineering-Internship_R000157499"
-  },
-  {
-    "id": "sj:4a6c8dec-bbc4-43b8-a768-fbedfacf95d3",
-    "company": "Procter & Gamble",
-    "title": "Data Scientist Intern",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Scientist--Master-s-Degree--Internship_R000157504"
-  },
-  {
-    "id": "sj:355a0760-208b-425c-9769-6bd234775cfa",
-    "company": "Procter & Gamble",
-    "title": "IT Engineering Internship - Software, Platform, Network",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503"
   }
 ]
