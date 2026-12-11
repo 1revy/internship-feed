@@ -1,5 +1,33 @@
 [
   {
+    "id": "sj:bbd6e777-012d-4311-bbee-2f7372acaa9d",
+    "company": "Brunswick",
+    "title": "Product Management Intern - Oils & Lubricants",
+    "location": "Fond du Lac, WI (Other)",
+    "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Product-Management-Intern---Oils---Lubricants_JR-051213"
+  },
+  {
+    "id": "sj:b3e5cba2-cc35-4da5-88b4-0dcc462d5536",
+    "company": "Procter & Gamble",
+    "title": "Data & AI Engineering Intern",
+    "location": "Cincinnati, OH (Other)",
+    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data---AI-Engineering-Internship_R000157499"
+  },
+  {
+    "id": "sj:4a6c8dec-bbc4-43b8-a768-fbedfacf95d3",
+    "company": "Procter & Gamble",
+    "title": "Data Scientist Intern",
+    "location": "Cincinnati, OH (Other)",
+    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Scientist--Master-s-Degree--Internship_R000157504"
+  },
+  {
+    "id": "sj:355a0760-208b-425c-9769-6bd234775cfa",
+    "company": "Procter & Gamble",
+    "title": "IT Engineering Internship - Software, Platform, Network",
+    "location": "Cincinnati, OH (Other)",
+    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503"
+  },
+  {
     "id": "sj:fc548cb2-6ef0-4989-985c-dcdcc863281d",
     "company": "C3.ai",
     "title": "Data Scientist Intern",
@@ -91,6 +119,34 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Remote/System-Software-Engineering-Intern--GPU---2027_JR2025334"
   },
   {
+    "id": "sj:f4e4dde0-3bcd-459d-af05-55e17d869e79",
+    "company": "Amazon",
+    "title": "Software Development Engineer Intern",
+    "location": "Edinburgh, UK (Other)",
+    "url": "https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh"
+  },
+  {
+    "id": "sj:a61c521f-3582-4b4f-a2f0-eea742a75834",
+    "company": "Mott MacDonald",
+    "title": "GIS Intern",
+    "location": "Charleston, WV (Other)",
+    "url": "https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors"
+  },
+  {
+    "id": "sj:b19bf617-b366-4afb-8982-916f11242630",
+    "company": "TikTok",
+    "title": "Machine Learning Engineer Intern - TikTok Privacy and Security",
+    "location": "San Jose, CA (Other)",
+    "url": "https://lifeattiktok.com/search/7717552744619428101"
+  },
+  {
+    "id": "sj:cfb124ef-fcaf-413e-9659-e14ec78a9ee1",
+    "company": "BNSF Railway",
+    "title": "Tech Intern",
+    "location": "Remote in USA; Fort Worth, TX (Other)",
+    "url": "https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors"
+  },
+  {
     "id": "sj:d9789bac-0821-4e2b-b4b0-2396260a8401",
     "company": "Synopsys",
     "title": "Technical Engineering Intern",
@@ -117,6 +173,34 @@
     "title": "Statistician Intern",
     "location": "Witney, UK (Other)",
     "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistician-Internship---Year-in-industry-placement---start-mid-2027_31169596"
+  },
+  {
+    "id": "sj:8b8f508d-e151-405f-aeb7-52b27a42f5b5",
+    "company": "Bose",
+    "title": "Audio Machine Learning Research Intern - Summer 2027",
+    "location": "Framingham, MA (Other)",
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455"
+  },
+  {
+    "id": "sj:d39beb77-3c15-49b6-8a52-40a711874804",
+    "company": "Northrop Grumman",
+    "title": "Software Engineer Intern",
+    "location": "Chantilly, VA (Other)",
+    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870"
+  },
+  {
+    "id": "sj:39c7aca8-87cc-470a-a2e1-317537662ffc",
+    "company": "Haleon",
+    "title": "Supply Chain & Logistics Industrial Placement Intern",
+    "location": "Weybridge, UK (Other)",
+    "url": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/Weybridge-St-Georges-Avenue/Supply-Chain---Logistics-Industrial-Placement_547606"
+  },
+  {
+    "id": "sj:c98b1162-e77b-4cbf-8b5a-7011f5d17a9c",
+    "company": "Genentech",
+    "title": "Scientific Reasoning & Agents Intern",
+    "location": "South SF (Other)",
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027"
   },
   {
     "id": "sj:6311b3fa-f1d8-4ee8-8307-afdc66368ab6",
@@ -159,6 +243,13 @@
     "title": "Software Engineer Intern",
     "location": "King of Prussia, PA (Other)",
     "url": "https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us"
+  },
+  {
+    "id": "sj:0664462a-9d7a-4e2a-8b85-6e48306bd423",
+    "company": "Universal Health Services",
+    "title": "Software Engineer Intern",
+    "location": "King of Prussia, PA (Other)",
+    "url": "https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us"
   },
   {
     "id": "sj:2b21a956-c258-4d06-9442-300f3dc6d5fc",
@@ -243,6 +334,13 @@
     "title": "Cloud Developer Intern",
     "location": "Falls Church, VA (Other)",
     "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3"
+  },
+  {
+    "id": "sj:1b4c62fa-cacc-4b8f-83f9-0b6e8ba11151",
+    "company": "Adobe",
+    "title": "Design Engineer Intern",
+    "location": "SF; San Jose, CA (Other)",
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616"
   },
   {
     "id": "sj:fd81afc7-2e8c-4ba3-bee3-64de0a2f57ba",
@@ -623,13 +721,6 @@
     "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"
   },
   {
-    "id": "sj:d97fdebd-ff83-49bc-be7c-ef097c4ef136",
-    "company": "Johns Hopkins Applied Physics Laboratory",
-    "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
-    "location": "Laurel, MD (Other)",
-    "url": "https://careers.jhuapl.edu/jobs/61308?icims=1&lang=en-us"
-  },
-  {
     "id": "sj:3dae7c70-da42-46cf-b5cd-6111792c080c",
     "company": "Integration Innovation (i3)",
     "title": "Software Engineering Intern",
@@ -691,13 +782,6 @@
     "title": "Software Engineer Intern",
     "location": "Lynnwood, WA (Other)",
     "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036"
-  },
-  {
-    "id": "sj:68e52937-1caf-43ac-914a-cb537094b82a",
-    "company": "T-Mobile",
-    "title": "Software Engineer Intern",
-    "location": "Atlanta, GA (Other)",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169"
   },
   {
     "id": "sj:d3e4e5ce-da04-4b63-8271-001ce4b0123c",
@@ -1223,13 +1307,6 @@
     "title": "Software or Computer Engineer Intern",
     "location": "Fairmont, MN (Other)",
     "url": "https://careers.itw.com/global/en/job/JR11356"
-  },
-  {
-    "id": "sj:a6e7484a-77b3-4267-ac3d-8200ef4a75c1",
-    "company": "Amazon",
-    "title": "Software Development Engineer Intern - Artificial General Intelligence",
-    "location": "Boston, MA; Seattle, WA; Bellevue, WA; Sunnyvale, CA (Other)",
-    "url": "https://amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027"
   },
   {
     "id": "sj:95a334fe-a4fa-4bb9-8388-e02bf718a1d7",
@@ -2849,13 +2926,6 @@
     "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Cheadle/XMLNAME-2027-Software-Engineering-Apprentice_R0337863"
   },
   {
-    "id": "sj:326100ad-000e-45bb-b619-347263128bdc",
-    "company": "Zurn Elkay Water Solutions",
-    "title": "Sales Analytics Intern",
-    "location": "Milwaukee, WI (Other)",
-    "url": "https://elkay.wd1.myworkdayjobs.com/Elkay_External/job/Milwaukee-WI/Sales-Analytics-Intern--Summer-2027-_REQ-020015-1"
-  },
-  {
     "id": "sj:b5be1176-4a77-4aa0-a229-cb9959886d0a",
     "company": "Expedia Group",
     "title": "Software Development Engineer Intern",
@@ -2980,13 +3050,6 @@
     "title": "Software Engineering Co-op",
     "location": "San Diego, CA (Other)",
     "url": "https://peraton.jibeapply.com/jobs/171547?icims=1"
-  },
-  {
-    "id": "sj:cdebfd0a-6bc1-4ec9-904b-67106dabdb42",
-    "company": "Waymo",
-    "title": "Planner Machine Learning Intern",
-    "location": "SF (Other)",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8234876"
   },
   {
     "id": "sj:adc756c8-eec3-41e4-b9a6-a13e34b5768f",
@@ -3911,13 +3974,6 @@
     "title": "Multi-Cloud CDN Scheduling Platform Engineer Intern - CDN Platform",
     "location": "San Jose, CA (Other)",
     "url": "https://jobs.bytedance.com/en/position/7673636205233490181/detail"
-  },
-  {
-    "id": "sj:3bb608c1-4704-4fe1-a877-eaf540f90cc1",
-    "company": "Specter Aerospace",
-    "title": "Full Stack Developer Co-op",
-    "location": "Boston, MA; Peabody, MA (Other)",
-    "url": "https://specteraerospace.bamboohr.com/careers/122/"
   },
   {
     "id": "sj:aa733ff3-312d-4f91-935f-9b74817edc2b",
