@@ -1,5 +1,12 @@
 [
   {
+    "id": "sj:8c031ce3-5d35-4d85-8a0f-2238f34fd2b8",
+    "company": "The Clearing House",
+    "title": "Data & AI Intern",
+    "location": "Winston-Salem, NC; NYC (New York)",
+    "url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251"
+  },
+  {
     "id": "sj:59f715e6-566f-4ef8-864c-49081924e9d2",
     "company": "iCapital Network",
     "title": "Business Solutions Intern",
@@ -271,6 +278,20 @@
     "title": "Engineering Intern",
     "location": "NYC (New York)",
     "url": "https://boards.greenhouse.io/geniussports/jobs/7988854003"
+  },
+  {
+    "id": "sj:a82291b6-25d8-4b60-a8c6-3b53f59eb558",
+    "company": "The Clearing House",
+    "title": "Real-Time Payments Intern",
+    "location": "Winston-Salem, NC; NYC (New York)",
+    "url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259"
+  },
+  {
+    "id": "sj:3309f630-f2fa-4dc7-a6dd-a0372d81cdb9",
+    "company": "The Clearing House",
+    "title": "Chips Tech Intern",
+    "location": "Winston-Salem, NC; NYC (New York)",
+    "url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252"
   },
   {
     "id": "sj:14310319-b6b8-43fb-a35c-ed6927541957",
@@ -756,13 +777,6 @@
     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-full-stack/27595/99856180864"
   },
   {
-    "id": "sj:a767329d-41e2-4902-a15c-d28cb21ad5e1",
-    "company": "The Voleon Group",
-    "title": "Software Engineer Intern",
-    "location": "Berkeley, CA; NYC (New York)",
-    "url": "https://jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6/application?embed=true"
-  },
-  {
     "id": "sj:14e51d14-067b-43b8-80cf-dcf3c6893565",
     "company": "Notion",
     "title": "Software Engineer Intern - Summer 2027",
@@ -1127,6 +1141,34 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:b3403258-e475-413a-95d2-36c544895c93",
+    "company": "Tesla",
+    "title": "Product Engineer Intern - Applications Engineering",
+    "location": "Fremont, CA (Other)",
+    "url": "https://www.tesla.com/careers/search/job/292724"
+  },
+  {
+    "id": "sj:3e3e0ced-0aa4-4a94-80a9-5475332cbc44",
+    "company": "Pinterest",
+    "title": "Product Manager Intern",
+    "location": "SF (Other)",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069"
+  },
+  {
+    "id": "sj:8a068496-ad18-49bf-b2be-cfa5b9ea3912",
+    "company": "Port Authority NY NJ",
+    "title": "Summer Intern - Data Analysis & Performance Reporting",
+    "location": "Jersey City, NJ (Other)",
+    "url": "https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false"
+  },
+  {
+    "id": "sj:3dc7e2e7-7d88-408e-b4e4-5101badc4f38",
+    "company": "TikTok",
+    "title": "AI Product Manager Intern",
+    "location": "San Jose, CA (Other)",
+    "url": "https://lifeattiktok.com/search/7717548092419442949"
+  },
+  {
     "id": "sj:eea8be04-2efd-449f-a4cf-c568e500fdf4",
     "company": "Allianz",
     "title": "Performance Analyst Intern",
@@ -1153,13 +1195,6 @@
     "title": "Digital Platforms Intern",
     "location": "Richmond, VA (Other)",
     "url": "https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors"
-  },
-  {
-    "id": "sj:1649ce2c-8189-4cc5-b591-00ee9542d7fc",
-    "company": "Allianz",
-    "title": "Business Analyst Intern",
-    "location": "Richmond, VA (Other)",
-    "url": "https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors"
   },
   {
     "id": "sj:3d203165-dae4-4ac1-a4df-77c86f832af6",
@@ -1202,13 +1237,6 @@
     "title": "Commercial Product Development Intern",
     "location": "Atlanta, GA (Other)",
     "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994"
-  },
-  {
-    "id": "sj:abdc6f0c-f102-47d3-b0c6-7a9378a2ba73",
-    "company": "Richmond National",
-    "title": "Data Intern - IT Department",
-    "location": "Glen Allen, VA (Other)",
-    "url": "https://richmondnationalservices.applytojob.com/apply/J4Hlwr0SLW/IT-Data-Internship"
   },
   {
     "id": "sj:b98b446a-4517-4305-9e24-2a7ba35c33ef",
@@ -1545,13 +1573,6 @@
     "title": "Data Science Intern",
     "location": "Remote in USA (Other)",
     "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1"
-  },
-  {
-    "id": "sj:3aa5e0ec-86fc-4b98-8172-3e97fe27c59a",
-    "company": "Philips",
-    "title": "Service Operations Intern",
-    "location": "Bedford, MA (Other)",
-    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710"
   },
   {
     "id": "sj:d399c341-4a3c-4c0f-96e3-69859255bb3e",
@@ -2415,13 +2436,6 @@
     "url": "https://i3-corps.jibeapply.com/jobs/5490?icims=1&lang=en-us"
   },
   {
-    "id": "sj:c86c9881-be39-476e-bd6e-cea47d90c1c4",
-    "company": "Biodesix",
-    "title": "Data Analytics & Business Intelligence Intern",
-    "location": "Louisville, CO (Other)",
-    "url": "https://www.biodesix.com/careers/current-openings?gh_jid=4485182009"
-  },
-  {
     "id": "sj:bd1b4d1a-84e5-40d5-8a7e-517d1e227f85",
     "company": "Badger Meter",
     "title": "Product Management Intern",
@@ -2469,13 +2483,6 @@
     "title": "Managed Data Services Intern - Ilevel - GP Mds",
     "location": "Dallas, TX (Other)",
     "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--iLevel---GP-MDS_332651-1"
-  },
-  {
-    "id": "sj:30f3d124-8689-4553-8520-4e6bfee3b9a6",
-    "company": "Uline",
-    "title": "Marketing Intern",
-    "location": "Waukegan, IL; Milwaukee, WI; Glenview, IL; Pleasant Prairie, WI; Kenosha, WI (Other)",
-    "url": "https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Marketing-Internship---Summer-2027_R268946"
   },
   {
     "id": "sj:e1429183-8700-4ba3-819a-ec28f19d89d1",
@@ -3491,12 +3498,5 @@
     "title": "Data Engineering Co-op",
     "location": "United States (Other)",
     "url": "https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors"
-  },
-  {
-    "id": "sj:25fa3cf0-19e1-48c4-a10b-cd91ace49138",
-    "company": "TELUS Digital",
-    "title": "Product Analyst Intern",
-    "location": "Columbus, OH (Other)",
-    "url": "https://jobs.ashbyhq.com/telus-digital/e1dfd8b7-fb8a-4ce9-957f-0706b13195c7/application?embed=true"
   }
 ]
