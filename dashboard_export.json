@@ -1561,13 +1561,6 @@
     "url": "https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594"
   },
   {
-    "id": "sj:ac439b9e-f181-49b4-8c99-d03558039e49",
-    "company": "Northrop Grumman",
-    "title": "AI and Data Analyst Intern",
-    "location": "Falls Church, VA (Other)",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262"
-  },
-  {
     "id": "sj:4086daaa-9c7d-431c-99b0-11b9e21952b8",
     "company": "Underwriters Laboratories",
     "title": "Data Science Intern",
@@ -3498,5 +3491,12 @@
     "title": "Data Engineering Co-op",
     "location": "United States (Other)",
     "url": "https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors"
+  },
+  {
+    "id": "sj:25fa3cf0-19e1-48c4-a10b-cd91ace49138",
+    "company": "TELUS Digital",
+    "title": "Product Analyst Intern",
+    "location": "Columbus, OH (Other)",
+    "url": "https://jobs.ashbyhq.com/telus-digital/e1dfd8b7-fb8a-4ce9-957f-0706b13195c7/application?embed=true"
   }
 ]
