@@ -1,40 +1,5 @@
 [
   {
-    "id": "sj:bbd6e777-012d-4311-bbee-2f7372acaa9d",
-    "company": "Brunswick",
-    "title": "Product Management Intern - Oils & Lubricants",
-    "location": "Fond du Lac, WI (Other)",
-    "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Product-Management-Intern---Oils---Lubricants_JR-051213"
-  },
-  {
-    "id": "sj:b3e5cba2-cc35-4da5-88b4-0dcc462d5536",
-    "company": "Procter & Gamble",
-    "title": "Data & AI Engineering Intern",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data---AI-Engineering-Internship_R000157499"
-  },
-  {
-    "id": "sj:4a6c8dec-bbc4-43b8-a768-fbedfacf95d3",
-    "company": "Procter & Gamble",
-    "title": "Data Scientist Intern",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Scientist--Master-s-Degree--Internship_R000157504"
-  },
-  {
-    "id": "sj:355a0760-208b-425c-9769-6bd234775cfa",
-    "company": "Procter & Gamble",
-    "title": "IT Engineering Internship - Software, Platform, Network",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503"
-  },
-  {
-    "id": "sj:fc548cb2-6ef0-4989-985c-dcdcc863281d",
-    "company": "C3.ai",
-    "title": "Data Scientist Intern",
-    "location": "Redwood City, CA (Other)",
-    "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8738917002"
-  },
-  {
     "id": "sj:a8fce259-7cd2-44ea-a7ab-787260c1308e",
     "company": "Vanguard",
     "title": "Data Science Intern - Information Technology",
@@ -287,13 +252,6 @@
     "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594"
   },
   {
-    "id": "sj:aa0cc7b8-a400-4153-9a86-e7e7425e3736",
-    "company": "Northrop Grumman",
-    "title": "Software Engineer Intern",
-    "location": "Melbourne, FL (Other)",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952"
-  },
-  {
     "id": "sj:94cc829e-89ec-46d2-b39a-3c7032fe7fef",
     "company": "T-Mobile",
     "title": "Software Engineer Intern",
@@ -532,25 +490,11 @@
     "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003"
   },
   {
-    "id": "sj:d7921e2b-0c8a-4d12-8423-ca53451054b6",
-    "company": "Persona AI",
-    "title": "Reinforcement Learning Engineer Intern",
-    "location": "Houston, TX; Pensacola, FL (Other)",
-    "url": "https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb/application?embed=true"
-  },
-  {
     "id": "sj:8383d2e6-d632-42ce-a63a-7b25c42295fd",
     "company": "Samsung Research America",
     "title": "Machine Learning Research Engineer Intern - AI Agent Security",
     "location": "Mountain View, CA (Other)",
     "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002"
-  },
-  {
-    "id": "sj:c4a06386-3bb3-43fb-9952-3b64ef117cc6",
-    "company": "Persona AI",
-    "title": "Perception Engineer Intern",
-    "location": "Houston, TX; Pensacola, FL (Other)",
-    "url": "https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true"
   },
   {
     "id": "sj:5774c34f-d7bb-4224-ad92-641e5da1f0e6",
@@ -726,13 +670,6 @@
     "title": "Software Engineering Intern",
     "location": "Atlanta, GA (Other)",
     "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383978"
-  },
-  {
-    "id": "sj:baff9cfe-e20f-4d09-a6fd-3ae6f3e514e3",
-    "company": "NVIDIA",
-    "title": "Research Intern - Monai-Physio",
-    "location": "Durham, NC (Other)",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436"
   },
   {
     "id": "sj:ba74c644-11a0-4ad4-8c21-43724acf6fdc",
@@ -1874,13 +1811,6 @@
     "title": "AI Engineering Design Intern for Facility Design",
     "location": "Jacksonville, FL (Other)",
     "url": "https://careers.haskell.com/jobs/7415?icims=1&lang=en-us"
-  },
-  {
-    "id": "sj:85e39c78-3214-458c-8c40-cb7cf34d83a1",
-    "company": "Persona AI",
-    "title": "Humanoid Robotics Software Intern",
-    "location": "Houston, TX; Pensacola, FL (Other)",
-    "url": "https://jobs.ashbyhq.com/persona.ai/8a866ae6-613e-4d46-af2d-7dc13eb926bb/application?embed=true"
   },
   {
     "id": "sj:60fd1301-4412-4891-b853-6eec26f242df",
