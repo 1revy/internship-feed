@@ -875,13 +875,6 @@
     "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254832"
   },
   {
-    "id": "sj:7a2b98bd-4c92-48a7-b78c-d42a8b3530fd",
-    "company": "Booz Allen",
-    "title": "Quantum Computing Research Intern",
-    "location": "Washington, DC (Washington DC / Central NJ)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254831"
-  },
-  {
     "id": "sj:da1913e7-ef1a-4e83-a101-c84476090344",
     "company": "Samsung Research America",
     "title": "AI Wireless Research Intern",
@@ -1302,13 +1295,6 @@
     "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857"
   },
   {
-    "id": "sj:6fc6923a-dcf3-42fe-b3d5-da5f791dfacc",
-    "company": "Booz Allen",
-    "title": "Systems Engineer Intern",
-    "location": "Fort Walton Beach, FL (Other)",
-    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053"
-  },
-  {
     "id": "sj:5e4c77be-be54-4ef3-8b6b-6d5e8c433058",
     "company": "Smartsheet",
     "title": "Product Management Intern - Vsactual Team",
@@ -1356,13 +1342,6 @@
     "title": "Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
     "location": "Warren, MI (Other)",
     "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575"
-  },
-  {
-    "id": "sj:f6d3db40-4cc1-4bf9-b809-a3cc4fa9660b",
-    "company": "Persona AI",
-    "title": "Data Collection Engineer Intern",
-    "location": "Houston, TX (Other)",
-    "url": "https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true"
   },
   {
     "id": "sj:64fc9e4f-45be-4e8b-96fc-534ec549c7dd",
@@ -1652,13 +1631,6 @@
     "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042"
   },
   {
-    "id": "sj:c7579e78-6287-4eb5-83d1-2fc8dcb2519e",
-    "company": "Parsons",
-    "title": "Data Science Intern",
-    "location": "Huntsville, AL (Other)",
-    "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304"
-  },
-  {
     "id": "sj:1ef13ad3-5d4b-4911-8d51-49546d1b1efa",
     "company": "Applied Materials",
     "title": "Product Line Management Intern",
@@ -1692,13 +1664,6 @@
     "title": "Software Engineer Intern - Connected Systems",
     "location": "Palo Alto, CA; Irvine, CA (Other)",
     "url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true"
-  },
-  {
-    "id": "sj:885cd65a-3156-469d-9e61-e2622f872483",
-    "company": "Elevance Health",
-    "title": "Behavioral Health Product Management Intern",
-    "location": "Atlanta, GA (Other)",
-    "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1"
   },
   {
     "id": "sj:54657553-fc79-4a87-bb9f-bbe6838d4a4e",
@@ -3498,5 +3463,40 @@
     "title": "Product Analyst Intern",
     "location": "Columbus, OH (Other)",
     "url": "https://jobs.ashbyhq.com/telus-digital/e1dfd8b7-fb8a-4ce9-957f-0706b13195c7/application?embed=true"
+  },
+  {
+    "id": "sj:bbd6e777-012d-4311-bbee-2f7372acaa9d",
+    "company": "Brunswick",
+    "title": "Product Management Intern - Oils & Lubricants",
+    "location": "Fond du Lac, WI (Other)",
+    "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Product-Management-Intern---Oils---Lubricants_JR-051213"
+  },
+  {
+    "id": "sj:b3e5cba2-cc35-4da5-88b4-0dcc462d5536",
+    "company": "Procter & Gamble",
+    "title": "Data & AI Engineering Intern",
+    "location": "Cincinnati, OH (Other)",
+    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data---AI-Engineering-Internship_R000157499"
+  },
+  {
+    "id": "sj:4a6c8dec-bbc4-43b8-a768-fbedfacf95d3",
+    "company": "Procter & Gamble",
+    "title": "Data Scientist Intern",
+    "location": "Cincinnati, OH (Other)",
+    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Scientist--Master-s-Degree--Internship_R000157504"
+  },
+  {
+    "id": "sj:355a0760-208b-425c-9769-6bd234775cfa",
+    "company": "Procter & Gamble",
+    "title": "IT Engineering Internship - Software, Platform, Network",
+    "location": "Cincinnati, OH (Other)",
+    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503"
+  },
+  {
+    "id": "sj:fc548cb2-6ef0-4989-985c-dcdcc863281d",
+    "company": "C3.ai",
+    "title": "Data Scientist Intern",
+    "location": "Redwood City, CA (Other)",
+    "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8738917002"
   }
 ]
