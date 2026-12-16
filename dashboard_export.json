@@ -427,13 +427,6 @@
     "url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true"
   },
   {
-    "id": "sj:fffb6316-7e52-49fb-a4d3-871c62db7ace",
-    "company": "Genentech",
-    "title": "Summer Intern - AI for Drug Discovery",
-    "location": "NYC (New York)",
-    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1"
-  },
-  {
     "id": "sj:42d26e6e-582f-40ae-a167-aaf309234ec3",
     "company": "Netflix",
     "title": "Machine Learning/Artificial Intelligence Scientist Intern",
@@ -1008,18 +1001,18 @@
     "url": "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101"
   },
   {
-    "id": "sj:efc72886-e937-4357-bace-5a8e13b884b8",
-    "company": "Axon",
-    "title": "Software Engineer Intern",
-    "location": "London, UK (London / Paris)",
-    "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/8159006003"
-  },
-  {
     "id": "sj:939451e2-8c78-4360-b92b-ed64ad9dbd93",
     "company": "Deliveroo",
     "title": "Software Engineer Intern",
     "location": "London, UK (London / Paris)",
     "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8398982"
+  },
+  {
+    "id": "sj:a0a3bca0-4377-4112-a099-a6e7b2676790",
+    "company": "Amazon",
+    "title": "Associate Delivery Consultant Intern - Professional Services A2C Delivery",
+    "location": "London, UK (London / Paris)",
+    "url": "https://amazon.jobs/en/jobs/10572959/associate-delivery-consultant-intern-professional-services-a2c-delivery-2027"
   },
   {
     "id": "sj:e7dcd505-2d1c-4e95-8afb-68a14ae0ad14",
@@ -1183,6 +1176,13 @@
     "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713"
   },
   {
+    "id": "sj:afb0e1f7-4994-4672-bbec-8ba7e0a5d904",
+    "company": "ASML",
+    "title": "Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence",
+    "location": "Austin, TX (Other)",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195"
+  },
+  {
     "id": "sj:ca746136-3d87-47e5-97a9-80a930c9e967",
     "company": "Tesla",
     "title": "Content Integration Engineer Intern - Vehicle Firmware",
@@ -1216,13 +1216,6 @@
     "title": "Data Science & Software Engineer Intern",
     "location": "Leatherhead, UK (Other)",
     "url": "https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply"
-  },
-  {
-    "id": "sj:8912f875-586b-4416-9d66-bf20d4607d35",
-    "company": "Invenergy",
-    "title": "Data Engineer Intern - Operations Engineering",
-    "location": "Chicago, IL (Other)",
-    "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1"
   },
   {
     "id": "sj:7c0852a6-c318-4991-b967-971ce5d678b4",
@@ -1468,13 +1461,6 @@
     "title": "Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
     "location": "Warren, MI (Other)",
     "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575"
-  },
-  {
-    "id": "sj:64fc9e4f-45be-4e8b-96fc-534ec549c7dd",
-    "company": "Sanofi",
-    "title": "Operational Excellence Digital Analytics Co-op",
-    "location": "Framingham, MA (Other)",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1"
   },
   {
     "id": "sj:55321ce4-62d4-4cbc-89f2-663dd4c945f9",
@@ -1834,13 +1820,6 @@
     "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034"
   },
   {
-    "id": "sj:81191f87-99a3-4e94-bd72-145a5adae971",
-    "company": "State Street",
-    "title": "Liquidity Product Intern - Liquidity Product Team",
-    "location": "Boston, MA (Other)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794"
-  },
-  {
     "id": "sj:b44be16e-b3b2-479a-9bfe-64543a7474ca",
     "company": "Arch Capital Group",
     "title": "Digital Product Management Intern",
@@ -1860,13 +1839,6 @@
     "title": "Data Analyst Intern",
     "location": "Jacksonville, FL (Other)",
     "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950"
-  },
-  {
-    "id": "sj:6f6febf6-fe27-448c-ac9e-cd92c1a3c72d",
-    "company": "Roche",
-    "title": "Product Definition Intern - Multiple Teams",
-    "location": "Santa Clara, CA (Other)",
-    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Product-Definition----Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-130687"
   },
   {
     "id": "sj:82acafcd-20ce-4601-8a04-ab8517a52d71",
@@ -2259,13 +2231,6 @@
     "title": "IT AI Process Innovation Intern - Business Intelligence",
     "location": "Irvine, CA (Other)",
     "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/IT--Business-Intelligence--AI-Process-Innovation-Intern_R0013666"
-  },
-  {
-    "id": "sj:a67555c6-f59e-4950-833b-08c923e8a03f",
-    "company": "CVS Health",
-    "title": "Store Brands Corporate Internship",
-    "location": "Woonsocket, RI (Other)",
-    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Store-Brands-Corporate-Internship---Summer-2027_R1106847"
   },
   {
     "id": "sj:d7f49d9d-c256-435c-90cc-13a2113ea090",
@@ -3367,13 +3332,6 @@
     "url": "https://jobs.ashbyhq.com/hadrian-automation/f718bcfe-3f5b-4682-a294-697499caf813/application?embed=true"
   },
   {
-    "id": "sj:48c0bb4b-9270-49f7-8ef8-72f592c37b0a",
-    "company": "Momentive",
-    "title": "Data Science Intern - Enterprise Reporting & Analytics",
-    "location": "Niskayuna, NY (Other)",
-    "url": "https://momentive.wd1.myworkdayjobs.com/MC/job/US-NY-Niskayuna/Summer-2027-Intern---Enterprise-Reporting---Analytics---Data-Science_R9807-1"
-  },
-  {
     "id": "sj:721548ed-6f3b-4fc1-ae29-76461872f99a",
     "company": "DriveTime",
     "title": "Data Science Intern - Summer 2027",
@@ -3498,5 +3456,47 @@
     "title": "Product Management Intern - Summer 2027",
     "location": "Chicago, IL; Northfield, IL (Other)",
     "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Northfield-Illinois/Product-Management-Intern---Summer-2027_R2616983"
+  },
+  {
+    "id": "sj:6fdf122b-0104-4446-9555-cc2d2eb22573",
+    "company": "Skyworks",
+    "title": "Data Engineering Co-op",
+    "location": "United States (Other)",
+    "url": "https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors"
+  },
+  {
+    "id": "sj:bbd6e777-012d-4311-bbee-2f7372acaa9d",
+    "company": "Brunswick",
+    "title": "Product Management Intern - Oils & Lubricants",
+    "location": "Fond du Lac, WI (Other)",
+    "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Product-Management-Intern---Oils---Lubricants_JR-051213"
+  },
+  {
+    "id": "sj:b3e5cba2-cc35-4da5-88b4-0dcc462d5536",
+    "company": "Procter & Gamble",
+    "title": "Data & AI Engineering Intern",
+    "location": "Cincinnati, OH (Other)",
+    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data---AI-Engineering-Internship_R000157499"
+  },
+  {
+    "id": "sj:4a6c8dec-bbc4-43b8-a768-fbedfacf95d3",
+    "company": "Procter & Gamble",
+    "title": "Data Scientist Intern",
+    "location": "Cincinnati, OH (Other)",
+    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Scientist--Master-s-Degree--Internship_R000157504"
+  },
+  {
+    "id": "sj:355a0760-208b-425c-9769-6bd234775cfa",
+    "company": "Procter & Gamble",
+    "title": "IT Engineering Internship - Software, Platform, Network",
+    "location": "Cincinnati, OH (Other)",
+    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503"
+  },
+  {
+    "id": "sj:fc548cb2-6ef0-4989-985c-dcdcc863281d",
+    "company": "C3.ai",
+    "title": "Data Scientist Intern",
+    "location": "Redwood City, CA (Other)",
+    "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8738917002"
   }
 ]
