@@ -1,5 +1,12 @@
 [
   {
+    "id": "sj:45da6521-aa8f-45c9-9b7b-488927638d7f",
+    "company": "Port Authority NY NJ",
+    "title": "Summer Intern - Data Analytics & Digital Products",
+    "location": "NYC (New York)",
+    "url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false"
+  },
+  {
     "id": "sj:ceac94ba-0df2-496e-ad3c-b3d76650ae87",
     "company": "Metropolitan Transportation Authority",
     "title": "Open Data Engineer Intern",
@@ -1141,11 +1148,67 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:9a819415-9ae8-48b6-9f55-a2e29f9b264c",
+    "company": "Barracuda Networks",
+    "title": "Data Engineer Intern",
+    "location": "Campbell, CA (Other)",
+    "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false"
+  },
+  {
+    "id": "sj:5e1f07d2-7613-4242-90ca-dde27158dde3",
+    "company": "Amtrak",
+    "title": "System Engineer Intern",
+    "location": "Wilmington, DE (Other)",
+    "url": "https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors"
+  },
+  {
+    "id": "sj:77e6d126-6390-4314-bfaf-1b5bbba76a0e",
+    "company": "CareSource",
+    "title": "AI Healthcare Operations Intern",
+    "location": "Remote in USA (Other)",
+    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126"
+  },
+  {
+    "id": "sj:c984c8b9-20d3-4bcf-903a-d67c3ef4e1cf",
+    "company": "Cencora",
+    "title": "IT Software Development Intern",
+    "location": "Conshohocken, PA (Other)",
+    "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039"
+  },
+  {
     "id": "sj:d560bb66-c86c-4ce5-bf64-31bc2ad10284",
     "company": "WPS Health Solutions",
     "title": "Data Analyst Intern",
     "location": "Madison, WI (Other)",
     "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8"
+  },
+  {
+    "id": "sj:b7b678d5-32a9-4d71-8069-892689d8a9f5",
+    "company": "Caterpillar",
+    "title": "Product Management Intern",
+    "location": "Peterborough, UK (Other)",
+    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Product-Management---12-Month-Placement-Scheme_R0000388673"
+  },
+  {
+    "id": "sj:4c94b2c6-6332-42f1-92ba-db927a9b4f20",
+    "company": "T-Mobile",
+    "title": "AI Product Innovation Intern",
+    "location": "Bellevue, WA (Other)",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135"
+  },
+  {
+    "id": "sj:5ba747ea-ca4e-4461-ad60-fbaf626aabe4",
+    "company": "Roche",
+    "title": "Digital Pathology Intern",
+    "location": "Santa Clara, CA (Other)",
+    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718"
+  },
+  {
+    "id": "sj:4f01b4cb-bec6-4a9c-a5d4-b1585f100e04",
+    "company": "CrowdStrike",
+    "title": "Marketing and Analytics Launch Intern",
+    "location": "Redmond, WA; Sunnyvale, CA (Other)",
+    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600"
   },
   {
     "id": "sj:a89f9547-cc00-46e5-8834-dc05a3cd9ac1",
@@ -3024,13 +3087,6 @@
     "url": "https://synchronyfinancial.wd5.myworkdayjobs.com/University/job/Stamford-Hub/UConn-Stamford-Digital-Technology-Center-Intern---Summer-2027_2602661"
   },
   {
-    "id": "sj:d71cc21f-dabe-4071-b07e-81c42007e03e",
-    "company": "Franklin Electric",
-    "title": "Global Business Strategy Development Intern",
-    "location": "Fort Wayne, IN (Other)",
-    "url": "https://franklin-electric.pinpointhq.com/en/postings/a8e0afdd-63ce-4817-aaca-056018010f06?ats=pinpointhq"
-  },
-  {
     "id": "sj:b4aee133-62d1-422b-906d-3ccb6a5e95e4",
     "company": "Colgate-Palmolive",
     "title": "Digital Product Management Intern",
@@ -3442,61 +3498,5 @@
     "title": "Product Management Intern",
     "location": "Pleasanton, CA (Other)",
     "url": "https://blackhawknetwork.jibeapply.com/jobs/26869?icims=1"
-  },
-  {
-    "id": "sj:5f0b34c1-fcc7-46c2-9772-8e8ce4bd4f5f",
-    "company": "Oshkosh",
-    "title": "Product Management Intern",
-    "location": "Appleton, WI (Other)",
-    "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Appleton-Wisconsin-United-States/Product-Management-Intern--Summer-2027-_R49746"
-  },
-  {
-    "id": "sj:d3e9acbe-429c-41ea-ad4b-0536beab6782",
-    "company": "Medline",
-    "title": "Product Management Intern - Summer 2027",
-    "location": "Chicago, IL; Northfield, IL (Other)",
-    "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Northfield-Illinois/Product-Management-Intern---Summer-2027_R2616983"
-  },
-  {
-    "id": "sj:6fdf122b-0104-4446-9555-cc2d2eb22573",
-    "company": "Skyworks",
-    "title": "Data Engineering Co-op",
-    "location": "United States (Other)",
-    "url": "https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors"
-  },
-  {
-    "id": "sj:bbd6e777-012d-4311-bbee-2f7372acaa9d",
-    "company": "Brunswick",
-    "title": "Product Management Intern - Oils & Lubricants",
-    "location": "Fond du Lac, WI (Other)",
-    "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Product-Management-Intern---Oils---Lubricants_JR-051213"
-  },
-  {
-    "id": "sj:b3e5cba2-cc35-4da5-88b4-0dcc462d5536",
-    "company": "Procter & Gamble",
-    "title": "Data & AI Engineering Intern",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data---AI-Engineering-Internship_R000157499"
-  },
-  {
-    "id": "sj:4a6c8dec-bbc4-43b8-a768-fbedfacf95d3",
-    "company": "Procter & Gamble",
-    "title": "Data Scientist Intern",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Scientist--Master-s-Degree--Internship_R000157504"
-  },
-  {
-    "id": "sj:355a0760-208b-425c-9769-6bd234775cfa",
-    "company": "Procter & Gamble",
-    "title": "IT Engineering Internship - Software, Platform, Network",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503"
-  },
-  {
-    "id": "sj:fc548cb2-6ef0-4989-985c-dcdcc863281d",
-    "company": "C3.ai",
-    "title": "Data Scientist Intern",
-    "location": "Redwood City, CA (Other)",
-    "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8738917002"
   }
 ]
