@@ -1,47 +1,5 @@
 [
   {
-    "id": "sj:6fdf122b-0104-4446-9555-cc2d2eb22573",
-    "company": "Skyworks",
-    "title": "Data Engineering Co-op",
-    "location": "United States (Other)",
-    "url": "https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors"
-  },
-  {
-    "id": "sj:bbd6e777-012d-4311-bbee-2f7372acaa9d",
-    "company": "Brunswick",
-    "title": "Product Management Intern - Oils & Lubricants",
-    "location": "Fond du Lac, WI (Other)",
-    "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Product-Management-Intern---Oils---Lubricants_JR-051213"
-  },
-  {
-    "id": "sj:b3e5cba2-cc35-4da5-88b4-0dcc462d5536",
-    "company": "Procter & Gamble",
-    "title": "Data & AI Engineering Intern",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data---AI-Engineering-Internship_R000157499"
-  },
-  {
-    "id": "sj:4a6c8dec-bbc4-43b8-a768-fbedfacf95d3",
-    "company": "Procter & Gamble",
-    "title": "Data Scientist Intern",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Scientist--Master-s-Degree--Internship_R000157504"
-  },
-  {
-    "id": "sj:355a0760-208b-425c-9769-6bd234775cfa",
-    "company": "Procter & Gamble",
-    "title": "IT Engineering Internship - Software, Platform, Network",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503"
-  },
-  {
-    "id": "sj:fc548cb2-6ef0-4989-985c-dcdcc863281d",
-    "company": "C3.ai",
-    "title": "Data Scientist Intern",
-    "location": "Redwood City, CA (Other)",
-    "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8738917002"
-  },
-  {
     "id": "sj:a8fce259-7cd2-44ea-a7ab-787260c1308e",
     "company": "Vanguard",
     "title": "Data Science Intern - Information Technology",
@@ -145,6 +103,34 @@
     "title": "Image and Data Processing Libraries Intern",
     "location": "2 Locations (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569"
+  },
+  {
+    "id": "sj:deaa9929-a354-4508-9096-5c106cc90406",
+    "company": "Collaborative Robotics",
+    "title": "Software Engineer Intern - Agentic Robotics",
+    "location": "Santa Clara, CA (Other)",
+    "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true"
+  },
+  {
+    "id": "sj:8e76389a-6a21-4523-8cad-550f01073fd8",
+    "company": "Collaborative Robotics",
+    "title": "AI Research Engineer Intern",
+    "location": "Seattle, WA (Other)",
+    "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true"
+  },
+  {
+    "id": "sj:655d97a7-0a12-47d9-8378-a5a2e4f74f3f",
+    "company": "Collaborative Robotics",
+    "title": "Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics",
+    "location": "Santa Clara, CA (Other)",
+    "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true"
+  },
+  {
+    "id": "sj:051bec10-3e23-4fb7-85f5-321c7181b84a",
+    "company": "Collaborative Robotics",
+    "title": "Software Engineer Intern - Autonomy",
+    "location": "Santa Clara, CA (Other)",
+    "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true"
   },
   {
     "id": "sj:9ea51fdb-7d74-4415-a43a-fec1a0118789",
@@ -271,13 +257,6 @@
     "title": "Quantum Computing Research Intern",
     "location": "Laurel, MD (Other)",
     "url": "https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us"
-  },
-  {
-    "id": "sj:6ebfbc0e-b927-485a-a78e-033f9f5e92bf",
-    "company": "Invenergy",
-    "title": "Applied AI Intern - Enterprise Analytics & AI",
-    "location": "Chicago, IL (Other)",
-    "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1"
   },
   {
     "id": "sj:a54fabd1-cd4b-4fd6-9a22-50f8bd2a344f",
@@ -511,13 +490,6 @@
     "url": "https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---GIS--Hybrid-_R-102467"
   },
   {
-    "id": "sj:a470dd9d-2503-4210-b9bc-14130164d144",
-    "company": "Zebra Technologies",
-    "title": "Software Engineer Intern",
-    "location": "Lincolnshire, IL (Other)",
-    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651"
-  },
-  {
     "id": "sj:6311b3fa-f1d8-4ee8-8307-afdc66368ab6",
     "company": "Hyundai Motor Company",
     "title": "ADAS Perception & Machine Learning Engineering Intern",
@@ -635,13 +607,6 @@
     "title": "Summer Intern - Reporting & Analytics",
     "location": "Cranberry Township, PA (Other)",
     "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors"
-  },
-  {
-    "id": "sj:05654401-22bf-44b7-bf82-f9d2eecd9544",
-    "company": "Redapt",
-    "title": "Artificial Intelligence Intern - AI",
-    "location": "Las Vegas, NV (Other)",
-    "url": "https://job-boards.greenhouse.io/redapt/jobs/5507059008"
   },
   {
     "id": "sj:52f72a48-3ed6-45c7-8159-03f48bdb619c",
@@ -838,6 +803,13 @@
     "title": "GIS Intern",
     "location": "Springfield, MA (Other)",
     "url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/East-Springfield-MA/XMLNAME-2027-Summer--GIS-Intern--Western-MA-_R-032636"
+  },
+  {
+    "id": "sj:4369dfb3-d3ae-4686-b93d-79a09bcc5057",
+    "company": "Philo Labs",
+    "title": "Member of Technical Staff Intern",
+    "location": "SF (Other)",
+    "url": "https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true"
   },
   {
     "id": "sj:ba74c644-11a0-4ad4-8c21-43724acf6fdc",
@@ -1069,13 +1041,6 @@
     "title": "Computational Mechanics & Meshing Intern",
     "location": "Sunnyvale, CA (Other)",
     "url": "https://synopsys.avature.net/careers/JobDetail/19909"
-  },
-  {
-    "id": "sj:6c08af0a-4be6-4fc2-ab32-1f96a4e8ac88",
-    "company": "Synopsys",
-    "title": "R&D Intern - Hav",
-    "location": "Sunnyvale, CA (Other)",
-    "url": "https://synopsys.avature.net/careers/JobDetail/19943"
   },
   {
     "id": "sj:8a4958f8-39fa-460d-aee3-431f86156db1",
@@ -1328,13 +1293,6 @@
     "title": "Developer Intern",
     "location": "Dallas, TX (Other)",
     "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731"
-  },
-  {
-    "id": "sj:05ba4f72-d516-407f-b16e-f3ebd51a6c1d",
-    "company": "Signet Jewelers",
-    "title": "AWS Developer Intern",
-    "location": "Dallas, TX (Other)",
-    "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1"
   },
   {
     "id": "sj:ca8d0f6e-1308-4c9c-98eb-cff722b94953",
@@ -2359,13 +2317,6 @@
     "url": "https://careers.nintendo.com/?gh_jid=4471972009"
   },
   {
-    "id": "sj:1099db4b-84db-44c0-abbd-4f3675aaf6e0",
-    "company": "Garda Capital Partners",
-    "title": "Software Engineer Intern - C#",
-    "location": "Wayzata, MN (Other)",
-    "url": "https://job-boards.greenhouse.io/gardacp/jobs/6238021004"
-  },
-  {
     "id": "sj:4f0257bc-0588-4ab9-b230-b1111acb93ed",
     "company": "FUTO",
     "title": "Software Engineer Intern",
@@ -2919,13 +2870,6 @@
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8257006"
   },
   {
-    "id": "sj:90fc898a-0084-4663-aec5-a815133f8492",
-    "company": "Waymo",
-    "title": "Research Intern - AV Planning",
-    "location": "Mountain View, CA (Other)",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8258070"
-  },
-  {
     "id": "sj:d727438a-4b85-414c-ac96-678d4eddeb40",
     "company": "Energy Solutions",
     "title": "Solar Intern",
@@ -3274,13 +3218,6 @@
     "title": "Software Engineer Intern",
     "location": "Missouri (Other)",
     "url": "https://veteransunited.wd1.myworkdayjobs.com/VUHL/job/Remote-MO/Intern---Software-Engineer---Summer-2027_R6249"
-  },
-  {
-    "id": "sj:557e1909-4373-42e8-847b-ee26942d838b",
-    "company": "Waymo",
-    "title": "Perception Intern - Multiple Teams",
-    "location": "Mountain View, CA (Other)",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8227411"
   },
   {
     "id": "sj:8f6df37f-2adf-4d38-9a4d-3b01fd227f46",
