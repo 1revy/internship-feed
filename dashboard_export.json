@@ -420,13 +420,6 @@
     "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002"
   },
   {
-    "id": "sj:d14b5b14-0f14-471d-a7f2-84f89afe4ccd",
-    "company": "GEICO",
-    "title": "TDP Software and AI Intern",
-    "location": "Palo Alto, CA; NYC; Bethesda, MD (New York)",
-    "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024"
-  },
-  {
     "id": "sj:68caa801-ba48-4584-94dd-655e4aa29e97",
     "company": "Microsoft",
     "title": "Software Engineer Intern - CoreAI",
@@ -1610,6 +1603,13 @@
     "url": "https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern"
   },
   {
+    "id": "sj:f918b7cf-2884-453c-9695-5130844682b6",
+    "company": "Paccar",
+    "title": "Product & Market Intelligence Intern",
+    "location": "Renton, WA (Other)",
+    "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors"
+  },
+  {
     "id": "sj:24f80a07-2d53-4894-b292-c388a8f82102",
     "company": "Shamrock Foods Company",
     "title": "Business Analytics Intern - Commercial Sales",
@@ -1657,13 +1657,6 @@
     "title": "Customer and Digital Data Scientist Intern",
     "location": "Glasgow, UK (Other)",
     "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-Glasgow_JR-0000129291"
-  },
-  {
-    "id": "sj:34c3e163-4f55-4740-b4d7-42f6d824a310",
-    "company": "Baxter International",
-    "title": "Data Science Intern",
-    "location": "Round Lake, IL (Other)",
-    "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1"
   },
   {
     "id": "sj:ccd409c8-bde0-4f95-9027-e15f55ea8e47",
@@ -3498,5 +3491,12 @@
     "title": "Business Insights & Analytics Intern - BI&A LDP",
     "location": "Hartford, CT; St Paul, MN (Other)",
     "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Business-Insights---Analytics-Leadership-Development-Program--BI-A-LDP--Intern_R-52304"
+  },
+  {
+    "id": "sj:f4db16dc-9fd7-499a-b809-554855fcb08f",
+    "company": "IAT Insurance Group",
+    "title": "Data & Integration Intern",
+    "location": "Milwaukee, WI (Other)",
+    "url": "https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Milwaukee-WI/Data---Integration-Internship_JR100404"
   }
 ]
