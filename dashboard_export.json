@@ -1,5 +1,12 @@
 [
   {
+    "id": "sj:26a661fc-89be-4fa6-937b-fb944cd87b46",
+    "company": "Equitable Holdings",
+    "title": "Marketing Insights & Analytics Intern",
+    "location": "NYC (New York)",
+    "url": "https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ"
+  },
+  {
     "id": "sj:d7a6a253-1ca7-4859-8188-4c594522934e",
     "company": "Port Authority NY NJ",
     "title": "Summer Intern - Data Analytics & Business Intelligence",
@@ -252,6 +259,13 @@
     "url": "https://boards.greenhouse.io/figma/jobs/6200626004"
   },
   {
+    "id": "sj:a335488f-54df-4a0f-a3ac-7a72e440c351",
+    "company": "Qualcomm",
+    "title": "Product Management Intern",
+    "location": "Seattle, WA; Louisville, KY; Austin, TX; Irvine, CA; Raleigh, NC; Santa Clara, CA; Bridgewater, NJ; Boxborough, MA; NYC; Chandler, AZ; Boulder, CO; San Diego, CA (New York)",
+    "url": "https://qualcomm.eightfold.ai/careers/job/446720741706"
+  },
+  {
     "id": "sj:f818d803-75b1-4afe-a3e5-d7e9f66bbac2",
     "company": "Ernst & Young",
     "title": "Data Engineer Intern - Multiple Teams",
@@ -390,13 +404,6 @@
     "title": "Agentic AI Intern - AI for Drug Discovery",
     "location": "NYC (New York)",
     "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324"
-  },
-  {
-    "id": "sj:76bbdb58-c61c-4024-b210-734b06e7f1ec",
-    "company": "Genentech",
-    "title": "AI for Drug Discovery Intern",
-    "location": "NYC (New York)",
-    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202612-131160"
   },
   {
     "id": "sj:91f53ca8-397a-48a7-890f-5c6fe4147c32",
@@ -1239,6 +1246,13 @@
     "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043"
   },
   {
+    "id": "sj:125d150d-1186-4962-bfb2-f25ebc50328e",
+    "company": "NVIDIA",
+    "title": "Technical Marketing Engineer Intern",
+    "location": "United States (Other)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938"
+  },
+  {
     "id": "sj:a89f9547-cc00-46e5-8834-dc05a3cd9ac1",
     "company": "Corcept Therapeutics",
     "title": "Data Science & Engineering Intern - Market Planning & Operations",
@@ -1925,6 +1939,13 @@
     "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1"
   },
   {
+    "id": "sj:8e681b5c-c521-40e4-a535-69fa07742503",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "title": "Data Engineering Intern - AI & Analytics",
+    "location": "Palo Alto, CA; Irvine, CA (Other)",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c/application?embed=true"
+  },
+  {
     "id": "sj:6e0c2b7f-c812-48b8-9ccc-a65247a48284",
     "company": "W.W. Grainger",
     "title": "Data Science Intern",
@@ -2177,6 +2198,20 @@
     "url": "https://servco.wd5.myworkdayjobs.com/Servco_Careers/job/Honolulu/XMLNAME-2027-Summer-Intern---Vehicle-Data_R4085"
   },
   {
+    "id": "sj:c88f2475-ca40-43c0-a5d4-eec34a0d8d5e",
+    "company": "HP Inc.",
+    "title": "Personal Systems Engineering Intern",
+    "location": "Spring, TX (Other)",
+    "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404"
+  },
+  {
+    "id": "sj:86986b0a-d325-48fc-a76a-2a19e27b7677",
+    "company": "HP Inc.",
+    "title": "Personal Systems Engineer Intern",
+    "location": "Spring, TX (Other)",
+    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1"
+  },
+  {
     "id": "sj:7b120476-ac1e-421a-ba10-52e699d61dde",
     "company": "Great Southern Wood Preserving",
     "title": "Engineering Intern - Data Analyst",
@@ -2406,6 +2441,27 @@
     "title": "Product Intern - Physical Trading Cards",
     "location": "Coppell, TX (Other)",
     "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009"
+  },
+  {
+    "id": "sj:9ce27aa9-9944-427f-8055-7786f468c674",
+    "company": "NetApp",
+    "title": "Product Manager Intern",
+    "location": "Morrisville, NC; San Jose, CA (Other)",
+    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Product-Manager-CA-95128/1450623700/?ats=successfactors"
+  },
+  {
+    "id": "sj:b6bd5afe-e6d5-4021-9b95-bde61e905548",
+    "company": "NetApp",
+    "title": "Software Engineer Intern - Systems",
+    "location": "Morrisville, NC; San Jose, CA (Other)",
+    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Systems)-CA-95128/1450619500/?ats=successfactors"
+  },
+  {
+    "id": "sj:88b9f54e-ac55-43e1-9b3e-886a0505d11a",
+    "company": "NetApp",
+    "title": "Data Analyst Intern",
+    "location": "Morrisville, NC (Other)",
+    "url": "https://jobs.netapp.com/job/Morrisville-Intern-Data-Analyst-NC-27560/1450622400/?ats=successfactors"
   },
   {
     "id": "sj:b8ad3dc7-cf43-4e11-909c-85b6cf1d5722",
@@ -2749,6 +2805,20 @@
     "title": "Product Manager Intern - ALA",
     "location": "Seattle, WA (Other)",
     "url": "https://amazon.jobs/en/jobs/10491935/2027-amazon-leadership-accelerator-ala-product-manager-internship"
+  },
+  {
+    "id": "sj:9603052b-7458-4f4d-acf0-a95e127b4e26",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "title": "Data Engineering Intern - AI & Analytics",
+    "location": "Palo Alto, CA; Irvine, CA (Other)",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/7967cd44-5469-48b8-b69f-f036e4098464/application?embed=true"
+  },
+  {
+    "id": "sj:8fb1250c-b479-46f9-b252-d919fd611859",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "title": "Software Engineer Intern - Connected Systems",
+    "location": "Palo Alto, CA; Irvine, CA (Other)",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f/application?embed=true"
   },
   {
     "id": "sj:dbf537c0-6832-44db-a0c1-b567faf0971d",
@@ -3157,6 +3227,13 @@
     "url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005"
   },
   {
+    "id": "sj:c24eb3ab-4dba-42b0-b8d2-881591695d98",
+    "company": "SharkNinja",
+    "title": "Applied AI \u2013 Analytics & Data Science Intern",
+    "location": "Miami, FL; Needham, MA (Other)",
+    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713808006"
+  },
+  {
     "id": "sj:4e7b2780-4210-4901-a852-f42626894dcf",
     "company": "Watts Water",
     "title": "Product Marketing Data Analyst Intern",
@@ -3297,13 +3374,6 @@
     "url": "https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/Strategic-Marketing-Intern---Analytics---Segmentation--Summer-2027_10017533"
   },
   {
-    "id": "sj:908892d9-b9e6-4b8c-a336-fc705990330a",
-    "company": "Zipline",
-    "title": "Data Analytics Intern",
-    "location": "South SF (Other)",
-    "url": "https://www.zipline.com/open-roles/7990632003?gh_jid=7990632003"
-  },
-  {
     "id": "sj:3ae54954-c218-444e-aaec-8d2b4da82e49",
     "company": "Constellation Energy",
     "title": "Business Performance & Analytics Intern",
@@ -3428,75 +3498,5 @@
     "title": "Business Insights & Analytics Intern - BI&A LDP",
     "location": "Hartford, CT; St Paul, MN (Other)",
     "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Business-Insights---Analytics-Leadership-Development-Program--BI-A-LDP--Intern_R-52304"
-  },
-  {
-    "id": "sj:f4db16dc-9fd7-499a-b809-554855fcb08f",
-    "company": "IAT Insurance Group",
-    "title": "Data & Integration Intern",
-    "location": "Milwaukee, WI (Other)",
-    "url": "https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Milwaukee-WI/Data---Integration-Internship_JR100404"
-  },
-  {
-    "id": "sj:bfc7d59a-2729-48fa-8c25-a3278920ef67",
-    "company": "DraftKings",
-    "title": "Data Science Intern",
-    "location": "Boston, MA (Other)",
-    "url": "https://draftkings.wd1.myworkdayjobs.com/Employee_Referral_Portal/job/Boston-MA/Data-Science-Intern-Referral--Summer-2027-_JR14960"
-  },
-  {
-    "id": "sj:4e99677c-bec3-4cc5-9350-7245db4ba63a",
-    "company": "Philips",
-    "title": "Data Engineering Co-op",
-    "location": "Reedsville, PA (Other)",
-    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Reedsville-Pennsylvania-United-States/Co-op-Data-Engineering-Reedsville--PA-July-December-2027_587486"
-  },
-  {
-    "id": "sj:1e734b13-8e70-47ad-8aa1-599b2c43392f",
-    "company": "United Parcel Service",
-    "title": "Business Analytics Intern - Americas Region",
-    "location": "Atlanta, GA (Other)",
-    "url": "https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/Americas-Region-Business-Analytics-Summer-2027-Intern_R26030513"
-  },
-  {
-    "id": "sj:0520e2cb-e59c-4d5a-a2a8-9dbd3e17a76a",
-    "company": "HP IQ",
-    "title": "Software Engineer Intern - Product & Developer Productivity - Summer 2027",
-    "location": "SF (Other)",
-    "url": "https://job-boards.greenhouse.io/hpiq/jobs/6114890004"
-  },
-  {
-    "id": "sj:222db458-975e-451f-8e50-02fed5bc0583",
-    "company": "C3.ai",
-    "title": "Data Scientist Intern - Summer 2027",
-    "location": "Redwood City, CA (Other)",
-    "url": "https://c3.ai/job-description/8738918002?gh_jid=8738918002"
-  },
-  {
-    "id": "sj:dbd3c9f3-3356-4fef-8bb9-245328a2c25f",
-    "company": "Blackhawk Network Holdings",
-    "title": "Product Management Intern",
-    "location": "Coppell, TX (Other)",
-    "url": "https://blackhawknetwork.jibeapply.com/jobs/26868?icims=1"
-  },
-  {
-    "id": "sj:e5cda381-ca4d-4f56-beca-a30990d257a2",
-    "company": "Blackhawk Network Holdings",
-    "title": "Product Management Intern",
-    "location": "Pleasanton, CA (Other)",
-    "url": "https://blackhawknetwork.jibeapply.com/jobs/26869?icims=1"
-  },
-  {
-    "id": "sj:5f0b34c1-fcc7-46c2-9772-8e8ce4bd4f5f",
-    "company": "Oshkosh",
-    "title": "Product Management Intern",
-    "location": "Appleton, WI (Other)",
-    "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Appleton-Wisconsin-United-States/Product-Management-Intern--Summer-2027-_R49746"
-  },
-  {
-    "id": "sj:d3e9acbe-429c-41ea-ad4b-0536beab6782",
-    "company": "Medline",
-    "title": "Product Management Intern - Summer 2027",
-    "location": "Chicago, IL; Northfield, IL (Other)",
-    "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Northfield-Illinois/Product-Management-Intern---Summer-2027_R2616983"
   }
 ]
