@@ -1,5 +1,75 @@
 [
   {
+    "id": "sj:f4db16dc-9fd7-499a-b809-554855fcb08f",
+    "company": "IAT Insurance Group",
+    "title": "Data & Integration Intern",
+    "location": "Milwaukee, WI (Other)",
+    "url": "https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Milwaukee-WI/Data---Integration-Internship_JR100404"
+  },
+  {
+    "id": "sj:bfc7d59a-2729-48fa-8c25-a3278920ef67",
+    "company": "DraftKings",
+    "title": "Data Science Intern",
+    "location": "Boston, MA (Other)",
+    "url": "https://draftkings.wd1.myworkdayjobs.com/Employee_Referral_Portal/job/Boston-MA/Data-Science-Intern-Referral--Summer-2027-_JR14960"
+  },
+  {
+    "id": "sj:4e99677c-bec3-4cc5-9350-7245db4ba63a",
+    "company": "Philips",
+    "title": "Data Engineering Co-op",
+    "location": "Reedsville, PA (Other)",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Reedsville-Pennsylvania-United-States/Co-op-Data-Engineering-Reedsville--PA-July-December-2027_587486"
+  },
+  {
+    "id": "sj:1e734b13-8e70-47ad-8aa1-599b2c43392f",
+    "company": "United Parcel Service",
+    "title": "Business Analytics Intern - Americas Region",
+    "location": "Atlanta, GA (Other)",
+    "url": "https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/Americas-Region-Business-Analytics-Summer-2027-Intern_R26030513"
+  },
+  {
+    "id": "sj:0520e2cb-e59c-4d5a-a2a8-9dbd3e17a76a",
+    "company": "HP IQ",
+    "title": "Software Engineer Intern - Product & Developer Productivity - Summer 2027",
+    "location": "SF (Other)",
+    "url": "https://job-boards.greenhouse.io/hpiq/jobs/6114890004"
+  },
+  {
+    "id": "sj:222db458-975e-451f-8e50-02fed5bc0583",
+    "company": "C3.ai",
+    "title": "Data Scientist Intern - Summer 2027",
+    "location": "Redwood City, CA (Other)",
+    "url": "https://c3.ai/job-description/8738918002?gh_jid=8738918002"
+  },
+  {
+    "id": "sj:dbd3c9f3-3356-4fef-8bb9-245328a2c25f",
+    "company": "Blackhawk Network Holdings",
+    "title": "Product Management Intern",
+    "location": "Coppell, TX (Other)",
+    "url": "https://blackhawknetwork.jibeapply.com/jobs/26868?icims=1"
+  },
+  {
+    "id": "sj:e5cda381-ca4d-4f56-beca-a30990d257a2",
+    "company": "Blackhawk Network Holdings",
+    "title": "Product Management Intern",
+    "location": "Pleasanton, CA (Other)",
+    "url": "https://blackhawknetwork.jibeapply.com/jobs/26869?icims=1"
+  },
+  {
+    "id": "sj:5f0b34c1-fcc7-46c2-9772-8e8ce4bd4f5f",
+    "company": "Oshkosh",
+    "title": "Product Management Intern",
+    "location": "Appleton, WI (Other)",
+    "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Appleton-Wisconsin-United-States/Product-Management-Intern--Summer-2027-_R49746"
+  },
+  {
+    "id": "sj:d3e9acbe-429c-41ea-ad4b-0536beab6782",
+    "company": "Medline",
+    "title": "Product Management Intern - Summer 2027",
+    "location": "Chicago, IL; Northfield, IL (Other)",
+    "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Northfield-Illinois/Product-Management-Intern---Summer-2027_R2616983"
+  },
+  {
     "id": "sj:6fdf122b-0104-4446-9555-cc2d2eb22573",
     "company": "Skyworks",
     "title": "Data Engineering Co-op",
@@ -54,6 +124,20 @@
     "title": "Software Engineering Intern - Technology Analyst",
     "location": "Austin, TX (Other)",
     "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745"
+  },
+  {
+    "id": "sj:803cedb0-a152-4f69-b47c-06849a829b3e",
+    "company": "HP Inc.",
+    "title": "Enterprise Operations Software Intern",
+    "location": "Spring, TX (Other)",
+    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Enterprise-Operations-Software-Internship_3167271-2"
+  },
+  {
+    "id": "sj:1db4c90a-bca2-42f9-ad82-3cb3ad816c0e",
+    "company": "HP Inc.",
+    "title": "Enterprise Operations Software Intern",
+    "location": "Spring, TX (Other)",
+    "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Enterprise-Operations-Software-Internship_3167271-1"
   },
   {
     "id": "sj:46e43e77-a583-4b8b-a107-fac3536b5a7c",
@@ -147,6 +231,76 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569"
   },
   {
+    "id": "sj:365a4f58-ffb0-4533-8501-02efceeec941",
+    "company": "Apple",
+    "title": "AI/ML Resident - Machine Intelligence Neural Design",
+    "location": "Cupertino, CA (Other)",
+    "url": "https://jobs.apple.com/en-us/details/200700015"
+  },
+  {
+    "id": "sj:10fe903b-be71-4e62-97bf-cb2843b15f07",
+    "company": "Apple",
+    "title": "AIML Resident - Cellular Software AIML",
+    "location": "Sunnyvale, CA (Other)",
+    "url": "https://jobs.apple.com/en-us/details/200700440"
+  },
+  {
+    "id": "sj:d77a5d10-a5a4-49df-9701-7e019c69b4ec",
+    "company": "Apple",
+    "title": "AIML Resident - Applied Sensing & Health",
+    "location": "Cupertino, CA (Other)",
+    "url": "https://jobs.apple.com/en-us/details/200700419"
+  },
+  {
+    "id": "sj:c54fb2a9-d765-4bca-af78-7370ae7da11f",
+    "company": "Apple",
+    "title": "AI/ML Resident - Human Centered Machine Learning",
+    "location": "Pittsburgh, PA (Other)",
+    "url": "https://jobs.apple.com/en-us/details/200700397"
+  },
+  {
+    "id": "sj:31e0d081-3906-480a-a65e-2cf895b3d906",
+    "company": "Apple",
+    "title": "AI/ML Resident - Multimodal Intelligence",
+    "location": "Cupertino, CA (Other)",
+    "url": "https://jobs.apple.com/en-us/details/200700448"
+  },
+  {
+    "id": "sj:22bf44ad-49d4-4d00-9a94-a72ce3a22464",
+    "company": "Apple",
+    "title": "AIML Resident - Audio Algorithms",
+    "location": "Cambridge, MA (Other)",
+    "url": "https://jobs.apple.com/en-us/details/200700404"
+  },
+  {
+    "id": "sj:91a26100-c8a0-4a7e-8cb4-b3dee25b0072",
+    "company": "Apple",
+    "title": "AIML Resident - Proactive AI",
+    "location": "Cupertino, CA (Other)",
+    "url": "https://jobs.apple.com/en-us/details/200700423"
+  },
+  {
+    "id": "sj:8a8235b9-0209-4902-835b-e388fcb5d70a",
+    "company": "Tesla",
+    "title": "Software Engineer Intern - Service Engineering Toolbox Team",
+    "location": "Palo Alto, CA (Other)",
+    "url": "https://www.tesla.com/careers/search/job/293239"
+  },
+  {
+    "id": "sj:7534dbba-8a29-424c-abf0-67e8176eca9f",
+    "company": "Tesla",
+    "title": "Machine Learning Software Engineer Intern - Information Security",
+    "location": "Bellevue, WA (Other)",
+    "url": "https://www.tesla.com/careers/search/job/293242"
+  },
+  {
+    "id": "sj:b6d632d9-d720-428f-b6e4-599f9905ce5f",
+    "company": "Handshake",
+    "title": "Software Engineer Intern",
+    "location": "SF (Other)",
+    "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true"
+  },
+  {
     "id": "sj:f7ce737f-9b53-45ae-9e59-b01f08423af0",
     "company": "Amazon",
     "title": "NLP Engineer Intern - Artificial General Intelligence",
@@ -166,6 +320,13 @@
     "title": "Middleware Intern",
     "location": "San Jose, CA (Other)",
     "url": "https://job-boards.greenhouse.io/figureai/jobs/4736967006"
+  },
+  {
+    "id": "sj:239ceb8f-5634-4723-b9f3-14df2d753a9b",
+    "company": "Smartsheet",
+    "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
+    "location": "Bellevue, WA (Other)",
+    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149"
   },
   {
     "id": "sj:46cd2b6c-4b14-4586-bd23-2daa2053932c",
@@ -441,13 +602,6 @@
     "url": "https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us"
   },
   {
-    "id": "sj:a54fabd1-cd4b-4fd6-9a22-50f8bd2a344f",
-    "company": "Northrop Grumman",
-    "title": "Software Engineer Intern",
-    "location": "Linthicum Heights, MD (Other)",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008"
-  },
-  {
     "id": "sj:e23d1598-51e5-494d-8674-91600a5e5ec6",
     "company": "Genentech",
     "title": "Computational Sciences Intern - Center of Excellence",
@@ -572,13 +726,6 @@
     "title": "Tech Intern",
     "location": "Remote in USA; Fort Worth, TX (Other)",
     "url": "https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors"
-  },
-  {
-    "id": "sj:d9789bac-0821-4e2b-b4b0-2396260a8401",
-    "company": "Synopsys",
-    "title": "Technical Engineering Intern",
-    "location": "Sunnyvale, CA (Other)",
-    "url": "https://synopsys.avature.net/careers/JobDetail/20003"
   },
   {
     "id": "sj:d849fe24-5372-446d-9a8a-800b47107572",
@@ -938,13 +1085,6 @@
     "url": "https://apply.workable.com/thorlabs/j/B8F04DB426/apply"
   },
   {
-    "id": "sj:f609be7d-8798-49e9-b39c-7daade8f7cdf",
-    "company": "Synopsys",
-    "title": "Technical Engineering Intern",
-    "location": "Austin, TX (Other)",
-    "url": "https://synopsys.avature.net/careers/JobDetail/19910"
-  },
-  {
     "id": "sj:a42361e1-3b85-4ba7-bcc8-13f27e565342",
     "company": "Smartsheet",
     "title": "Software Engineering Intern - Vsactual",
@@ -1146,13 +1286,6 @@
     "title": "Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution",
     "location": "Santa Clara, CA (Other)",
     "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666"
-  },
-  {
-    "id": "sj:ffe8ec63-4d83-4263-bed1-c73d1eaf56c3",
-    "company": "Synopsys",
-    "title": "Research and Development Intern",
-    "location": "Marlborough, MA (Other)",
-    "url": "https://synopsys.avature.net/careers/JobDetail/19962"
   },
   {
     "id": "sj:e1413004-a2f7-419b-a867-841a5275d405",
@@ -1729,6 +1862,13 @@
     "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052"
   },
   {
+    "id": "sj:f5b09d18-9b94-4cce-b6c8-840474b2c52d",
+    "company": "Rivian",
+    "title": "Software Engineer Intern - AI Platform, Autonomy",
+    "location": "Palo Alto, CA (Other)",
+    "url": "https://careers.rivian.com/jobs/37339?icims=1&lang=en-us"
+  },
+  {
     "id": "sj:c4cc35c2-b5a9-489d-bd2f-538c715c8761",
     "company": "Lucid Motors",
     "title": "AI/ML Intern - Vehicle Infotainment - Summer 2027",
@@ -1897,6 +2037,13 @@
     "url": "https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Software-Engineering_R00328731"
   },
   {
+    "id": "sj:a8455548-e33d-410b-833c-6e89b502bf91",
+    "company": "NetApp",
+    "title": "Software Engineer Intern - Cloud",
+    "location": "Morrisville, NC; San Jose, CA (Other)",
+    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Cloud)-CA-95128/1450618600/?ats=successfactors"
+  },
+  {
     "id": "sj:720070f8-5056-4d8c-91ef-204cccb506d9",
     "company": "Horizon3.ai",
     "title": "Research Intern - Adversarial Intelligence",
@@ -1979,13 +2126,6 @@
     "title": "Mission Software Engineering Intern",
     "location": "North Kingstown, RI (Other)",
     "url": "https://jobs.ashbyhq.com/regent/1da518a0-9030-48d1-a58c-15d1f88f0eaa/application?embed=true"
-  },
-  {
-    "id": "sj:1fc7609f-1901-43d7-b514-6dfcc545d605",
-    "company": "Eversource Energy",
-    "title": "GIS Intern",
-    "location": "Manchester, NH (Other)",
-    "url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Summer--GIS-Intern--NH-_R-032537"
   },
   {
     "id": "sj:96d3f23c-1acb-4421-9b43-f1b18ad04fe1",
@@ -2224,13 +2364,6 @@
     "title": "Software Engineer Intern - Sports & Fitness - Game Development",
     "location": "San Jose, CA (Other)",
     "url": "https://job-boards.greenhouse.io/nex/jobs/5421056008"
-  },
-  {
-    "id": "sj:0fafd493-8e5a-4e86-87ae-617311283122",
-    "company": "Mosaic",
-    "title": "Artificial Intelligence Co-op Intern",
-    "location": "Lithia, FL (Other)",
-    "url": "https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/Artificial-Intelligence-Co-Op-Intern---Summer-2027_65420"
   },
   {
     "id": "sj:0b64074c-ffc5-470d-99d6-59384260efd5",
@@ -2721,13 +2854,6 @@
     "title": "Engineering Intern",
     "location": "Palo Alto, CA (Other)",
     "url": "https://jobs.ashbyhq.com/metamorphic/cf518648-4e65-4f7d-aa05-f01066d8bd8a/application?embed=true"
-  },
-  {
-    "id": "sj:15541ad0-6422-49de-b84d-968855e502c2",
-    "company": "CommonAI C.I.C.",
-    "title": "Software Engineer Intern",
-    "location": "Cambridge, UK (Other)",
-    "url": "https://apply.workable.com/commonai/j/021D3FCF3E/apply"
   },
   {
     "id": "sj:e7dad441-1919-402c-8936-123968e0e6b3",
@@ -3465,6 +3591,20 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Intern--Robotics---Summer-2027_JR2025647"
   },
   {
+    "id": "sj:f42b1092-da53-437e-b4bf-be0383fdc5ba",
+    "company": "Qualcomm",
+    "title": "Software Engineer Intern",
+    "location": "San Diego, CA (Other)",
+    "url": "https://qualcomm.eightfold.ai/careers/job/446720740529"
+  },
+  {
+    "id": "sj:88fbea40-e83c-4282-b349-ee92bb29be3f",
+    "company": "Qualcomm",
+    "title": "Machine Learning and Artificial Intelligence Engineering Intern",
+    "location": "San Diego, CA (Other)",
+    "url": "https://qualcomm.eightfold.ai/careers/job/446720740525"
+  },
+  {
     "id": "sj:170b4dbe-36bf-488f-8c87-9759f8f3fc2b",
     "company": "Tyler Technologies",
     "title": "Software Development Intern",
@@ -3547,6 +3687,13 @@
     "title": "Machine Learning Intern",
     "location": "Austin, TX (Other)",
     "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-Texas/XMLNAME-2027-Summer-Internship---Machine-Learning-Engineer_REQ-12797"
+  },
+  {
+    "id": "sj:9b8c1081-f65f-499e-b357-e281fc2a4676",
+    "company": "Inmar Intelligence",
+    "title": "Software Engineering Intern",
+    "location": "Winston-Salem, NC (Other)",
+    "url": "https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Software-Engineering-Internships--Summer-2027_JY2627638"
   },
   {
     "id": "sj:36e1c66a-1cae-4b36-b414-d74b38a44a7f",
@@ -3948,6 +4095,20 @@
     "url": "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Software-Engineering-Co-op---Summer---Fall-2027_331354"
   },
   {
+    "id": "sj:71f13602-7b3c-49d2-aa06-c7192620fbda",
+    "company": "HP Inc.",
+    "title": "Software and Engineering Intern - Imaging and Print",
+    "location": "Corvallis, OR (Other)",
+    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1"
+  },
+  {
+    "id": "sj:08af6cf6-3326-4417-aebc-798c1bbd541b",
+    "company": "HP Inc.",
+    "title": "Software and Engineering Intern - Imaging and Print",
+    "location": "Corvallis, OR (Other)",
+    "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142"
+  },
+  {
     "id": "sj:c5bd1b3f-c4a1-4606-b687-e4afcc112363",
     "company": "Tesla",
     "title": "Software Engineer Intern - Vehicle Software - Summer 2027",
@@ -4037,6 +4198,20 @@
     "title": "Project Engineer Intern - Summer 2027",
     "location": "Bellevue, WA (Other)",
     "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050023-2"
+  },
+  {
+    "id": "sj:fb7193f4-7724-400b-ac54-e21afe9a3ef4",
+    "company": "HP Inc.",
+    "title": "Software Intern",
+    "location": "Austin, TX; Spring, TX; Fort Collins, CO (Other)",
+    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1"
+  },
+  {
+    "id": "sj:8ff416ca-f7a7-42be-8c24-b3614191b671",
+    "company": "HP Inc.",
+    "title": "Software Intern",
+    "location": "Austin, TX; Spring, TX; Fort Collins, CO (Other)",
+    "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906"
   },
   {
     "id": "sj:6ac6ac76-4b36-4c96-a094-9c4b9a9d9bb7",
