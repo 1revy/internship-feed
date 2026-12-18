@@ -1,5 +1,12 @@
 [
   {
+    "id": "sj:9aec578b-eede-428d-a791-ff33f1a26e1a",
+    "company": "Arup",
+    "title": "Geospatial Digital Consulting Intern",
+    "location": "NYC (New York)",
+    "url": "https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2"
+  },
+  {
     "id": "sj:26a661fc-89be-4fa6-937b-fb944cd87b46",
     "company": "Equitable Holdings",
     "title": "Marketing Insights & Analytics Intern",
@@ -187,20 +194,6 @@
     "title": "Innovation & Technology Internship - Data Science",
     "location": "NYC (New York)",
     "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Graduate-_R1081038"
-  },
-  {
-    "id": "sj:752e7b9a-ef6d-4bb0-883b-ec5cc4e3207c",
-    "company": "CVS Health",
-    "title": "Innovation & Technology Data Science Intern",
-    "location": "NYC (New York)",
-    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Undergraduate-_R1081067"
-  },
-  {
-    "id": "sj:7334fe9e-b263-4fcb-85ec-640af84c260d",
-    "company": "CVS Health",
-    "title": "Innovation & Technology Internship - Software Engineering: Data & Intelligence",
-    "location": "NYC (New York)",
-    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Undergrad_R1081114"
   },
   {
     "id": "sj:07d9a5af-4f9d-4e8b-bd5b-609ba7e2a32e",
@@ -1015,13 +1008,6 @@
     "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891"
   },
   {
-    "id": "sj:7b0bbafc-3499-4073-b7ea-1b5f17243d67",
-    "company": "Basecamp Research",
-    "title": "AI for Biology Fellow",
-    "location": "London, UK (London / Paris)",
-    "url": "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2/application?embed=true"
-  },
-  {
     "id": "sj:b3620f7a-f3b8-4a1e-aa91-b5c371abafe5",
     "company": "Javelin Global Commodities",
     "title": "Software Engineering Intern",
@@ -1251,13 +1237,6 @@
     "title": "Data Science Intern - Demand Planning",
     "location": "Greensboro, NC (Other)",
     "url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011"
-  },
-  {
-    "id": "sj:d684e79e-2892-4925-a7ec-a8c0b87c0e5f",
-    "company": "Centene",
-    "title": "Health Equity Data Analyst Intern - Undergraduate",
-    "location": "Missouri (Other)",
-    "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592"
   },
   {
     "id": "sj:6ffd5b66-ce50-4953-9956-4024a51df17f",
@@ -1608,13 +1587,6 @@
     "title": "Data and Analytics Intern",
     "location": "Simsbury, CT (Other)",
     "url": "https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Data-and-Analytics-Intern_REQ107687"
-  },
-  {
-    "id": "sj:b5173c54-fcf1-43ed-9097-333a19a3a8ed",
-    "company": "CrowdStrike",
-    "title": "IT Launch Intern",
-    "location": "Austin, TX; Redmond, WA; Sunnyvale, CA (Other)",
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046"
   },
   {
     "id": "sj:747a490e-a9e2-4169-88b4-80abd4e7a87e",
@@ -2443,13 +2415,6 @@
     "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/IT--Business-Intelligence--AI-Process-Innovation-Intern_R0013666"
   },
   {
-    "id": "sj:d7f49d9d-c256-435c-90cc-13a2113ea090",
-    "company": "Camping World",
-    "title": "BI & AI Analyst Intern",
-    "location": "Chicago, IL (Other)",
-    "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/BI---AI-Analyst-Intern_26_09294"
-  },
-  {
     "id": "sj:11f69ae2-522e-4819-8898-d55df90e6226",
     "company": "Constellation Energy",
     "title": "IT Software Developer Intern",
@@ -2490,13 +2455,6 @@
     "title": "Data Science Intern - Science",
     "location": "SF (Other)",
     "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391972"
-  },
-  {
-    "id": "sj:436c4c36-f3de-487a-83b6-492a4266d8ff",
-    "company": "Blizzard Entertainment",
-    "title": "Data Platform Engineering Intern - Data Platform Engineering",
-    "location": "Irvine, CA (Other)",
-    "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358"
   },
   {
     "id": "sj:b6fb4775-b029-410e-8d24-d84afb8fb694",
@@ -2651,13 +2609,6 @@
     "title": "Data Engineer Intern",
     "location": "Remote in USA (Other)",
     "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716"
-  },
-  {
-    "id": "sj:402b91bc-9773-4d5f-acdc-da6a76d80934",
-    "company": "General Dynamics Information Technology",
-    "title": "AI/ML Business Intelligence Development Intern",
-    "location": "Bossier City, LA (Other)",
-    "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Business-Intelligence-Development-Internship_RQ228935"
   },
   {
     "id": "sj:348e894b-d90b-42cd-85d5-3225f329f698",
@@ -3192,13 +3143,6 @@
     "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230750"
   },
   {
-    "id": "sj:a6e5ed37-0eb9-42d7-9d15-0448e72fb148",
-    "company": "CarGurus",
-    "title": "Data Analytics Engineer Intern",
-    "location": "Boston, MA (Other)",
-    "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8231510"
-  },
-  {
     "id": "sj:bf6dc064-bc55-48a6-8d17-7fabcfc86bef",
     "company": "Dallas Fort Worth International Airport",
     "title": "Undergraduate Intern - Enterprise Data & Analytics",
@@ -3498,5 +3442,61 @@
     "title": "Associate Product Manager Intern - Multiple Teams",
     "location": "SF (Other)",
     "url": "https://boards.greenhouse.io/embed/job_app?token=8168322"
+  },
+  {
+    "id": "sj:54dcd92f-28db-48f0-8267-85b52e2840d9",
+    "company": "Barclays",
+    "title": "Technology Analyst Intern",
+    "location": "Northampton, UK (Other)",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/XMLNAME-2027-Technology-Analyst-Summer-Internship-Programme-Northampton_JR-0000129498"
+  },
+  {
+    "id": "sj:619bd52a-9875-4fc1-8397-91599716755c",
+    "company": "RF-SMART",
+    "title": "Product Strategy Intern",
+    "location": "Jacksonville, FL (Other)",
+    "url": "https://job-boards.greenhouse.io/rfsmart/jobs/5409030008"
+  },
+  {
+    "id": "sj:1dbaaa95-dacf-4709-a836-79579d54610e",
+    "company": "ID.me",
+    "title": "Product Intern",
+    "location": "Mountain View, CA (Other)",
+    "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003"
+  },
+  {
+    "id": "sj:3b1e5ee1-c09b-4eea-820a-35105021957d",
+    "company": "Marsh & McLennan",
+    "title": "Data & Analytics Intern - Data & Analytics",
+    "location": "Newcastle upon Tyne, UK (Other)",
+    "url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/Newcastle---Bank/Oliver-Wyman---Data---Analytics-Summer-Internship-2027---Newcastle_R_364984-1"
+  },
+  {
+    "id": "sj:8028ea71-392c-4173-9d2a-1dc31c5a4571",
+    "company": "Hadrian",
+    "title": "Data Science/Data Engineer Intern",
+    "location": "LA; Torrance, CA (Other)",
+    "url": "https://jobs.ashbyhq.com/hadrian-automation/f718bcfe-3f5b-4682-a294-697499caf813/application?embed=true"
+  },
+  {
+    "id": "sj:721548ed-6f3b-4fc1-ae29-76461872f99a",
+    "company": "DriveTime",
+    "title": "Data Science Intern - Summer 2027",
+    "location": "Dallas, TX; Tempe, AZ (Other)",
+    "url": "https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Science-Intern--Summer-2027-_R16301"
+  },
+  {
+    "id": "sj:af65cbd5-11f8-4a7d-a45a-939597dd3471",
+    "company": "Universal Health Services",
+    "title": "Software Engineer Intern - Data Analytics",
+    "location": "King of Prussia, PA (Other)",
+    "url": "https://jobs.uhsinc.com/jobs/367247?icims=1"
+  },
+  {
+    "id": "sj:acaafa81-6155-4e77-8d56-dc8aac3847d6",
+    "company": "First National Bank",
+    "title": "Enterprise Data Governance Intern - Data Quality and Governance",
+    "location": "Pittsburgh, PA (Other)",
+    "url": "https://fnbcorp.wd501.myworkdayjobs.com/FNBCORP/job/Pittsburgh-PA/Summer-2027-Enterprise-Data-Governance-Intern_2026-01835-1"
   }
 ]
