@@ -1,5 +1,33 @@
 [
   {
+    "id": "sj:54dcd92f-28db-48f0-8267-85b52e2840d9",
+    "company": "Barclays",
+    "title": "Technology Analyst Intern",
+    "location": "Northampton, UK (Other)",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/XMLNAME-2027-Technology-Analyst-Summer-Internship-Programme-Northampton_JR-0000129498"
+  },
+  {
+    "id": "sj:619bd52a-9875-4fc1-8397-91599716755c",
+    "company": "RF-SMART",
+    "title": "Product Strategy Intern",
+    "location": "Jacksonville, FL (Other)",
+    "url": "https://job-boards.greenhouse.io/rfsmart/jobs/5409030008"
+  },
+  {
+    "id": "sj:1dbaaa95-dacf-4709-a836-79579d54610e",
+    "company": "ID.me",
+    "title": "Product Intern",
+    "location": "Mountain View, CA (Other)",
+    "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003"
+  },
+  {
+    "id": "sj:1ab411c4-7013-4eeb-8835-d8bb9baa3f39",
+    "company": "Dick's Sporting Goods",
+    "title": "Product Management Intern - Corporate Internship",
+    "location": "Pittsburgh, PA (Other)",
+    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Product-Management---Summer-2027-Corporate-Internship_202608791-1"
+  },
+  {
     "id": "sj:3b1e5ee1-c09b-4eea-820a-35105021957d",
     "company": "Marsh & McLennan",
     "title": "Data & Analytics Intern - Data & Analytics",
@@ -308,6 +336,20 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569"
   },
   {
+    "id": "sj:f0fecf84-d1b5-486a-98d3-f14ec0c10b3d",
+    "company": "Tesla",
+    "title": "Mobile Applications Intern - Automated Diagnostics",
+    "location": "Palo Alto, CA (Other)",
+    "url": "https://www.tesla.com/careers/search/job/292512"
+  },
+  {
+    "id": "sj:bd56bba8-0e52-4875-842d-95672f25f4b6",
+    "company": "Tesla",
+    "title": "Software Engineer Intern - Module Infrastructure, Terafab",
+    "location": "Austin, TX (Other)",
+    "url": "https://www.tesla.com/careers/search/job/293401"
+  },
+  {
     "id": "sj:9529a7dc-c90c-43ba-b059-32271cfbd095",
     "company": "Schonfeld",
     "title": "Software Engineer Intern",
@@ -427,13 +469,6 @@
     "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true"
   },
   {
-    "id": "sj:ec87ea80-604b-40e8-9c70-94613319d720",
-    "company": "Camping World",
-    "title": "Junior AI Engineer Intern",
-    "location": "Chicago, IL (Other)",
-    "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290"
-  },
-  {
     "id": "sj:f1a35b4e-b0c7-404f-8247-62deb4004156",
     "company": "Motorola Solutions",
     "title": "Android Platform Software Engineer Intern",
@@ -453,6 +488,20 @@
     "title": "GIS Intern",
     "location": "Rutland, VT (Other)",
     "url": "https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77"
+  },
+  {
+    "id": "sj:d06ed8ee-1dcb-4cf2-bdce-6525454cddc4",
+    "company": "SPS Commerce",
+    "title": "Software Engineer Intern",
+    "location": "Minneapolis, MN (Other)",
+    "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621"
+  },
+  {
+    "id": "sj:57703a97-60b6-414b-a6dd-3e9a07b890df",
+    "company": "Lozier",
+    "title": "Enterprise Analytics Intern",
+    "location": "Omaha, NE (Other)",
+    "url": "https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420"
   },
   {
     "id": "sj:f7ce737f-9b53-45ae-9e59-b01f08423af0",
@@ -4016,13 +4065,6 @@
     "title": "Software Engineer Co-op",
     "location": "Cedar Rapids, IA (Other)",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Software-Engineer-Co-op--Summer-Fall-2027----Onsite_01871347"
-  },
-  {
-    "id": "sj:58cf8fe8-1a98-42de-92d9-2a915d02739d",
-    "company": "Scale AI",
-    "title": "Software Engineer Intern - Summer 2027",
-    "location": "SF (Other)",
-    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005"
   },
   {
     "id": "sj:ede8c3f5-fd50-49d4-b347-bece731058ad",
