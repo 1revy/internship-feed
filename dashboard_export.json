@@ -1162,6 +1162,20 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:43bd0e8c-ddb3-484b-a69b-e2cc6506260a",
+    "company": "Medical Associates Clinic & Health Plans",
+    "title": "IT AI Development Intern",
+    "location": "Dubuque, IA (Other)",
+    "url": "https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false"
+  },
+  {
+    "id": "sj:3702cd33-dca4-4e23-a238-8762d262c374",
+    "company": "Continental Properties",
+    "title": "Data Governance Intern",
+    "location": "Menomonee Falls, WI (Other)",
+    "url": "https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699"
+  },
+  {
     "id": "sj:ccdddf21-e63b-47b2-9b27-10fffabb6a4d",
     "company": "Lux Aeterna",
     "title": "Software Engineer Intern - Ground & Operations",
@@ -1190,18 +1204,18 @@
     "url": "https://explore.jobs.netflix.net/careers/job/790320138886"
   },
   {
+    "id": "sj:aa46dad2-95d5-4c36-8a29-e3bd34d0a2fa",
+    "company": "Shell",
+    "title": "Digital Technology Intern",
+    "location": "Houston, TX (Other)",
+    "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813"
+  },
+  {
     "id": "sj:8a5da3a8-9d5d-4f5b-8bd3-fdfafdd0bc9b",
     "company": "Paccar",
     "title": "Data Analyst Intern",
     "location": "McKinney, TX (Other)",
     "url": "https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors"
-  },
-  {
-    "id": "sj:6d802e7f-6e60-429d-a194-23349be895fb",
-    "company": "The Home Depot",
-    "title": "Business Operations & Management Intern",
-    "location": "Atlanta, GA (Other)",
-    "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941"
   },
   {
     "id": "sj:bd869e43-56d8-4d28-8d64-f036b03e469b",
@@ -2639,13 +2653,6 @@
     "url": "https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Product-Management-Intern_4676"
   },
   {
-    "id": "sj:8fb17759-1a28-45b3-b121-6e6307c1666c",
-    "company": "Vizient",
-    "title": "Data Management Intern",
-    "location": "Irving, TX (Other)",
-    "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Data-Management_36162R"
-  },
-  {
     "id": "sj:680cbf01-1662-4204-9638-55b49e07da7c",
     "company": "Zoox",
     "title": "Data Scientist Intern",
@@ -3491,12 +3498,5 @@
     "title": "Software Engineer Intern - Data Analytics",
     "location": "King of Prussia, PA (Other)",
     "url": "https://jobs.uhsinc.com/jobs/367247?icims=1"
-  },
-  {
-    "id": "sj:acaafa81-6155-4e77-8d56-dc8aac3847d6",
-    "company": "First National Bank",
-    "title": "Enterprise Data Governance Intern - Data Quality and Governance",
-    "location": "Pittsburgh, PA (Other)",
-    "url": "https://fnbcorp.wd501.myworkdayjobs.com/FNBCORP/job/Pittsburgh-PA/Summer-2027-Enterprise-Data-Governance-Intern_2026-01835-1"
   }
 ]
