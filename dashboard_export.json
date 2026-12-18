@@ -1176,6 +1176,34 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:ccdddf21-e63b-47b2-9b27-10fffabb6a4d",
+    "company": "Lux Aeterna",
+    "title": "Software Engineer Intern - Ground & Operations",
+    "location": "Denver, CO (Other)",
+    "url": "https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations"
+  },
+  {
+    "id": "sj:6ade82f1-dc04-4dff-bdcf-3b7e470348c9",
+    "company": "Barracuda Networks",
+    "title": "Marketing Data Intern",
+    "location": "Campbell, CA (Other)",
+    "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false"
+  },
+  {
+    "id": "sj:6ed3c38b-bd29-4731-a694-c33a7d299610",
+    "company": "Tesla",
+    "title": "Software Engineer Intern - Cell Data Engineering",
+    "location": "Palo Alto, CA (Other)",
+    "url": "https://www.tesla.com/careers/search/job/293227"
+  },
+  {
+    "id": "sj:8ed8ac9b-b854-457c-aff3-e780b1a73184",
+    "company": "Netflix",
+    "title": "Video Algorithms & Media Systems Intern",
+    "location": "LA; Los Gatos, CA (Other)",
+    "url": "https://explore.jobs.netflix.net/careers/job/790320138886"
+  },
+  {
     "id": "sj:8a5da3a8-9d5d-4f5b-8bd3-fdfafdd0bc9b",
     "company": "Paccar",
     "title": "Data Analyst Intern",
@@ -3470,33 +3498,5 @@
     "title": "Associate Product Manager Intern - Multiple Teams",
     "location": "SF (Other)",
     "url": "https://boards.greenhouse.io/embed/job_app?token=8168322"
-  },
-  {
-    "id": "sj:54dcd92f-28db-48f0-8267-85b52e2840d9",
-    "company": "Barclays",
-    "title": "Technology Analyst Intern",
-    "location": "Northampton, UK (Other)",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/XMLNAME-2027-Technology-Analyst-Summer-Internship-Programme-Northampton_JR-0000129498"
-  },
-  {
-    "id": "sj:619bd52a-9875-4fc1-8397-91599716755c",
-    "company": "RF-SMART",
-    "title": "Product Strategy Intern",
-    "location": "Jacksonville, FL (Other)",
-    "url": "https://job-boards.greenhouse.io/rfsmart/jobs/5409030008"
-  },
-  {
-    "id": "sj:1dbaaa95-dacf-4709-a836-79579d54610e",
-    "company": "ID.me",
-    "title": "Product Intern",
-    "location": "Mountain View, CA (Other)",
-    "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003"
-  },
-  {
-    "id": "sj:1ab411c4-7013-4eeb-8835-d8bb9baa3f39",
-    "company": "Dick's Sporting Goods",
-    "title": "Product Management Intern - Corporate Internship",
-    "location": "Pittsburgh, PA (Other)",
-    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Product-Management---Summer-2027-Corporate-Internship_202608791-1"
   }
 ]
