@@ -301,6 +301,13 @@
     "url": "https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q"
   },
   {
+    "id": "sj:68ceae78-92a9-4c38-881a-80aae5f7b87b",
+    "company": "Kira Learning",
+    "title": "AI Research Engineer Intern - Summer",
+    "location": "SF; NYC (New York)",
+    "url": "https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true"
+  },
+  {
     "id": "sj:996e6703-d4cb-4b91-aedc-7456fe639acd",
     "company": "PhysicsX",
     "title": "Research Scientist Intern",
@@ -735,13 +742,6 @@
     "url": "https://jobs.ashbyhq.com/Talos-Trading/91fd5274-3b6b-43cf-b366-9f6dc2ae5977/application?embed=true"
   },
   {
-    "id": "sj:4ba115ac-a103-4581-a244-f76fc0921727",
-    "company": "Capital One",
-    "title": "AI Engineer Intern",
-    "location": "San Jose, CA; McLean, VA; NYC (New York)",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Current-Master-s--AI-Engineering-Internship-Program---Summer-2027_R249109-1"
-  },
-  {
     "id": "sj:1aabc22e-1fb5-4112-982f-6ac8f727c097",
     "company": "Ernst & Young",
     "title": "Associate Intern - Multiple Teams",
@@ -1162,6 +1162,13 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:f60e2f00-5b07-427a-8810-4ffc0b4eaade",
+    "company": "Tanium",
+    "title": "AI Data Scientist Intern",
+    "location": "Emeryville, CA; Durham, NC (Other)",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8176472"
+  },
+  {
     "id": "sj:43bd0e8c-ddb3-484b-a69b-e2cc6506260a",
     "company": "Medical Associates Clinic & Health Plans",
     "title": "IT AI Development Intern",
@@ -1211,6 +1218,55 @@
     "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813"
   },
   {
+    "id": "sj:e5217e17-90e2-41dc-82d1-4ece15675868",
+    "company": "Biogen",
+    "title": "Real World Data Analytics Intern",
+    "location": "Remote in USA (Other)",
+    "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750"
+  },
+  {
+    "id": "sj:69d41f41-cb6e-46f0-b965-65c0095a486b",
+    "company": "MillerKnoll",
+    "title": "Product Data Intern",
+    "location": "Holland, MI (Other)",
+    "url": "https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1"
+  },
+  {
+    "id": "sj:90e31c9e-69e7-4ead-868f-63da76ad3016",
+    "company": "MillerKnoll",
+    "title": "AI Solutions Engineering Intern",
+    "location": "Holland, MI (Other)",
+    "url": "https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2"
+  },
+  {
+    "id": "sj:682ee0ff-563a-4a3e-a22d-5e46b0a1bc05",
+    "company": "Hudson Pacific Properties",
+    "title": "Innovation, Sustainability, and Social Impact Intern - Innovation, Sustainability, And Social Impact",
+    "location": "LA (Other)",
+    "url": "https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application?embed=true"
+  },
+  {
+    "id": "sj:80d48ecc-4b9e-41d2-967e-53b26e73c4f0",
+    "company": "Galderma",
+    "title": "Sales Capabilities Data Analyst Intern",
+    "location": "Boston, MA (Other)",
+    "url": "https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1"
+  },
+  {
+    "id": "sj:57cc8a1b-b03b-4434-a85d-ea4519640146",
+    "company": "Learfield Amplify",
+    "title": "Marketing Data & Analyst Intern",
+    "location": "Irvine, CA (Other)",
+    "url": "https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1"
+  },
+  {
+    "id": "sj:c152a68f-5a1f-42d2-a12c-98c5cfa0b76b",
+    "company": "Kontoor Brands",
+    "title": "Data & Analytics Intern - Analytics & Data Governance",
+    "location": "Greensboro, NC (Other)",
+    "url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006"
+  },
+  {
     "id": "sj:8a5da3a8-9d5d-4f5b-8bd3-fdfafdd0bc9b",
     "company": "Paccar",
     "title": "Data Analyst Intern",
@@ -1258,13 +1314,6 @@
     "title": "Product Management Intern",
     "location": "Westminster, CO (Other)",
     "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1"
-  },
-  {
-    "id": "sj:d6ae1c65-3f4b-4166-b260-10f074529239",
-    "company": "Rocket Companies",
-    "title": "Marketing Application Developer Intern",
-    "location": "Detroit, MI (Other)",
-    "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398"
   },
   {
     "id": "sj:9a819415-9ae8-48b6-9f55-a2e29f9b264c",
@@ -1776,13 +1825,6 @@
     "title": "ERP Data Reporting Intern",
     "location": "Chicago, IL (Other)",
     "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462"
-  },
-  {
-    "id": "sj:4f4c81e3-a2cb-4366-9461-dbdbe0d9527b",
-    "company": "Smartsheet",
-    "title": "Product Management Intern - AI Experiences Team",
-    "location": "Bellevue, WA (Other)",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673"
   },
   {
     "id": "sj:9ea1aed1-67ca-428e-af53-2a7a4c8636cb",
@@ -2954,20 +2996,6 @@
     "url": "https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Logan-Utah-United-States/CCM-Data-Governance---Intern-Summer-2027_R1318977"
   },
   {
-    "id": "sj:77126d0e-4cb6-4a91-a879-83b75744b445",
-    "company": "American Family Insurance Group",
-    "title": "Enterprise Data Intern - Enablement, Service & Support",
-    "location": "Madison, WI (Other)",
-    "url": "https://amfam.wd1.myworkdayjobs.com/en-US/Careers/job/WI-Madison/Enterprise-Data-Intern_R39510"
-  },
-  {
-    "id": "sj:91bccef3-4875-4256-9f56-dc162f7fb33b",
-    "company": "American Family Insurance Group",
-    "title": "Enterprise Data Intern - Enablement, Service & Support",
-    "location": "Madison, WI (Other)",
-    "url": "https://amfam.wd1.myworkdayjobs.com/en-US/Careers/job/WI-Madison/Enterprise-Data-Intern_R39527"
-  },
-  {
     "id": "sj:e4f05acb-267f-4e89-a2e9-9ab46db0ddab",
     "company": "Assurant",
     "title": "Data Support Analyst Intern",
@@ -3470,33 +3498,5 @@
     "title": "Product Intern",
     "location": "Mountain View, CA (Other)",
     "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003"
-  },
-  {
-    "id": "sj:3b1e5ee1-c09b-4eea-820a-35105021957d",
-    "company": "Marsh & McLennan",
-    "title": "Data & Analytics Intern - Data & Analytics",
-    "location": "Newcastle upon Tyne, UK (Other)",
-    "url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/Newcastle---Bank/Oliver-Wyman---Data---Analytics-Summer-Internship-2027---Newcastle_R_364984-1"
-  },
-  {
-    "id": "sj:8028ea71-392c-4173-9d2a-1dc31c5a4571",
-    "company": "Hadrian",
-    "title": "Data Science/Data Engineer Intern",
-    "location": "LA; Torrance, CA (Other)",
-    "url": "https://jobs.ashbyhq.com/hadrian-automation/f718bcfe-3f5b-4682-a294-697499caf813/application?embed=true"
-  },
-  {
-    "id": "sj:721548ed-6f3b-4fc1-ae29-76461872f99a",
-    "company": "DriveTime",
-    "title": "Data Science Intern - Summer 2027",
-    "location": "Dallas, TX; Tempe, AZ (Other)",
-    "url": "https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Science-Intern--Summer-2027-_R16301"
-  },
-  {
-    "id": "sj:af65cbd5-11f8-4a7d-a45a-939597dd3471",
-    "company": "Universal Health Services",
-    "title": "Software Engineer Intern - Data Analytics",
-    "location": "King of Prussia, PA (Other)",
-    "url": "https://jobs.uhsinc.com/jobs/367247?icims=1"
   }
 ]
