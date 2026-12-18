@@ -1239,6 +1239,13 @@
     "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1"
   },
   {
+    "id": "sj:d6ae1c65-3f4b-4166-b260-10f074529239",
+    "company": "Rocket Companies",
+    "title": "Marketing Application Developer Intern",
+    "location": "Detroit, MI (Other)",
+    "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398"
+  },
+  {
     "id": "sj:9a819415-9ae8-48b6-9f55-a2e29f9b264c",
     "company": "Barracuda Networks",
     "title": "Data Engineer Intern",
@@ -1939,13 +1946,6 @@
     "url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true"
   },
   {
-    "id": "sj:4d983fc4-cb1d-4620-8477-d1ebed7446d2",
-    "company": "Blue Cross Blue Shield of Massachusetts",
-    "title": "Healthcare Data Analytics & Cost Reporting Intern",
-    "location": "Hingham, MA (Other)",
-    "url": "https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112"
-  },
-  {
     "id": "sj:f5f6995d-0014-4e7e-b50b-036fa14d0631",
     "company": "General Dynamics Information Technology",
     "title": "Technical Writer / Data Analytics Analyst Intern",
@@ -2588,13 +2588,6 @@
     "title": "Data Science Intern",
     "location": "Needham, MA (Other)",
     "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727539006"
-  },
-  {
-    "id": "sj:e0eaa7f8-aae0-4a96-b1f6-10ad994f4751",
-    "company": "Vizient",
-    "title": "Contract Operations Intern - Analytics",
-    "location": "Irving, TX (Other)",
-    "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Contract-Operations---Analytics_36238R-1"
   },
   {
     "id": "sj:ac91c5c4-10f9-42af-84f5-18018caf5088",
@@ -3498,5 +3491,12 @@
     "title": "Product Intern",
     "location": "Mountain View, CA (Other)",
     "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003"
+  },
+  {
+    "id": "sj:1ab411c4-7013-4eeb-8835-d8bb9baa3f39",
+    "company": "Dick's Sporting Goods",
+    "title": "Product Management Intern - Corporate Internship",
+    "location": "Pittsburgh, PA (Other)",
+    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Product-Management---Summer-2027-Corporate-Internship_202608791-1"
   }
 ]
