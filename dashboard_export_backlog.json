@@ -1,5 +1,68 @@
 [
   {
+    "id": "sj:e55a7700-5c93-43ed-a30e-6398ef65a328",
+    "company": "Baird",
+    "title": "IT Data & Analytics Intern",
+    "location": "Madison, WI; Milwaukee, WI (Other)",
+    "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---IT-Data---Analytics--Year-Round-_R20261012-1"
+  },
+  {
+    "id": "sj:724cfd0a-0c28-4024-afca-e16e48afad7b",
+    "company": "Watts Water",
+    "title": "Strategic Marketing Intern - Analytics & Segmentation",
+    "location": "North Andover, MA (Other)",
+    "url": "https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/Strategic-Marketing-Intern---Analytics---Segmentation--Summer-2027_10017533"
+  },
+  {
+    "id": "sj:3ae54954-c218-444e-aaec-8d2b4da82e49",
+    "company": "Constellation Energy",
+    "title": "Business Performance & Analytics Intern",
+    "location": "Houston, TX (Other)",
+    "url": "https://jobs.constellationenergy.com/jobs/138770?icims=1"
+  },
+  {
+    "id": "sj:5f786704-9f4e-4137-8947-80614fba3b53",
+    "company": "Walmart",
+    "title": "Data Science Intern 3",
+    "location": "Bentonville, AR (Other)",
+    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Data-Science-III_R-2630030"
+  },
+  {
+    "id": "sj:b7359908-b1b9-4e89-befe-99ce05f4df7f",
+    "company": "Walmart",
+    "title": "Senior Data Scientist Intern",
+    "location": "Bentonville, AR (Other)",
+    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern--Intern--Sr-Data-Science_R-2630032"
+  },
+  {
+    "id": "sj:c588f748-c6d2-459d-90b6-c43d81d4522b",
+    "company": "Coinbase",
+    "title": "Associate Product Manager Intern - Multiple Teams",
+    "location": "SF (Other)",
+    "url": "https://boards.greenhouse.io/embed/job_app?token=8168322"
+  },
+  {
+    "id": "sj:54dcd92f-28db-48f0-8267-85b52e2840d9",
+    "company": "Barclays",
+    "title": "Technology Analyst Intern",
+    "location": "Northampton, UK (Other)",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/XMLNAME-2027-Technology-Analyst-Summer-Internship-Programme-Northampton_JR-0000129498"
+  },
+  {
+    "id": "sj:619bd52a-9875-4fc1-8397-91599716755c",
+    "company": "RF-SMART",
+    "title": "Product Strategy Intern",
+    "location": "Jacksonville, FL (Other)",
+    "url": "https://job-boards.greenhouse.io/rfsmart/jobs/5409030008"
+  },
+  {
+    "id": "sj:1dbaaa95-dacf-4709-a836-79579d54610e",
+    "company": "ID.me",
+    "title": "Product Intern",
+    "location": "Mountain View, CA (Other)",
+    "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003"
+  },
+  {
     "id": "sj:3b1e5ee1-c09b-4eea-820a-35105021957d",
     "company": "Marsh & McLennan",
     "title": "Data & Analytics Intern - Data & Analytics",
@@ -301,11 +364,137 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569"
   },
   {
+    "id": "sj:aff07b84-10b4-4474-a39a-1b2925333c83",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern",
+    "location": "Tempe, AZ (Other)",
+    "url": "https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program"
+  },
+  {
+    "id": "sj:9bd9dc13-1e31-4c0b-af58-0b94d1d6a9c8",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "location": "Austin, TX (Other)",
+    "url": "https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program"
+  },
+  {
+    "id": "sj:3db8b599-7d30-4ed2-8169-6fb71910eb3a",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern",
+    "location": "San Luis Obispo, CA (Other)",
+    "url": "https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program"
+  },
+  {
+    "id": "sj:012bfa56-3374-4695-bdad-47dc6c2744d8",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "location": "Santa Cruz, CA (Other)",
+    "url": "https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program"
+  },
+  {
+    "id": "sj:ce1d8d7a-38fb-40d8-8550-4a7f059a62ea",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "location": "Sunnyvale, CA (Other)",
+    "url": "https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program"
+  },
+  {
+    "id": "sj:bc09911e-8449-4f44-aa60-4d150d4daf5d",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "location": "Seattle, WA; Bellevue, WA (Other)",
+    "url": "https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program"
+  },
+  {
+    "id": "sj:7582ca8e-154b-447b-8b77-d9b332c4ba96",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "location": "Arlington County, Arlington, VA; Herndon, VA (Other)",
+    "url": "https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program"
+  },
+  {
+    "id": "sj:f34ba930-0b79-4872-acf2-bd59ab43be6b",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern",
+    "location": "San Diego, CA (Other)",
+    "url": "https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program"
+  },
+  {
+    "id": "sj:d7582298-ecd9-4027-af78-1925621f317d",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern - Junior Developer Program",
+    "location": "Detroit, MI (Other)",
+    "url": "https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program"
+  },
+  {
+    "id": "sj:f2e93c85-451f-4c82-863b-2bde55492b5a",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "location": "Portland, OR (Other)",
+    "url": "https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program"
+  },
+  {
+    "id": "sj:424007a8-1e92-408d-be25-6e8e99672fb8",
+    "company": "Cisco",
+    "title": "Software Engineer Full Stack / Backend 1 Intern",
+    "location": "San Jose, CA (Other)",
+    "url": "https://careers.cisco.com/global/en/job/2025924"
+  },
+  {
+    "id": "sj:05e075e7-e84c-49bb-8e54-71628fe366b4",
+    "company": "Cisco",
+    "title": "Software Engineer Full Stack / Backend 1 Intern",
+    "location": "Research Triangle Park, Durham, NC; Milpitas, CA; SF; San Jose, CA (Other)",
+    "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924"
+  },
+  {
+    "id": "sj:51d48261-01f8-4ec1-86ff-726615139a8c",
+    "company": "Tesla",
+    "title": "Software Engineer Intern - Vehicle UI Development",
+    "location": "Palo Alto, CA (Other)",
+    "url": "https://www.tesla.com/careers/search/job/283995"
+  },
+  {
+    "id": "sj:160aed5f-e0b7-4db2-a430-f960ce73d55c",
+    "company": "Tesla",
+    "title": "Software Engineer Intern - Robotaxi Experience",
+    "location": "Palo Alto, CA (Other)",
+    "url": "https://www.tesla.com/careers/search/job/293427"
+  },
+  {
+    "id": "sj:c542bfbc-502a-4de4-8fe3-87fd3cdba5d4",
+    "company": "Tesla",
+    "title": "Computer Vision Engineer Intern - Cell Qualification",
+    "location": "Palo Alto, CA (Other)",
+    "url": "https://www.tesla.com/careers/search/job/293236"
+  },
+  {
+    "id": "sj:d86007a2-41a4-4d02-a8bf-9ae9bc9a63f8",
+    "company": "Evolve Technology",
+    "title": "Front-End Software Engineer Intern",
+    "location": "Waltham, MA (Other)",
+    "url": "https://apply.workable.com/evolv-technology/j/164E81E772/apply"
+  },
+  {
+    "id": "sj:ec1d2ef9-2e6d-48d7-a98c-27e3533c16f3",
+    "company": "Forward Networks",
+    "title": "UI Engineer Intern",
+    "location": "Santa Clara, CA (Other)",
+    "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003"
+  },
+  {
     "id": "sj:edb74af8-fbc4-4e89-a811-629ec275fa84",
     "company": "Corning",
     "title": "Software Engineer Intern",
     "location": "Fairport, NY (Other)",
     "url": "https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors"
+  },
+  {
+    "id": "sj:d91f917d-b78e-4f11-bcaf-7a10532a3a17",
+    "company": "Rubrik",
+    "title": "Software Engineer Intern - Summer 2027",
+    "location": "Palo Alto, CA (Other)",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334"
   },
   {
     "id": "sj:bf85cba2-9249-4820-8686-36a12f612763",
@@ -418,6 +607,20 @@
     "title": "Summer Intern: AI for Biology and Translation",
     "location": "SF (Other)",
     "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770"
+  },
+  {
+    "id": "sj:4435b225-658e-4021-ab74-4b33d38c7e85",
+    "company": "7-Eleven",
+    "title": "Software Engineer Intern",
+    "location": "Irving, TX (Other)",
+    "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1"
+  },
+  {
+    "id": "sj:bd7ada29-f71e-424e-8370-4d26909b6805",
+    "company": "Proofpoint",
+    "title": "Software Engineer Intern",
+    "location": "Sunnyvale, CA (Other)",
+    "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1"
   },
   {
     "id": "sj:9529a7dc-c90c-43ba-b059-32271cfbd095",
@@ -768,13 +971,6 @@
     "title": "Graduate Research and Software Development Intern - Ops-Sw",
     "location": "Livonia, MI (Other)",
     "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/533027"
-  },
-  {
-    "id": "sj:fbd137b9-267c-4610-bdde-cba470f000ff",
-    "company": "Infleqtion",
-    "title": "Software Engineer Intern",
-    "location": "Madison, WI (Other)",
-    "url": "https://apply.workable.com/coldquanta/j/762CA7A812/apply"
   },
   {
     "id": "sj:967005eb-f830-4e31-9967-34d42c0c806e",
@@ -1482,13 +1678,6 @@
     "title": "Software Engineer Intern",
     "location": "Lynnwood, WA (Other)",
     "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036"
-  },
-  {
-    "id": "sj:e1413004-a2f7-419b-a867-841a5275d405",
-    "company": "Sonatype",
-    "title": "Software Engineer Intern",
-    "location": "Atlanta, GA (Other)",
-    "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply"
   },
   {
     "id": "sj:cc8cd3c9-85fc-446e-bdce-945de6ee24c5",
