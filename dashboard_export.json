@@ -378,20 +378,6 @@
     "url": "https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us"
   },
   {
-    "id": "sj:a48677cd-fbfb-468a-9d71-5f2db7309c9e",
-    "company": "Salesforce",
-    "title": "AI Builder Intern",
-    "location": "NYC (New York)",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1"
-  },
-  {
-    "id": "sj:2bd67d45-bd9b-41eb-b554-ba1f192e4e4a",
-    "company": "Salesforce",
-    "title": "AI Builder Intern",
-    "location": "NYC (New York)",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300"
-  },
-  {
     "id": "sj:4946fa27-6e67-48ef-8e6b-8f4c08d8362b",
     "company": "Snap",
     "title": "Software Engineer Intern - Summer 2027",
@@ -3498,5 +3484,19 @@
     "title": "IT Data & Analytics Intern",
     "location": "Madison, WI; Milwaukee, WI (Other)",
     "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---IT-Data---Analytics--Year-Round-_R20261012-1"
+  },
+  {
+    "id": "sj:724cfd0a-0c28-4024-afca-e16e48afad7b",
+    "company": "Watts Water",
+    "title": "Strategic Marketing Intern - Analytics & Segmentation",
+    "location": "North Andover, MA (Other)",
+    "url": "https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/Strategic-Marketing-Intern---Analytics---Segmentation--Summer-2027_10017533"
+  },
+  {
+    "id": "sj:3ae54954-c218-444e-aaec-8d2b4da82e49",
+    "company": "Constellation Energy",
+    "title": "Business Performance & Analytics Intern",
+    "location": "Houston, TX (Other)",
+    "url": "https://jobs.constellationenergy.com/jobs/138770?icims=1"
   }
 ]
