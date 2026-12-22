@@ -140,13 +140,6 @@
     "url": "https://draftkings.wd1.myworkdayjobs.com/Employee_Referral_Portal/job/Boston-MA/Data-Science-Intern-Referral--Summer-2027-_JR14960"
   },
   {
-    "id": "sj:4e99677c-bec3-4cc5-9350-7245db4ba63a",
-    "company": "Philips",
-    "title": "Data Engineering Co-op",
-    "location": "Reedsville, PA (Other)",
-    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Reedsville-Pennsylvania-United-States/Co-op-Data-Engineering-Reedsville--PA-July-December-2027_587486"
-  },
-  {
     "id": "sj:1e734b13-8e70-47ad-8aa1-599b2c43392f",
     "company": "United Parcel Service",
     "title": "Business Analytics Intern - Americas Region",
@@ -350,6 +343,48 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569"
   },
   {
+    "id": "sj:ffb5f4c1-c21a-4f99-b941-d2f19392cbf5",
+    "company": "Carlsberg Britvic",
+    "title": "Supply Chain Intern",
+    "location": "Hemel Hempstead, UK (Other)",
+    "url": "https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Supply-Chain-Industrial-Placement/1467701733/?ats=successfactors"
+  },
+  {
+    "id": "sj:2d6f7f8c-b1c6-4413-a298-81aaa7f4a14b",
+    "company": "ManTech",
+    "title": "C/C++ Developer Intern",
+    "location": "Lexington Park, MD (Other)",
+    "url": "https://mantech.avature.net/en_US/careers/JobDetail/67703"
+  },
+  {
+    "id": "sj:24c0fc9e-c4e3-43da-a0da-dcc8e6f86c71",
+    "company": "Synopsys",
+    "title": "AI for Power and Ground Design Intern",
+    "location": "Sunnyvale, CA (Other)",
+    "url": "https://synopsys.avature.net/careers/JobDetail/20154"
+  },
+  {
+    "id": "sj:7f2f94a3-67cb-4701-b710-72416d6a367c",
+    "company": "Microsoft",
+    "title": "Research Intern - Algorithms for Inference Acceleration",
+    "location": "United States (Other)",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678"
+  },
+  {
+    "id": "sj:f86f7e91-c53b-4d47-bfae-2ce5ce9424ad",
+    "company": "Element Biosciences",
+    "title": "Software Development Intern",
+    "location": "San Diego, CA (Other)",
+    "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004"
+  },
+  {
+    "id": "sj:2aba2316-7c4a-4d8f-95c6-ee2b4f428f93",
+    "company": "Motional",
+    "title": "Research Engineering Intern - Actions, Motion Planning",
+    "location": "Boston, MA; Pittsburgh, PA (Other)",
+    "url": "https://motional.com/open-positions/?gh_jid=8240164003#/8240164003"
+  },
+  {
     "id": "sj:f34a4240-bf25-49cf-bcc6-90b373a15d14",
     "company": "Paccar",
     "title": "Pricing & Sales Analytics Intern",
@@ -383,6 +418,41 @@
     "title": "Software Engineer Intern",
     "location": "Bath, UK (Other)",
     "url": "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242"
+  },
+  {
+    "id": "sj:c207b8d0-8518-47ce-b470-dbe25df29f9f",
+    "company": "Genentech",
+    "title": "AI for Drug Discovery Intern - Small Molecule Team",
+    "location": "South SF (Other)",
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1"
+  },
+  {
+    "id": "sj:a97ac9c3-9cc8-485e-8e87-241782e9ab36",
+    "company": "Genentech",
+    "title": "AI Foundational Research Intern - Multiple Teams",
+    "location": "South SF (Other)",
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1"
+  },
+  {
+    "id": "sj:7039a05e-e7b4-4deb-8812-93d1b8e44c50",
+    "company": "Genentech",
+    "title": "Summer Intern - Structure & Simulation, AIDD",
+    "location": "South SF (Other)",
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Structure---Simulation--AIDD-_202612-131333"
+  },
+  {
+    "id": "sj:5cf23bbd-e524-47d1-bd16-396ff59b743d",
+    "company": "State Street",
+    "title": "Software Engineer/AI Engineering Technology Intern",
+    "location": "Boston, MA; Quincy, MA (Other)",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460"
+  },
+  {
+    "id": "sj:e9a17446-8dc1-487d-bbf3-e6be24a3be72",
+    "company": "Callaway Golf",
+    "title": "Artificial Intelligence Intern",
+    "location": "Carlsbad, CA (Other)",
+    "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029"
   },
   {
     "id": "sj:aff07b84-10b4-4474-a39a-1b2925333c83",
@@ -805,13 +875,6 @@
     "url": "https://job-boards.greenhouse.io/figureai/jobs/4736967006"
   },
   {
-    "id": "sj:239ceb8f-5634-4723-b9f3-14df2d753a9b",
-    "company": "Smartsheet",
-    "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
-    "location": "Bellevue, WA (Other)",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149"
-  },
-  {
     "id": "sj:46cd2b6c-4b14-4586-bd23-2daa2053932c",
     "company": "Planet Labs",
     "title": "Machine Learning & AI Intern",
@@ -1141,13 +1204,6 @@
     "url": "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a"
   },
   {
-    "id": "sj:cd4aa004-b8d9-4360-b2ab-fc2f4aef187c",
-    "company": "Smartsheet",
-    "title": "Software Engineer Intern - AI Experience Team",
-    "location": "Bellevue, WA (Other)",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285"
-  },
-  {
     "id": "sj:f4e4dde0-3bcd-459d-af05-55e17d869e79",
     "company": "Amazon",
     "title": "Software Development Engineer Intern",
@@ -1274,13 +1330,6 @@
     "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002"
   },
   {
-    "id": "sj:70becc30-f817-4f97-8c29-6199657a38bf",
-    "company": "Smartsheet",
-    "title": "Software Engineer Intern - Resource Management Team",
-    "location": "Bellevue, WA (Other)",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930"
-  },
-  {
     "id": "sj:c4157ca6-6683-4211-a89c-4017ce63e8bf",
     "company": "Universal Health Services",
     "title": "Software Engineer Intern",
@@ -1356,13 +1405,6 @@
     "title": "Wireless Connectivity & AI Incubation Research Intern",
     "location": "Plano, TX (Other)",
     "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002"
-  },
-  {
-    "id": "sj:96b5f520-8a78-452a-862e-1f113301e835",
-    "company": "Smartsheet",
-    "title": "Software Engineer Intern - Agent Engineering",
-    "location": "Bellevue, WA (Other)",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895"
   },
   {
     "id": "sj:3f20ccc1-67d1-495b-8542-c3d6aa2307a3",
@@ -1463,13 +1505,6 @@
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008"
   },
   {
-    "id": "sj:fdfdd0e9-5dd3-4fd0-bbdf-5d31d4438d18",
-    "company": "Smartsheet",
-    "title": "Software Engineering Intern - Knowledge Graph Team",
-    "location": "Bellevue, WA (Other)",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"
-  },
-  {
     "id": "sj:f0eb5bc6-cb94-40a9-a671-c6dab889e43f",
     "company": "Samsung Research America",
     "title": "Computational Designer Intern - 3D Specialist",
@@ -1496,13 +1531,6 @@
     "title": "Graduate Software Engineering Scholarship Programme Intern",
     "location": "Ely, UK (Other)",
     "url": "https://apply.workable.com/thorlabs/j/B8F04DB426/apply"
-  },
-  {
-    "id": "sj:e46b796d-3a5e-43ec-be4c-45c497099aa1",
-    "company": "The American Housing Corporation",
-    "title": "Software Engineering Intern",
-    "location": "Austin, TX (Other)",
-    "url": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true"
   },
   {
     "id": "sj:739ae24d-f265-4a6f-94a3-78e4e1ae573e",
@@ -3332,13 +3360,6 @@
     "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Basildon/Summer-Placement-Software-Engineer_R0034282"
   },
   {
-    "id": "sj:6d5015af-faac-4bea-9f05-f7226b20c046",
-    "company": "Impulse Space",
-    "title": "Enterprise Software Engineer Intern",
-    "location": "Redondo Beach, CA (Other)",
-    "url": "https://impulsespace.pinpointhq.com/en/postings/66981a77-8e79-4050-9818-4ed4209c5579?ats=pinpointhq"
-  },
-  {
     "id": "sj:4cc3f124-5683-4993-b06a-196a262faaaa",
     "company": "Healthpeak Properties",
     "title": "Forward Deployed Software Engineer Intern",
@@ -4135,13 +4156,6 @@
     "title": "Machine Learning Engineer Intern",
     "location": "SF (Other)",
     "url": "https://boards.greenhouse.io/embed/job_app?token=8175441"
-  },
-  {
-    "id": "sj:3bb1cef5-cd4d-4c81-afd9-b4770557e5b1",
-    "company": "Coinbase",
-    "title": "Analytics Engineer Intern",
-    "location": "SF (Other)",
-    "url": "https://boards.greenhouse.io/embed/job_app?token=8175471"
   },
   {
     "id": "sj:17a13553-3723-4841-bb49-b6cbc0c78591",
