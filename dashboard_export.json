@@ -1,5 +1,12 @@
 [
   {
+    "id": "sj:988332e8-64a8-4cf4-820a-683bf32e1377",
+    "company": "Port Authority NY NJ",
+    "title": "Business & Data Analytics Intern",
+    "location": "NYC (New York)",
+    "url": "https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false"
+  },
+  {
     "id": "sj:9aec578b-eede-428d-a791-ff33f1a26e1a",
     "company": "Arup",
     "title": "Geospatial Digital Consulting Intern",
@@ -896,6 +903,13 @@
     "url": "https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383236008"
   },
   {
+    "id": "sj:7892f7af-6ba3-4020-966b-f205da662447",
+    "company": "Bessemer Trust",
+    "title": "Software Engineer Intern",
+    "location": "Woodbridge Township, NJ (Washington DC / Central NJ)",
+    "url": "https://myjobs.adp.com/bessemer/job/5001244571500"
+  },
+  {
     "id": "sj:8ee96a2f-fc3f-4a44-8437-768ac410726f",
     "company": "Resources for the Future",
     "title": "Summer Research Intern - Building a Climate-Related Financial Risk Dashboard",
@@ -1162,6 +1176,27 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:b894bcf8-a7d1-498c-8afe-d3e2a576a6df",
+    "company": "Entergy",
+    "title": "Student Intern - Data Scientist/Engineering",
+    "location": "New Orleans, LA (Other)",
+    "url": "https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors"
+  },
+  {
+    "id": "sj:c40ec364-8064-4f13-a84e-daa57dbf68c2",
+    "company": "Corbion",
+    "title": "Data Lab Intern",
+    "location": "Lenexa, KS (Other)",
+    "url": "https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors"
+  },
+  {
+    "id": "sj:b2b30201-5d37-4ca3-896e-42bd1e246858",
+    "company": "Airbnb",
+    "title": "Data Science Intern - Guest & Host",
+    "location": "SF (Other)",
+    "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861"
+  },
+  {
     "id": "sj:a83e3682-96ba-4ccb-9ca1-c9069371efc1",
     "company": "Motional",
     "title": "Engineer Intern - Infrastructure, Data Foundry",
@@ -1181,6 +1216,27 @@
     "title": "Data Analytics Associate Intern",
     "location": "Falls Church, VA (Other)",
     "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1"
+  },
+  {
+    "id": "sj:ec8f1998-d05d-44ab-b189-9a32593a651a",
+    "company": "Santander",
+    "title": "Digital Product Management Intern",
+    "location": "Boston, MA (Other)",
+    "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005"
+  },
+  {
+    "id": "sj:810c4f8e-2727-42d9-b1fb-03ab5145bb95",
+    "company": "T-Mobile",
+    "title": "Product Manager Intern - AI Consumer Services",
+    "location": "Bellevue, WA (Other)",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137"
+  },
+  {
+    "id": "sj:2b9700b2-e8ee-4140-84a2-fcc1d7e866d4",
+    "company": "Nissan",
+    "title": "Customer Loyalty Data Analytics Intern",
+    "location": "Franklin, TN (Other)",
+    "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433"
   },
   {
     "id": "sj:a01b6daa-fc16-4e66-891f-ca5ed57862c4",
@@ -1239,13 +1295,6 @@
     "url": "https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699"
   },
   {
-    "id": "sj:ccdddf21-e63b-47b2-9b27-10fffabb6a4d",
-    "company": "Lux Aeterna",
-    "title": "Software Engineer Intern - Ground & Operations",
-    "location": "Denver, CO (Other)",
-    "url": "https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations"
-  },
-  {
     "id": "sj:6ade82f1-dc04-4dff-bdcf-3b7e470348c9",
     "company": "Barracuda Networks",
     "title": "Marketing Data Intern",
@@ -1272,13 +1321,6 @@
     "title": "Digital Technology Intern",
     "location": "Houston, TX (Other)",
     "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813"
-  },
-  {
-    "id": "sj:e5217e17-90e2-41dc-82d1-4ece15675868",
-    "company": "Biogen",
-    "title": "Real World Data Analytics Intern",
-    "location": "Remote in USA (Other)",
-    "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750"
   },
   {
     "id": "sj:69d41f41-cb6e-46f0-b965-65c0095a486b",
@@ -1533,13 +1575,6 @@
     "url": "https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false"
   },
   {
-    "id": "sj:466f3c40-f664-49de-8a48-8549eb34eb63",
-    "company": "Quest Analytics",
-    "title": "Data Engineer Intern - Summer 2027",
-    "location": "Overland Park, KS (Other)",
-    "url": "https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply"
-  },
-  {
     "id": "sj:40527535-5926-4b27-b543-bc2d6a7f468b",
     "company": "Medpace",
     "title": "Data Engineer Intern",
@@ -1699,13 +1734,6 @@
     "title": "Data Analytics Intern",
     "location": "Brookfield, WI (Other)",
     "url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382"
-  },
-  {
-    "id": "sj:cc258de9-07c9-46c3-bf22-59d8a3ef0d34",
-    "company": "Menasha",
-    "title": "Data Analytics Intern",
-    "location": "Neenah, WI (Other)",
-    "url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535"
   },
   {
     "id": "sj:065bb25d-f338-46ad-9d44-6e3d5652789d",
@@ -2063,13 +2091,6 @@
     "title": "Software Engineer Intern - Connected Systems",
     "location": "Palo Alto, CA; Irvine, CA (Other)",
     "url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true"
-  },
-  {
-    "id": "sj:f5f6995d-0014-4e7e-b50b-036fa14d0631",
-    "company": "General Dynamics Information Technology",
-    "title": "Technical Writer / Data Analytics Analyst Intern",
-    "location": "Bossier City, LA (Other)",
-    "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170"
   },
   {
     "id": "sj:06372494-a064-40a7-8c24-9ac8b0c381ed",
@@ -2534,13 +2555,6 @@
     "url": "https://jobs.constellationenergy.com/jobs/143150?icims=1&lang=en-us"
   },
   {
-    "id": "sj:75359d3c-071a-4952-b187-7bdc22a0f482",
-    "company": "Attain Partners",
-    "title": "Data Analytics Intern",
-    "location": "McLean, VA (Other)",
-    "url": "https://job-boards.greenhouse.io/attainpartners/jobs/5485427008"
-  },
-  {
     "id": "sj:793a9ac6-92f9-400d-b060-1bb9144677cd",
     "company": "Road Commission for Oakland County",
     "title": "Geographic Information Systems Intern",
@@ -2826,13 +2840,6 @@
     "title": "Software Engineer Intern - Product & Developer Productivity",
     "location": "SF (Other)",
     "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803-1"
-  },
-  {
-    "id": "sj:5d80b793-a83d-4b0f-abd7-0869dda444b9",
-    "company": "Divergent Technologies",
-    "title": "Production Business Intelligence Intern",
-    "location": "Torrance, CA (Other)",
-    "url": "https://job-boards.greenhouse.io/divergent/jobs/5393537008"
   },
   {
     "id": "sj:7274511d-039e-4c72-8752-a5ed8b0d3a57",
@@ -3295,13 +3302,6 @@
     "title": "CX Measurement Analyst Intern",
     "location": "Overland Park, KS (Other)",
     "url": "https://jobs.colgate.com/job/Overland-Park-CX-Measurement-Analyst-Intern-KS-66062/1432946400/?ats=successfactors"
-  },
-  {
-    "id": "sj:5b597914-e71c-489d-b3ad-77a3e48f7c58",
-    "company": "Astranis",
-    "title": "Software Engineer Enterprise Systems Intern - Summer 2027",
-    "location": "SF (Other)",
-    "url": "https://job-boards.greenhouse.io/astranis/jobs/4705610006"
   },
   {
     "id": "sj:9fa2b794-7b44-4ff6-876c-7dc3d18b49b4",
