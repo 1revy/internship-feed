@@ -1176,6 +1176,62 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:43777b9a-b8c3-4da1-941a-ae20fab922e8",
+    "company": "Rolls-Royce Motorcars",
+    "title": "IT Innovation & Research Intern - Summer 2027",
+    "location": "Greenville, SC (Other)",
+    "url": "https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors"
+  },
+  {
+    "id": "sj:f7e44164-2a1c-4b05-aaf6-1defe8e6e385",
+    "company": "Rolls-Royce Motorcars",
+    "title": "Production Digitalization Intern - Data / Computer Science",
+    "location": "Woodruff, SC (Other)",
+    "url": "https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors"
+  },
+  {
+    "id": "sj:15bd9c6a-3b5c-41af-8b5f-a79cb3013dbc",
+    "company": "Rolls-Royce Motorcars",
+    "title": "Digitalization Software Developer Intern",
+    "location": "Woodruff, SC (Other)",
+    "url": "https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors"
+  },
+  {
+    "id": "sj:0c74a56d-e33a-43af-858c-7c0de6b02f2c",
+    "company": "Rolls-Royce Motorcars",
+    "title": "Software Engineer Co-op - Data/AI",
+    "location": "Greenville, SC (Other)",
+    "url": "https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors"
+  },
+  {
+    "id": "sj:0b249286-cd24-4134-86f3-5ee1a6de3362",
+    "company": "Rolls-Royce Motorcars",
+    "title": "Quality & Data Analytics Co-op",
+    "location": "Spartanburg, SC (Other)",
+    "url": "https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors"
+  },
+  {
+    "id": "sj:c181d2e2-8aa3-4208-8883-231ff8612f2a",
+    "company": "Rolls-Royce Motorcars",
+    "title": "Quality Systems Apex Co-op",
+    "location": "Spartanburg, SC (Other)",
+    "url": "https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors"
+  },
+  {
+    "id": "sj:e10700ed-07bd-4666-9565-50a5700c7335",
+    "company": "Seagate Technology",
+    "title": "AFM Software and Data Analytics Development Intern",
+    "location": "United States (Other)",
+    "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors"
+  },
+  {
+    "id": "sj:98083c36-6834-4844-bf89-0629ce9c4533",
+    "company": "Seagate Technology",
+    "title": "IT Intern",
+    "location": "Londonderry, UK (Other)",
+    "url": "https://seagatecareers.com/job/DerryLondonderry-IT-Intern/1457092000/?ats=successfactors"
+  },
+  {
     "id": "sj:b894bcf8-a7d1-498c-8afe-d3e2a576a6df",
     "company": "Entergy",
     "title": "Student Intern - Data Scientist/Engineering",
@@ -1426,13 +1482,6 @@
     "title": "Data Science Intern - Demand Planning",
     "location": "Greensboro, NC (Other)",
     "url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011"
-  },
-  {
-    "id": "sj:6ffd5b66-ce50-4953-9956-4024a51df17f",
-    "company": "Trimble",
-    "title": "Product Management Intern",
-    "location": "Westminster, CO (Other)",
-    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1"
   },
   {
     "id": "sj:9a819415-9ae8-48b6-9f55-a2e29f9b264c",
@@ -2597,13 +2646,6 @@
     "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15856"
   },
   {
-    "id": "sj:59d16e1b-0972-44ba-b163-be8ba9fa1d6a",
-    "company": "Regeneron Pharmaceuticals",
-    "title": "Workplace Strategy & Planning Analytics Intern",
-    "location": "Tarrytown, NY (Other)",
-    "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154-1"
-  },
-  {
     "id": "sj:5590f2a4-50a6-4c18-864f-6ccf5417f764",
     "company": "GlobalFoundries",
     "title": "Tapeout Engineering Business Products & Engineer Intern",
@@ -3456,47 +3498,5 @@
     "title": "Product Manager Intern",
     "location": "Mountain View, CA; San Diego, CA (Other)",
     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632"
-  },
-  {
-    "id": "sj:fe0f0f3d-3ecc-46df-85f6-1122898c33f5",
-    "company": "Constellation Energy",
-    "title": "PMO/Data Analyst Intern",
-    "location": "Chicago, IL (Other)",
-    "url": "https://jobs.constellationenergy.com/jobs/138735?icims=1"
-  },
-  {
-    "id": "sj:9f24eba1-f1d2-4c28-953b-412af51abd49",
-    "company": "3M",
-    "title": "Business Analyst Intern - Consumer Business Group",
-    "location": "Maplewood, MN (Other)",
-    "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Business-Analytics-Intern---Consumer-Business-Group--CBG-_R01171049"
-  },
-  {
-    "id": "sj:716fd175-ba44-46d7-a0b6-0d77bf93b7c4",
-    "company": "Constellation Energy",
-    "title": "IT Data Engineering Intern",
-    "location": "Baltimore, MD (Other)",
-    "url": "https://jobs.constellationenergy.com/jobs/138716?icims=1"
-  },
-  {
-    "id": "sj:e6b8584d-74df-48c0-a475-8fe11a90c9a9",
-    "company": "Lyft",
-    "title": "Data Science Intern - Algorithms",
-    "location": "SF (Other)",
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002"
-  },
-  {
-    "id": "sj:73b3f6a8-64fc-4121-9f03-57845bb24672",
-    "company": "The Toro Company",
-    "title": "Spatial Data R&D Intern",
-    "location": "Bloomington, MN (Other)",
-    "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Spatial-Data-R-D-Intern---The-Toro-Company_JR17187"
-  },
-  {
-    "id": "sj:e55a7700-5c93-43ed-a30e-6398ef65a328",
-    "company": "Baird",
-    "title": "IT Data & Analytics Intern",
-    "location": "Madison, WI; Milwaukee, WI (Other)",
-    "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---IT-Data---Analytics--Year-Round-_R20261012-1"
   }
 ]
