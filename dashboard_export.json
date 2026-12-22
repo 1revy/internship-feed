@@ -329,6 +329,13 @@
     "url": "https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q"
   },
   {
+    "id": "sj:c383e0a7-a677-4277-bae2-f8c9e484b5ec",
+    "company": "Illinois Tool Works",
+    "title": "Software Development Intern",
+    "location": "Pennsylvania; Delaware; Washington, DC; Vermont; Connecticut; Florida; New Hampshire; South Carolina; Georgia; Virginia; Rhode Island; NYC; Maryland; Massachusetts; North Carolina; New Jersey; Louisiana (New York)",
+    "url": "https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781"
+  },
+  {
     "id": "sj:1d2ffa67-0bf3-4115-8c58-b62557084ab4",
     "company": "Amazon",
     "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
@@ -875,6 +882,13 @@
     "url": "https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us"
   },
   {
+    "id": "sj:78fb45a7-77bb-489d-bec1-0423bd729932",
+    "company": "Roche",
+    "title": "North America Data Support Intern",
+    "location": "Branchburg, NJ (Washington DC / Central NJ)",
+    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848"
+  },
+  {
     "id": "sj:9151d804-7ae3-47a9-aa5e-e025f3dd89b0",
     "company": "Bristol Myers Squibb",
     "title": "Data Science Intern - Data Science - Pharmacometric Programming",
@@ -1176,6 +1190,13 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:2eb3705f-a33e-4d5b-878b-0b1bd882c4bc",
+    "company": "Phoenix Contact",
+    "title": "Business Intelligence Intern",
+    "location": "Harrisburg, PA (Other)",
+    "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003"
+  },
+  {
     "id": "sj:43777b9a-b8c3-4da1-941a-ae20fab922e8",
     "company": "Rolls-Royce Motorcars",
     "title": "IT Innovation & Research Intern - Summer 2027",
@@ -1230,6 +1251,27 @@
     "title": "IT Intern",
     "location": "Londonderry, UK (Other)",
     "url": "https://seagatecareers.com/job/DerryLondonderry-IT-Intern/1457092000/?ats=successfactors"
+  },
+  {
+    "id": "sj:3f2b0929-75b8-4db4-8cba-b7d901cc988e",
+    "company": "Centrica",
+    "title": "Commercial Analyst Intern",
+    "location": "United Kingdom (Other)",
+    "url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Commercial-Analyst-Summer-Intern_R0093720"
+  },
+  {
+    "id": "sj:cbcf3241-1e3a-4183-a257-b3dc437e9d00",
+    "company": "Genentech",
+    "title": "Bioanalytical Sciences Intern - RBIO Project Management & AI Operations",
+    "location": "South SF (Other)",
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1"
+  },
+  {
+    "id": "sj:7c5d0516-df27-483a-982a-8422a2f6f20a",
+    "company": "NVIDIA",
+    "title": "Technical Marketing Engineer Intern - Physical AI",
+    "location": "Santa Clara, CA (Other)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675"
   },
   {
     "id": "sj:b894bcf8-a7d1-498c-8afe-d3e2a576a6df",
@@ -3360,13 +3402,6 @@
     "url": "https://zekelman.wd12.myworkdayjobs.com/Careers/job/Troy-MI/Intern--Business-Intelligence_JR002769"
   },
   {
-    "id": "sj:1d4ee67a-8393-4129-a473-660742fc87d8",
-    "company": "HP Inc.",
-    "title": "Business Analyst Intern",
-    "location": "Reading, UK (Other)",
-    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Business-Analyst-Intern_UNI4893-1"
-  },
-  {
     "id": "sj:5207bd70-eb5d-4242-aba6-0714d0d37365",
     "company": "Esri",
     "title": "Enterprise Business Intelligence Intern",
@@ -3463,40 +3498,5 @@
     "title": "Data Engineering Intern - Summer 2027",
     "location": "Greensboro, NC (Other)",
     "url": "https://ats.rippling.com/apexanalytix-careers/jobs/52353bce-cb36-423f-ae0a-f2057ef3b5d9"
-  },
-  {
-    "id": "sj:4c81f85e-2b26-4deb-8711-3bf27be310ef",
-    "company": "Illinois Tool Works",
-    "title": "Product Management Intern",
-    "location": "Troy, OH (Other)",
-    "url": "https://careers.itw.com/global/en/job/JR10105"
-  },
-  {
-    "id": "sj:21a32efc-4b6e-45b0-88ad-d1295fe970ad",
-    "company": "Dallas Fort Worth International Airport",
-    "title": "Undergraduate Internship - Geospatial Data",
-    "location": "Dallas, TX (Other)",
-    "url": "https://dfwairport.wd5.myworkdayjobs.com/External/job/DFW-Intl-Airport-Board/XMLNAME-2027-Undergraduate-Internship---Geospatial-Data_JR102119-1"
-  },
-  {
-    "id": "sj:c671ab74-606e-409b-a6c6-dabe7d21c602",
-    "company": "AspenTech",
-    "title": "Data Science Intern",
-    "location": "Bedford, MA (Other)",
-    "url": "https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Bedford-Massachusetts/Data-Science-Intern---Summer-2027---Bedford--MA_R9459"
-  },
-  {
-    "id": "sj:da019f62-73d5-4a2c-8601-9b62b96f300c",
-    "company": "Q2",
-    "title": "Data Science Intern",
-    "location": "Austin, TX (Other)",
-    "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-Texas/XMLNAME-2027-Summer-Internship---Data-Science_REQ-12796"
-  },
-  {
-    "id": "sj:8ead9143-b68f-49cb-8f40-309f4206c39a",
-    "company": "ibotta",
-    "title": "Data Engineer Intern",
-    "location": "Denver, CO (Other)",
-    "url": "https://jobs.ashbyhq.com/ibotta/666cac72-9e06-46ee-aea0-576f766338b2/application?embed=true"
   }
 ]
