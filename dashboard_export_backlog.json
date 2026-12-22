@@ -1,5 +1,12 @@
 [
   {
+    "id": "sj:ef9f0f9b-5794-4b38-a0c7-b641999f1c49",
+    "company": "Intuit",
+    "title": "Product Manager Intern",
+    "location": "Mountain View, CA; San Diego, CA (Other)",
+    "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632"
+  },
+  {
     "id": "sj:fe0f0f3d-3ecc-46df-85f6-1122898c33f5",
     "company": "Constellation Energy",
     "title": "PMO/Data Analyst Intern",
@@ -434,18 +441,18 @@
     "url": "https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors"
   },
   {
+    "id": "sj:b6461bf5-c633-4ae8-9f43-d3867628531b",
+    "company": "PNC Financial Services",
+    "title": "Technology Undergraduate Intern",
+    "location": "Cleveland, OH; Birmingham, AL; Dallas, TX; Pittsburgh, PA; Phoenix, AZ; Denver, CO (Other)",
+    "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1"
+  },
+  {
     "id": "sj:ffb5f4c1-c21a-4f99-b941-d2f19392cbf5",
     "company": "Carlsberg Britvic",
     "title": "Supply Chain Intern",
     "location": "Hemel Hempstead, UK (Other)",
     "url": "https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Supply-Chain-Industrial-Placement/1467701733/?ats=successfactors"
-  },
-  {
-    "id": "sj:2d6f7f8c-b1c6-4413-a298-81aaa7f4a14b",
-    "company": "ManTech",
-    "title": "C/C++ Developer Intern",
-    "location": "Lexington Park, MD (Other)",
-    "url": "https://mantech.avature.net/en_US/careers/JobDetail/67703"
   },
   {
     "id": "sj:24c0fc9e-c4e3-43da-a0da-dcc8e6f86c71",
@@ -691,6 +698,13 @@
     "title": "Software Engineer Intern",
     "location": "Charlottesville, VA (Other)",
     "url": "https://investure.bamboohr.com/careers/87/"
+  },
+  {
+    "id": "sj:c25d28e1-efc5-48f1-a32a-2301221e190c",
+    "company": "Element Biosciences",
+    "title": "AI Intern",
+    "location": "San Diego, CA (Other)",
+    "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004"
   },
   {
     "id": "sj:f2c170d2-4a72-45cf-bdb0-2f4a6bcc56ff",
@@ -1237,20 +1251,6 @@
     "title": "Computational Sciences Intern - Center of Excellence",
     "location": "South SF (Other)",
     "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742"
-  },
-  {
-    "id": "sj:d5c81d8b-c787-44ed-a284-c277e61a29ab",
-    "company": "T-Mobile",
-    "title": "AI Engineer Intern",
-    "location": "Bellevue, WA (Other)",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737"
-  },
-  {
-    "id": "sj:94a953c3-a4e1-41c6-99fa-9281fa6b932f",
-    "company": "T-Mobile",
-    "title": "AI Engineering Intern - IntentCX AI Agents Team",
-    "location": "Bellevue, WA (Other)",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639"
   },
   {
     "id": "sj:28513af6-5987-42f8-b9bc-ca4272f6e5e6",
@@ -3472,13 +3472,6 @@
     "url": "https://healthpeak.applytojob.com/apply/RTf9TfJE4h/Forward-Deployed-Software-Engineer-Internship"
   },
   {
-    "id": "sj:59893888-211a-4a3c-9b02-8095e93f2051",
-    "company": "Hilb Group",
-    "title": "Benefits Analytics Intern",
-    "location": "Hunt Valley, Cockeysville, MD (Other)",
-    "url": "https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Hunt-Valley-MD/Benefits-Analytics-Intern_JR100866"
-  },
-  {
     "id": "sj:f314730e-f20b-4616-a2f5-0a38cc3aed0b",
     "company": "Pennsylvania State University",
     "title": "R&D Engineer Intern",
@@ -3680,13 +3673,6 @@
     "title": "Software Engineer Intern",
     "location": "SF; Sunnyvale, CA (Other)",
     "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774"
-  },
-  {
-    "id": "sj:6ef197b4-1ae6-4a42-a81e-80e6283959fd",
-    "company": "Lowe's",
-    "title": "PRO Services Reporting Intern",
-    "location": "Mooresville, NC (Other)",
-    "url": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/PRO-Services-Reporting-Intern---Undergrad-Internship---Summer-2027-_JR-02672698"
   },
   {
     "id": "sj:0aeaa670-e813-4bd1-b899-2cd869baf62a",
