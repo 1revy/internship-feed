@@ -1,5 +1,47 @@
 [
   {
+    "id": "sj:fe0f0f3d-3ecc-46df-85f6-1122898c33f5",
+    "company": "Constellation Energy",
+    "title": "PMO/Data Analyst Intern",
+    "location": "Chicago, IL (Other)",
+    "url": "https://jobs.constellationenergy.com/jobs/138735?icims=1"
+  },
+  {
+    "id": "sj:9f24eba1-f1d2-4c28-953b-412af51abd49",
+    "company": "3M",
+    "title": "Business Analyst Intern - Consumer Business Group",
+    "location": "Maplewood, MN (Other)",
+    "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Business-Analytics-Intern---Consumer-Business-Group--CBG-_R01171049"
+  },
+  {
+    "id": "sj:716fd175-ba44-46d7-a0b6-0d77bf93b7c4",
+    "company": "Constellation Energy",
+    "title": "IT Data Engineering Intern",
+    "location": "Baltimore, MD (Other)",
+    "url": "https://jobs.constellationenergy.com/jobs/138716?icims=1"
+  },
+  {
+    "id": "sj:e6b8584d-74df-48c0-a475-8fe11a90c9a9",
+    "company": "Lyft",
+    "title": "Data Science Intern - Algorithms",
+    "location": "SF (Other)",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002"
+  },
+  {
+    "id": "sj:73b3f6a8-64fc-4121-9f03-57845bb24672",
+    "company": "The Toro Company",
+    "title": "Spatial Data R&D Intern",
+    "location": "Bloomington, MN (Other)",
+    "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Spatial-Data-R-D-Intern---The-Toro-Company_JR17187"
+  },
+  {
+    "id": "sj:e55a7700-5c93-43ed-a30e-6398ef65a328",
+    "company": "Baird",
+    "title": "IT Data & Analytics Intern",
+    "location": "Madison, WI; Milwaukee, WI (Other)",
+    "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---IT-Data---Analytics--Year-Round-_R20261012-1"
+  },
+  {
     "id": "sj:724cfd0a-0c28-4024-afca-e16e48afad7b",
     "company": "Watts Water",
     "title": "Strategic Marketing Intern - Analytics & Segmentation",
@@ -343,6 +385,55 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569"
   },
   {
+    "id": "sj:43c4cc87-35f9-450e-8475-809343c44a05",
+    "company": "Tesla",
+    "title": "Software Engineer Intern - Integration Tools",
+    "location": "Palo Alto, CA (Other)",
+    "url": "https://www.tesla.com/careers/search/job/293543"
+  },
+  {
+    "id": "sj:bb90d9e5-5803-477d-bbc9-85674e30000a",
+    "company": "Seagate Technology",
+    "title": "Research Intern - ML and Security",
+    "location": "Shakopee, MN (Other)",
+    "url": "https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors"
+  },
+  {
+    "id": "sj:31e7a081-0dcf-4852-909e-fb11e73f8d07",
+    "company": "Seagate Technology",
+    "title": "Software Engineer Intern - Edge Engineering, Client Software",
+    "location": "Bloomington, MN; Fremont, CA; Shakopee, MN; Remote in USA; Longmont, CO; Edina, MN (Other)",
+    "url": "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors"
+  },
+  {
+    "id": "sj:72b94d2f-7993-408a-bd09-1f0aa99b1150",
+    "company": "Seagate Technology",
+    "title": "Generative AI & Machine Learning Engineer Intern",
+    "location": "United States (Other)",
+    "url": "https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors"
+  },
+  {
+    "id": "sj:0987d916-c02c-4a2c-8675-9e0fbb5bf2cc",
+    "company": "Seagate Technology",
+    "title": "Physical Intelligence Engineer Intern",
+    "location": "Shakopee, MN (Other)",
+    "url": "https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453520200/?ats=successfactors"
+  },
+  {
+    "id": "sj:1af6d019-39ec-4e27-bd19-9cf1529cebdc",
+    "company": "Seagate Technology",
+    "title": "Physical Intelligence Engineering Intern",
+    "location": "Shakopee, MN (Other)",
+    "url": "https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453519900/?ats=successfactors"
+  },
+  {
+    "id": "sj:e009fa99-5805-4655-af69-2afa29dff2a8",
+    "company": "Seagate Technology",
+    "title": "Semiconductor Equipment Engineering Intern",
+    "location": "United States (Other)",
+    "url": "https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors"
+  },
+  {
     "id": "sj:ffb5f4c1-c21a-4f99-b941-d2f19392cbf5",
     "company": "Carlsberg Britvic",
     "title": "Supply Chain Intern",
@@ -362,6 +453,13 @@
     "title": "AI for Power and Ground Design Intern",
     "location": "Sunnyvale, CA (Other)",
     "url": "https://synopsys.avature.net/careers/JobDetail/20154"
+  },
+  {
+    "id": "sj:3fb5fd25-e80b-4554-8870-aba2744c5b83",
+    "company": "Nuro",
+    "title": "Scenario Reconstruction Intern",
+    "location": "Mountain View, CA (Other)",
+    "url": "https://nuro.ai/careersitem?gh_jid=8470431"
   },
   {
     "id": "sj:7f2f94a3-67cb-4701-b710-72416d6a367c",
@@ -453,6 +551,20 @@
     "title": "Artificial Intelligence Intern",
     "location": "Carlsbad, CA (Other)",
     "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029"
+  },
+  {
+    "id": "sj:383c78ed-5add-4c89-ac47-4ad72c83d9d5",
+    "company": "NVIDIA",
+    "title": "Treasury Accounting AI Solution Engineer Intern",
+    "location": "Santa Clara, CA; United States (Other)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589"
+  },
+  {
+    "id": "sj:d77b9029-1bd6-4c3d-a93b-0216deb03e87",
+    "company": "Self-Help Credit Union",
+    "title": "Clean Energy Impact Intern",
+    "location": "Durham, NC (Other)",
+    "url": "https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Clean-Energy-Impact-Intern_R-100595"
   },
   {
     "id": "sj:aff07b84-10b4-4474-a39a-1b2925333c83",
@@ -838,13 +950,6 @@
     "title": "Android Platform Software Engineer Intern",
     "location": "Schaumburg, IL; Plantation, FL (Other)",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365"
-  },
-  {
-    "id": "sj:a026ff30-a5ad-47ea-af68-2534019944e3",
-    "company": "RTX",
-    "title": "Networking and Machine Learning Research Intern",
-    "location": "Cambridge, MA (Other)",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566"
   },
   {
     "id": "sj:e82c5659-e5c8-46fe-91d2-57693d4a4f90",
@@ -4989,6 +5094,13 @@
     "title": "Software Engineering Intern",
     "location": "2 Locations (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226"
+  },
+  {
+    "id": "sj:59c4b898-94cb-4d8f-8ca6-dd9e1052d6e7",
+    "company": "Riddell",
+    "title": "AI and Automation Intern",
+    "location": "Irving, TX (Other)",
+    "url": "https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081"
   },
   {
     "id": "sj:e575bfa5-7d0b-442d-9faf-8f9c5c8cdc1a",
