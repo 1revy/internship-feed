@@ -2002,13 +2002,6 @@
     "url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007"
   },
   {
-    "id": "sj:4682a951-aa3a-4995-b3ec-2054fa633b00",
-    "company": "National Life",
-    "title": "Data Science Intern - Summer 2027",
-    "location": "Montpelier, VT; Addison, TX (Other)",
-    "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009"
-  },
-  {
     "id": "sj:cc17add4-62e6-4e8e-9cda-57b5b7f0f02d",
     "company": "Marmon Holdings",
     "title": "ERP Data Reporting Intern",
@@ -2133,13 +2126,6 @@
     "title": "Service Engineer Intern - Product Support Engineer - Service Engineering",
     "location": "Palo Alto, CA (Other)",
     "url": "https://www.tesla.com/careers/search/job/292179"
-  },
-  {
-    "id": "sj:06de1bf6-78c0-46b5-9402-d1729c994fa2",
-    "company": "TerraPower",
-    "title": "Digital Twin Developer Intern",
-    "location": "Bellevue, WA (Other)",
-    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009"
   },
   {
     "id": "sj:2931db29-2799-41b1-bf8f-144ebf3ea046",
@@ -2273,13 +2259,6 @@
     "title": "Data Analyst Intern",
     "location": "Jacksonville, FL (Other)",
     "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950"
-  },
-  {
-    "id": "sj:82acafcd-20ce-4601-8a04-ab8517a52d71",
-    "company": "Revelyst",
-    "title": "Marketing Analyst Intern",
-    "location": "Irvine, CA (Other)",
-    "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1"
   },
   {
     "id": "sj:8e681b5c-c521-40e4-a535-69fa07742503",
@@ -2940,13 +2919,6 @@
     "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations-Metrics---Reporting_36053R-1"
   },
   {
-    "id": "sj:0c7e5252-d2b8-45c7-880c-9923fc29984a",
-    "company": "NVIDIA",
-    "title": "Research and Engineering Intern - Agentic Systems Intelligence",
-    "location": "Austin, TX; Redmond, WA; Santa Clara, CA (Other)",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-and-Engineering-Intern--Agentic-Systems-Intelligence---Summer-2027_JR2028260"
-  },
-  {
     "id": "sj:cb700108-bc57-4040-b83c-73777ded135f",
     "company": "Great American Insurance Company",
     "title": "Business Intelligence Intern - Power BI",
@@ -3498,5 +3470,33 @@
     "title": "Data Operations Intern - Summer 2027",
     "location": "Boston, MA; Somerville, MA (Other)",
     "url": "https://jobs.ashbyhq.com/cyvl/f44bb1cf-7100-46f7-b3c2-6d2a566d4b0d/application?embed=true"
+  },
+  {
+    "id": "sj:24ee0ceb-0e78-42b5-9fd4-47bbbf594757",
+    "company": "Bass Pro Shops",
+    "title": "IT Developer Intern",
+    "location": "Springfield, MO (Other)",
+    "url": "https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/IT-Developer-Intern-Summer-2027_R267441-1"
+  },
+  {
+    "id": "sj:674b6824-6b78-406d-80dc-1f26ba47bbd1",
+    "company": "Teledyne",
+    "title": "Systems Engineering Intern - Summer 2027",
+    "location": "Huntsville, AL (Other)",
+    "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-MBSE-Intern--Summer-2027-_REQ36670-1"
+  },
+  {
+    "id": "sj:eca868f5-7a43-4aba-a570-ae7f93664ff3",
+    "company": "AspenTech",
+    "title": "Product Owner Intern - Product Management",
+    "location": "Houston, TX; Bedford, MA (Other)",
+    "url": "https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Bedford-Massachusetts/Product-Owner-Intern---Product-Management----Summer-2027_R9471"
+  },
+  {
+    "id": "sj:45fec14d-2001-41b9-802c-251d000290e1",
+    "company": "APEX Analytix",
+    "title": "Data Engineering Intern - Summer 2027",
+    "location": "Greensboro, NC (Other)",
+    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/52353bce-cb36-423f-ae0a-f2057ef3b5d9"
   }
 ]
