@@ -1,33 +1,5 @@
 [
   {
-    "id": "sj:24ee0ceb-0e78-42b5-9fd4-47bbbf594757",
-    "company": "Bass Pro Shops",
-    "title": "IT Developer Intern",
-    "location": "Springfield, MO (Other)",
-    "url": "https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/IT-Developer-Intern-Summer-2027_R267441-1"
-  },
-  {
-    "id": "sj:674b6824-6b78-406d-80dc-1f26ba47bbd1",
-    "company": "Teledyne",
-    "title": "Systems Engineering Intern - Summer 2027",
-    "location": "Huntsville, AL (Other)",
-    "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-MBSE-Intern--Summer-2027-_REQ36670-1"
-  },
-  {
-    "id": "sj:eca868f5-7a43-4aba-a570-ae7f93664ff3",
-    "company": "AspenTech",
-    "title": "Product Owner Intern - Product Management",
-    "location": "Houston, TX; Bedford, MA (Other)",
-    "url": "https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Bedford-Massachusetts/Product-Owner-Intern---Product-Management----Summer-2027_R9471"
-  },
-  {
-    "id": "sj:45fec14d-2001-41b9-802c-251d000290e1",
-    "company": "APEX Analytix",
-    "title": "Data Engineering Intern - Summer 2027",
-    "location": "Greensboro, NC (Other)",
-    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/52353bce-cb36-423f-ae0a-f2057ef3b5d9"
-  },
-  {
     "id": "sj:4c81f85e-2b26-4deb-8711-3bf27be310ef",
     "company": "Illinois Tool Works",
     "title": "Product Management Intern",
@@ -581,18 +553,18 @@
     "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117"
   },
   {
+    "id": "sj:6a77ab97-fc80-4343-a702-94ab9a23dbb4",
+    "company": "Sierra Nevada Corporation",
+    "title": "AI Intern",
+    "location": "Lone Tree, CO (Other)",
+    "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254"
+  },
+  {
     "id": "sj:ffb5f4c1-c21a-4f99-b941-d2f19392cbf5",
     "company": "Carlsberg Britvic",
     "title": "Supply Chain Intern",
     "location": "Hemel Hempstead, UK (Other)",
     "url": "https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Supply-Chain-Industrial-Placement/1467701733/?ats=successfactors"
-  },
-  {
-    "id": "sj:24c0fc9e-c4e3-43da-a0da-dcc8e6f86c71",
-    "company": "Synopsys",
-    "title": "AI for Power and Ground Design Intern",
-    "location": "Sunnyvale, CA (Other)",
-    "url": "https://synopsys.avature.net/careers/JobDetail/20154"
   },
   {
     "id": "sj:3fb5fd25-e80b-4554-8870-aba2744c5b83",
@@ -1183,13 +1155,6 @@
     "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002"
   },
   {
-    "id": "sj:452ac267-74ff-4744-b436-9697adac9e2b",
-    "company": "Arthrex",
-    "title": "3D Application Developer Intern",
-    "location": "Naples, FL (Other)",
-    "url": "https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors"
-  },
-  {
     "id": "sj:deaa9929-a354-4508-9096-5c106cc90406",
     "company": "Collaborative Robotics",
     "title": "Software Engineer Intern - Agentic Robotics",
@@ -1335,6 +1300,13 @@
     "title": "Application Developer Intern",
     "location": "King George, VA (Other)",
     "url": "https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149"
+  },
+  {
+    "id": "sj:bd6ec78b-2eac-4b39-9630-8f19dde11f7b",
+    "company": "General Dynamics Information Technology",
+    "title": "Technical Intern",
+    "location": "Falls Church, VA (Other)",
+    "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3"
   },
   {
     "id": "sj:41c6050c-2983-41d4-96ce-856156d0e766",
@@ -1666,13 +1638,6 @@
     "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033"
   },
   {
-    "id": "sj:48eb745f-b1c5-47eb-b2db-ee393fff34ef",
-    "company": "Genentech",
-    "title": "2027 Fall Intern - Multiple Teams",
-    "location": "South SF (Other)",
-    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225"
-  },
-  {
     "id": "sj:533ac937-f6eb-4331-9a4f-0831a3f73f57",
     "company": "Goaly",
     "title": "AI Research Scientist Intern",
@@ -1706,13 +1671,6 @@
     "title": "Audio Machine Learning Research Intern - Summer 2027",
     "location": "Framingham, MA (Other)",
     "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446"
-  },
-  {
-    "id": "sj:15bb018d-b34c-43c5-aedd-34e5959886e6",
-    "company": "AstraZeneca",
-    "title": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology",
-    "location": "Cambridge, MA (Other)",
-    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232"
   },
   {
     "id": "sj:675405b2-e4f7-4869-9ceb-4f75fd56f458",
@@ -3654,13 +3612,6 @@
     "url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/United-Kingdom---Sunbury/Summer-Internship---Subsurface-Technology---Reservoir-Engineering_RQ117086"
   },
   {
-    "id": "sj:58a7d235-fdc2-41b7-ba89-7924c32fc3f6",
-    "company": "Nissan Global",
-    "title": "People Analytics Intern",
-    "location": "Franklin, TN (Other)",
-    "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/People-Analytics-Intern---Summer-2027---Franklin--TN_R00214301"
-  },
-  {
     "id": "sj:39d525df-99b2-499c-b7b8-c1c7349b46ef",
     "company": "Nissan Global",
     "title": "AI Robotics Research Intern",
@@ -3785,13 +3736,6 @@
     "title": "Software Engineer Intern",
     "location": "SF; Sunnyvale, CA (Other)",
     "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774"
-  },
-  {
-    "id": "sj:0aeaa670-e813-4bd1-b899-2cd869baf62a",
-    "company": "AeroVironment",
-    "title": "Autonomy & Robotics Engineer Intern",
-    "location": "Germantown, MD; Dayton, OH; Pottstown, PA; Albuquerque, NM; Sunrise, FL; Arlington County, Arlington, VA; Melbourne, FL; Petaluma, CA; Minneapolis, MN; Herndon, VA; Huntsville, AL; San Diego, CA; Moorpark, CA; Simi Valley, CA (Other)",
-    "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8556"
   },
   {
     "id": "sj:4180f83c-a0bf-453e-9126-b0452bc12b58",
@@ -4548,13 +4492,6 @@
     "title": "Energy Intern",
     "location": "Fort Worth, TX (Other)",
     "url": "https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Energy-Intern--T047-_JR100217"
-  },
-  {
-    "id": "sj:34237b64-67e9-4cd9-be04-b033bc4dfe90",
-    "company": "AeroVironment",
-    "title": "Machine Learning Intern",
-    "location": "Centreville, VA; Minneapolis, MN (Other)",
-    "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Minneapolis-MN/Summer-2027-Machine-Learning-Intern_8389"
   },
   {
     "id": "sj:bafe3732-d178-4e2d-bf6c-1ddf689474fe",
