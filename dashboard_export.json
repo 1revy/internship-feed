@@ -329,6 +329,20 @@
     "url": "https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q"
   },
   {
+    "id": "sj:c52b003a-c9e4-4cae-a7b4-f7392ce90339",
+    "company": "Port Authority NY NJ",
+    "title": "Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery",
+    "location": "NYC (New York)",
+    "url": "https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false"
+  },
+  {
+    "id": "sj:656714f0-d110-4133-a1f4-b721d30da10e",
+    "company": "CYLNDR Studios",
+    "title": "Junior Developer Intern",
+    "location": "Durham, NC; NYC (New York)",
+    "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153"
+  },
+  {
     "id": "sj:c383e0a7-a677-4277-bae2-f8c9e484b5ec",
     "company": "Illinois Tool Works",
     "title": "Software Development Intern",
@@ -1190,6 +1204,13 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:0fd5bfbf-d53e-4873-af7a-7be43d878916",
+    "company": "Synopsys",
+    "title": "Agentic AI for Digital Implementation Intern",
+    "location": "Sunnyvale, CA (Other)",
+    "url": "https://synopsys.avature.net/careers/JobDetail/20153"
+  },
+  {
     "id": "sj:2eb3705f-a33e-4d5b-878b-0b1bd882c4bc",
     "company": "Phoenix Contact",
     "title": "Business Intelligence Intern",
@@ -1272,6 +1293,27 @@
     "title": "Technical Marketing Engineer Intern - Physical AI",
     "location": "Santa Clara, CA (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675"
+  },
+  {
+    "id": "sj:fe0db99d-61fa-402c-8cf8-e0d2df0d44d3",
+    "company": "Faith Technologies",
+    "title": "Data Engineering Intern",
+    "location": "Menasha, WI (Other)",
+    "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513"
+  },
+  {
+    "id": "sj:f865983d-c272-4cf2-a8bb-45bb67716c6e",
+    "company": "Crane Co.",
+    "title": "Operations Analyst Intern",
+    "location": "Lynnwood, WA (Other)",
+    "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198"
+  },
+  {
+    "id": "sj:f082c9e2-00a0-4f14-8c76-7e7e380d2a6e",
+    "company": "Bloom Energy",
+    "title": "System Test Engineering Software Intern",
+    "location": "Fremont, CA (Other)",
+    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946"
   },
   {
     "id": "sj:b894bcf8-a7d1-498c-8afe-d3e2a576a6df",
@@ -2063,13 +2105,6 @@
     "title": "Data Science Intern",
     "location": "Remote in USA (Other)",
     "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1"
-  },
-  {
-    "id": "sj:d399c341-4a3c-4c0f-96e3-69859255bb3e",
-    "company": "Solventum",
-    "title": "Data Science Intern",
-    "location": "Eagan, MN (Other)",
-    "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929"
   },
   {
     "id": "sj:7dc4ec01-5082-4ac8-a68a-fe8400ca9bae",
@@ -3017,13 +3052,6 @@
     "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274970007"
   },
   {
-    "id": "sj:f096f832-5a90-40c5-b282-60a82886331e",
-    "company": "Highmark Health",
-    "title": "Enterprise Data Governance Intern",
-    "location": "Pittsburgh, PA (Other)",
-    "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Governance-enGen-Undergraduate-Internship_J289807"
-  },
-  {
     "id": "sj:c9e31c4f-86b8-46c5-9152-5c9ae49ea875",
     "company": "Highmark Health",
     "title": "Enterprise Data Warehouse Systems Engineering Intern",
@@ -3470,33 +3498,5 @@
     "title": "Data Operations Intern - Summer 2027",
     "location": "Boston, MA; Somerville, MA (Other)",
     "url": "https://jobs.ashbyhq.com/cyvl/f44bb1cf-7100-46f7-b3c2-6d2a566d4b0d/application?embed=true"
-  },
-  {
-    "id": "sj:24ee0ceb-0e78-42b5-9fd4-47bbbf594757",
-    "company": "Bass Pro Shops",
-    "title": "IT Developer Intern",
-    "location": "Springfield, MO (Other)",
-    "url": "https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/IT-Developer-Intern-Summer-2027_R267441-1"
-  },
-  {
-    "id": "sj:674b6824-6b78-406d-80dc-1f26ba47bbd1",
-    "company": "Teledyne",
-    "title": "Systems Engineering Intern - Summer 2027",
-    "location": "Huntsville, AL (Other)",
-    "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-MBSE-Intern--Summer-2027-_REQ36670-1"
-  },
-  {
-    "id": "sj:eca868f5-7a43-4aba-a570-ae7f93664ff3",
-    "company": "AspenTech",
-    "title": "Product Owner Intern - Product Management",
-    "location": "Houston, TX; Bedford, MA (Other)",
-    "url": "https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Bedford-Massachusetts/Product-Owner-Intern---Product-Management----Summer-2027_R9471"
-  },
-  {
-    "id": "sj:45fec14d-2001-41b9-802c-251d000290e1",
-    "company": "APEX Analytix",
-    "title": "Data Engineering Intern - Summer 2027",
-    "location": "Greensboro, NC (Other)",
-    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/52353bce-cb36-423f-ae0a-f2057ef3b5d9"
   }
 ]
