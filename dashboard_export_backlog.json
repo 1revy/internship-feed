@@ -1,5 +1,145 @@
 [
   {
+    "id": "sj:ee9ccca0-8bd3-4e29-a009-8eb52e728539",
+    "company": "C3.ai",
+    "title": "AI Product Manager Intern",
+    "location": "Redwood City, CA (Other)",
+    "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8860562002"
+  },
+  {
+    "id": "sj:665e2669-0a2a-4e07-9859-73f9f3e9b83d",
+    "company": "Vanguard",
+    "title": "College to Corporate IT Intern - Application Development",
+    "location": "Malvern, PA (Other)",
+    "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Application-Development--PA-_182757"
+  },
+  {
+    "id": "sj:fb114fa5-9998-4bf6-a24b-a36888f142a8",
+    "company": "Vanguard",
+    "title": "IT Intern Application Development",
+    "location": "Charlotte, NC (Other)",
+    "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship-Application-Development--NC-_182781"
+  },
+  {
+    "id": "sj:7221b5ee-e8cc-4524-8eaa-271123e68f19",
+    "company": "Vanguard",
+    "title": "College to Corporate Investment Systems Intern",
+    "location": "Malvern, PA (Other)",
+    "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Investment-Systems--PA-_182782"
+  },
+  {
+    "id": "sj:8d2d1d5d-4101-4154-8430-c9b1201db685",
+    "company": "Datacor",
+    "title": "Data Science Intern - Summer 2027 - Program",
+    "location": "Remote in USA (Other)",
+    "url": "https://job-boards.greenhouse.io/datacor/jobs/5242412007"
+  },
+  {
+    "id": "sj:76dae718-6697-41ec-be26-00f9edfba73e",
+    "company": "Bedrock Robotics",
+    "title": "Product Intern",
+    "location": "SF (Other)",
+    "url": "https://jobs.ashbyhq.com/bedrock-robotics/e199e72a-0361-40dc-8fd3-e02e534af85a/application?embed=true"
+  },
+  {
+    "id": "sj:4a3e68cf-493a-4f4e-814a-431736f6f178",
+    "company": "The Federal Reserve System",
+    "title": "Data Science and Business Analytics Intern",
+    "location": "Chicago, IL (Other)",
+    "url": "https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Chicago-IL/Summer-2027-Intern-Data-Science-and-Business-Analytics_R-0000033609"
+  },
+  {
+    "id": "sj:bf6dc064-bc55-48a6-8d17-7fabcfc86bef",
+    "company": "Dallas Fort Worth International Airport",
+    "title": "Undergraduate Intern - Enterprise Data & Analytics",
+    "location": "Texas (Other)",
+    "url": "https://dfwairport.wd5.myworkdayjobs.com/External/job/DFW-Intl-Airport-Board/XMLNAME-2027-Undergraduate-Summer-Internship---Enterprise-Data---Analytics_JR102162-1"
+  },
+  {
+    "id": "sj:1348ca2b-2d20-4c11-8737-27f955af4bb8",
+    "company": "ibotta",
+    "title": "Business Intelligence Intern",
+    "location": "Denver, CO (Other)",
+    "url": "https://jobs.ashbyhq.com/ibotta/3a27a6fc-5d2c-4b88-8b19-8f9f7094f899/application?embed=true"
+  },
+  {
+    "id": "sj:e6183713-4669-4666-9aab-e150d2592a48",
+    "company": "Acuity",
+    "title": "Product Management Technology Intern",
+    "location": "Conyers, GA (Other)",
+    "url": "https://careers.acuityinc.com/job/Conyers-Intern-Product-Management-Technology-GA-30012/1435075400/?ats=successfactors"
+  },
+  {
+    "id": "sj:01769f39-4af0-402c-a217-88c13dd5d513",
+    "company": "Q2",
+    "title": "Data Science Intern",
+    "location": "Cary, NC (Other)",
+    "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/XMLNAME-2027-Summer-Internship---Data-Science_REQ-12799"
+  },
+  {
+    "id": "sj:ab6d1cf4-f0b7-43c9-be13-a1185c95297f",
+    "company": "IAT Insurance Group",
+    "title": "Data Engineering & Visualization Intern",
+    "location": "Raleigh, NC (Other)",
+    "url": "https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Raleigh-NC/Data-Engineering---Visualization-Internship_JR100441"
+  },
+  {
+    "id": "sj:20de5e49-f3f4-4acd-9ae0-e82d4edd0521",
+    "company": "Pacific Life",
+    "title": "Data Engineering Intern",
+    "location": "Newport Beach, CA (Other)",
+    "url": "https://pacificlife.wd1.myworkdayjobs.com/en-US/PacificLifeCareers/job/Newport-Beach-CA-700/Summer-2027-Data-Engineering-Internship_R17828"
+  },
+  {
+    "id": "sj:37c49cf0-32b3-401f-a00e-3f878679c268",
+    "company": "Synchrony Financial",
+    "title": "Digital Technology Center Intern",
+    "location": "Stamford, CT (Other)",
+    "url": "https://synchronyfinancial.wd5.myworkdayjobs.com/University/job/Stamford-Hub/UConn-Stamford-Digital-Technology-Center-Intern---Summer-2027_2602661"
+  },
+  {
+    "id": "sj:b4aee133-62d1-422b-906d-3ccb6a5e95e4",
+    "company": "Colgate-Palmolive",
+    "title": "Digital Product Management Intern",
+    "location": "Overland Park, KS (Other)",
+    "url": "https://jobs.colgate.com/job/Overland-Park-Digital-Product-Management-Intern-KS-66062/1433024300/?ats=successfactors"
+  },
+  {
+    "id": "sj:2c39041e-16a9-4628-af94-d7b2bf79c76a",
+    "company": "Colgate-Palmolive",
+    "title": "Customer Experience Service Center Analyst Intern",
+    "location": "Overland Park, KS (Other)",
+    "url": "https://jobs.colgate.com/job/Overland-Park-CXEC-Analyst-Intern-KS-66062/1433011900/?ats=successfactors"
+  },
+  {
+    "id": "sj:261810ee-5952-4ed0-af3b-7fcf80ba1220",
+    "company": "Colgate-Palmolive",
+    "title": "CX Measurement Analyst Intern",
+    "location": "Overland Park, KS (Other)",
+    "url": "https://jobs.colgate.com/job/Overland-Park-CX-Measurement-Analyst-Intern-KS-66062/1432946400/?ats=successfactors"
+  },
+  {
+    "id": "sj:9fa2b794-7b44-4ff6-876c-7dc3d18b49b4",
+    "company": "Zekelman Industries",
+    "title": "Business Intelligence Intern - Program Development",
+    "location": "Austin, TX; Troy, MI (Other)",
+    "url": "https://zekelman.wd12.myworkdayjobs.com/Careers/job/Troy-MI/Intern--Business-Intelligence_JR002769"
+  },
+  {
+    "id": "sj:5207bd70-eb5d-4242-aba6-0714d0d37365",
+    "company": "Esri",
+    "title": "Enterprise Business Intelligence Intern",
+    "location": "Redlands, CA (Other)",
+    "url": "https://job-boards.greenhouse.io/studentprogram/jobs/5246028007"
+  },
+  {
+    "id": "sj:02dee7ff-6975-4a5e-8aea-ee0dc2ebfde9",
+    "company": "ByteDance",
+    "title": "Product Management Project Intern - Global Payment",
+    "location": "San Jose, CA (Other)",
+    "url": "https://jobs.bytedance.com/en/position/7686394581777631541/detail"
+  },
+  {
     "id": "sj:11d3d160-862a-4d48-9f6c-fc735d0c1383",
     "company": "Koch Industries",
     "title": "Business Analytics & Insights Intern",
@@ -301,6 +441,13 @@
     "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969"
   },
   {
+    "id": "sj:96eee485-12ba-4308-86b9-55ce7bb0f8f8",
+    "company": "Plexus",
+    "title": "IT Data Science Intern",
+    "location": "Neenah, WI (Other)",
+    "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---IT-Data-Science--Summer-2027-_R041586"
+  },
+  {
     "id": "sj:222db458-975e-451f-8e50-02fed5bc0583",
     "company": "C3.ai",
     "title": "Data Scientist Intern - Summer 2027",
@@ -488,6 +635,181 @@
     "title": "Image and Data Processing Libraries Intern",
     "location": "2 Locations (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569"
+  },
+  {
+    "id": "sj:01eff99c-f5e2-4aff-8677-102d318b3d06",
+    "company": "Siemens",
+    "title": "Software Developer Intern",
+    "location": "Burlington, MA (Other)",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531804"
+  },
+  {
+    "id": "sj:b65fb518-d38c-4205-8ed8-0a3098335bd5",
+    "company": "Siemens",
+    "title": "Software Development Intern - Lifecycle Collaboration Software",
+    "location": "Troy, MI; Livonia, MI (Other)",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096"
+  },
+  {
+    "id": "sj:1f6994e4-cfef-43ec-baf8-45318248d228",
+    "company": "Siemens",
+    "title": "Software Developer Intern",
+    "location": "Burlington, MA (Other)",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925"
+  },
+  {
+    "id": "sj:504498f0-35f9-4930-aa84-f09741c589ec",
+    "company": "Siemens",
+    "title": "Software Development Intern - EDA",
+    "location": "Burlington, MA (Other)",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531926"
+  },
+  {
+    "id": "sj:cc146fb7-88fc-4dfd-b137-1ac27c314d0c",
+    "company": "Siemens",
+    "title": "3D Tech Intern",
+    "location": "Huntsville, AL (Other)",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094"
+  },
+  {
+    "id": "sj:9350526b-0742-4b72-9d94-5e5527d2171f",
+    "company": "Siemens",
+    "title": "AI Software Developer Intern - T&I",
+    "location": "Mason, OH (Other)",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443"
+  },
+  {
+    "id": "sj:4eb18ce9-7c12-44ee-a3fb-e69bd2400fff",
+    "company": "Shape Corp",
+    "title": "Computer Science Engineer Intern",
+    "location": "Grand Haven, MI (Other)",
+    "url": "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500"
+  },
+  {
+    "id": "sj:56aa4008-3337-454e-a89c-08d6a2bea17f",
+    "company": "Hendrickson",
+    "title": "Machine Learning Co-op",
+    "location": "Canton, OH (Other)",
+    "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106"
+  },
+  {
+    "id": "sj:5c2594d9-d523-48e4-908b-598df09eaeac",
+    "company": "IBM",
+    "title": "Quantum Control Distributed Runtime Intern",
+    "location": "Cambridge, MA; Yorktown Heights, NY (Other)",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145"
+  },
+  {
+    "id": "sj:6971d524-7d9e-4185-b786-f7f697366c90",
+    "company": "IBM",
+    "title": "Application Developer Intern",
+    "location": "Buffalo, NY (Other)",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797"
+  },
+  {
+    "id": "sj:4b547dc5-16f8-4577-a9c8-53493cad2971",
+    "company": "IBM",
+    "title": "AI Foundations Research Intern - Software Engineer",
+    "location": "Cambridge, MA; San Jose, CA; Yorktown Heights, NY (Other)",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307"
+  },
+  {
+    "id": "sj:8c032098-5297-4a97-b4ab-9fe21d468972",
+    "company": "IBM",
+    "title": "Quantum Algorithms and Quantum Machine Learning Intern",
+    "location": "Chicago, IL (Other)",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433"
+  },
+  {
+    "id": "sj:e25a7788-0092-4eb6-b9d2-0a979e232a8c",
+    "company": "IBM",
+    "title": "Quantum Error Correction Theory Intern",
+    "location": "Yorktown Heights, NY (Other)",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910"
+  },
+  {
+    "id": "sj:09b5bee1-e167-4a3e-a60a-e452fa9686d3",
+    "company": "IBM",
+    "title": "Application Developer Intern - Oracle",
+    "location": "Baton Rouge, LA (Other)",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815"
+  },
+  {
+    "id": "sj:19300c5b-34d6-48c0-87aa-17f7f5788b73",
+    "company": "IBM",
+    "title": "AI Foundations Research Intern - Research Scientist",
+    "location": "Cambridge, MA; San Jose, CA; Yorktown Heights, NY (Other)",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827"
+  },
+  {
+    "id": "sj:f47728e6-9778-409d-94f1-abf75132e40b",
+    "company": "IBM",
+    "title": "Back End Developer Intern",
+    "location": "Poughkeepsie, NY (Other)",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876"
+  },
+  {
+    "id": "sj:3bd68da7-347e-4e5e-b896-f73879fab7ac",
+    "company": "IBM",
+    "title": "Software Developer Intern",
+    "location": "Austin, TX; San Jose, CA; Durham, NC; Lowell, MA (Other)",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497"
+  },
+  {
+    "id": "sj:831ae0d0-2efb-450d-be02-c7294771f31c",
+    "company": "IBM",
+    "title": "Application Developer Intern - Oracle",
+    "location": "Baton Rouge, LA (Other)",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790"
+  },
+  {
+    "id": "sj:988f4376-0587-48cf-8f4a-c6b530522449",
+    "company": "IBM",
+    "title": "Quantum Performance and Demonstrations Intern",
+    "location": "Cambridge, MA; San Jose, CA; Yorktown Heights, NY (Other)",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798"
+  },
+  {
+    "id": "sj:cecf7676-8614-4d29-a144-bc3e5a9a3677",
+    "company": "Siemens",
+    "title": "Software Developer Intern - Lifecycle Collaboration Software",
+    "location": "Mason, OH (Other)",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531442"
+  },
+  {
+    "id": "sj:2a77c46c-e48c-4fc4-b7fe-2a92f58e8994",
+    "company": "Siemens",
+    "title": "Software Development Intern - LCS",
+    "location": "Mason, OH (Other)",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/526187"
+  },
+  {
+    "id": "sj:d49de9c5-1dbb-4129-a6c5-e4dd4624ae56",
+    "company": "Siemens",
+    "title": "Software Development Intern - LCS",
+    "location": "Mason, OH (Other)",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532095"
+  },
+  {
+    "id": "sj:ef97ab8c-1e31-4d9f-b053-fd135f3ba46e",
+    "company": "iA",
+    "title": "Software Development Engineer Intern",
+    "location": "Binghamton, NY (Other)",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1"
+  },
+  {
+    "id": "sj:a4fc229d-038d-4d44-9884-426b4ca7356a",
+    "company": "Ruan",
+    "title": "Application Development Intern",
+    "location": "Des Moines, IA (Other)",
+    "url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306"
+  },
+  {
+    "id": "sj:ea31ed9e-2978-4ecc-8aaf-d04d657e17fb",
+    "company": "Brady",
+    "title": "Software Development Intern",
+    "location": "Milwaukee, WI (Other)",
+    "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800"
   },
   {
     "id": "sj:8a941886-758f-4606-838c-624e65db1f94",
@@ -1589,20 +1911,6 @@
     "url": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/Weybridge-St-Georges-Avenue/Supply-Chain---Logistics-Industrial-Placement_547606"
   },
   {
-    "id": "sj:c98b1162-e77b-4cbf-8b5a-7011f5d17a9c",
-    "company": "Genentech",
-    "title": "Scientific Reasoning & Agents Intern",
-    "location": "South SF (Other)",
-    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027"
-  },
-  {
-    "id": "sj:7ee921d4-57c2-44ad-9152-153deb87be4f",
-    "company": "Genentech",
-    "title": "Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt",
-    "location": "South SF (Other)",
-    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185"
-  },
-  {
     "id": "sj:d3f7e2f0-9239-42b7-ac44-26aa40546870",
     "company": "CME Group",
     "title": "Applied AI Research Intern",
@@ -2448,13 +2756,6 @@
     "title": "Computer Vision Intern",
     "location": "Mountain View, CA (Other)",
     "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002"
-  },
-  {
-    "id": "sj:0dd08472-8e6d-40b2-a603-f7ae829b72bd",
-    "company": "ASRC Federal",
-    "title": "Super Intelligence Engineering Intern",
-    "location": "Aberdeen Proving Ground, MD (Other)",
-    "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988"
   },
   {
     "id": "sj:167f171d-d8e0-46f1-bb24-9c8b0eeaac89",
