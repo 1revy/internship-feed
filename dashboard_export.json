@@ -2254,13 +2254,6 @@
     "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2"
   },
   {
-    "id": "sj:2a42badc-de5c-481a-993f-c607f45945db",
-    "company": "FieldPulse",
-    "title": "AI Product Manager Intern",
-    "location": "Dallas, TX (Other)",
-    "url": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3"
-  },
-  {
     "id": "sj:6fa6e980-b34d-494b-8bcb-f5e1a79e30ea",
     "company": "Tesla",
     "title": "Product Support Engineer Intern - Service Engineering",
@@ -3498,5 +3491,12 @@
     "title": "Business Analyst Intern",
     "location": "Bellevue, WA (Other)",
     "url": "https://amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027"
+  },
+  {
+    "id": "sj:dcc47656-238c-4190-a9a0-2dba499a3a07",
+    "company": "NVIDIA",
+    "title": "Research Intern - World Models and Synthetic Data for Autonomous Driving",
+    "location": "Santa Clara, CA (Other)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--World-Models-and-Synthetic-Data-for-Autonomous-Driving---Summer-2027_JR2026839-1"
   }
 ]
