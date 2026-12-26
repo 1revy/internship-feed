@@ -1,5 +1,26 @@
 [
   {
+    "id": "sj:6c623df8-7d81-4f90-be6f-b3fdde876280",
+    "company": "Riot Games",
+    "title": "Data Engineer Intern",
+    "location": "Remote in USA (Other)",
+    "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716"
+  },
+  {
+    "id": "sj:f6847fb1-43ae-49c0-8db8-2b2c75bc3b6d",
+    "company": "Lennar",
+    "title": "Data Engineer Intern",
+    "location": "Miami, FL (Other)",
+    "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248"
+  },
+  {
+    "id": "sj:348e894b-d90b-42cd-85d5-3225f329f698",
+    "company": "Addepar",
+    "title": "Data Projects Intern",
+    "location": "Edinburgh, UK (Other)",
+    "url": "https://job-boards.greenhouse.io/addepar1/jobs/8935678002"
+  },
+  {
     "id": "sj:a2c1bd5a-3619-4278-8c13-df7ba3a0b2f7",
     "company": "Addepar",
     "title": "Portfolio Data Analyst Intern",
@@ -770,6 +791,13 @@
     "url": "https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Michigan-Remote-Michigan-MI/Data-Engineering-Intern_R0200240"
   },
   {
+    "id": "sj:4b118e3b-575d-4569-b425-a790646850ab",
+    "company": "MP+F",
+    "title": "Data Analytics Intern",
+    "location": "Nashville, TN (Other)",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/36548108bfd6aa9c7bfff39c4536ff4f/jobs/313067"
+  },
+  {
     "id": "sj:716fd175-ba44-46d7-a0b6-0d77bf93b7c4",
     "company": "Constellation Energy",
     "title": "IT Data Engineering Intern",
@@ -1132,6 +1160,20 @@
     "title": "Image and Data Processing Libraries Intern",
     "location": "2 Locations (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569"
+  },
+  {
+    "id": "sj:9c64aebd-a326-4bac-b4e8-820bfc555777",
+    "company": "STMicroelectronics",
+    "title": "Robot Arm Pick-and-Place Methodology Development Including Machine Vision / Triangulation Intern - Techno Character., Modeling",
+    "location": "Edinburgh, UK (Other)",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820832"
+  },
+  {
+    "id": "sj:43e033bf-59e6-4489-bdee-b67a792d4840",
+    "company": "Americo Financial Life and Annuity",
+    "title": "Software Development Intern",
+    "location": "Kansas City, MO (Other)",
+    "url": "https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply"
   },
   {
     "id": "sj:a3dee8ab-1450-4e20-91e2-a1a252159655",
@@ -1757,6 +1799,13 @@
     "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002"
   },
   {
+    "id": "sj:08f56bc5-cce9-425d-9c29-e94b626be877",
+    "company": "City of Huntsville",
+    "title": "GIS Technical Assistant Intern",
+    "location": "Huntsville, AL (Other)",
+    "url": "https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0"
+  },
+  {
     "id": "sj:858cc8e0-9d59-420c-83fa-7b2401761216",
     "company": "SPS Commerce",
     "title": "Software Engineer Intern",
@@ -1972,6 +2021,13 @@
     "title": "Research Engineering Intern - Behaviors",
     "location": "Boston, MA; Pittsburgh, PA (Other)",
     "url": "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003"
+  },
+  {
+    "id": "sj:9711cf3c-136f-4cde-9a25-2d435fccecbf",
+    "company": "City of Mountain View",
+    "title": "Information Technology Intern - GIS",
+    "location": "Mountain View, CA (Other)",
+    "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0"
   },
   {
     "id": "sj:a925781c-dc29-4ffc-8233-480e75567885",
@@ -3297,6 +3353,13 @@
     "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009"
   },
   {
+    "id": "sj:a63a3a7d-47ef-4e36-9d51-def99541d2d8",
+    "company": "City of Saint Paul",
+    "title": "GIS Engineering Intern",
+    "location": "St Paul, MN (Other)",
+    "url": "https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0"
+  },
+  {
     "id": "sj:b77011dd-08a1-4a14-bbc9-87a128ce460c",
     "company": "Calico Labs",
     "title": "Machine Learning for Molecule Design Intern",
@@ -3652,6 +3715,13 @@
     "title": "Front-End Engineer Intern",
     "location": "Seattle, WA; Chicago, IL; Bellevue, WA (Other)",
     "url": "https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us"
+  },
+  {
+    "id": "sj:b7800878-270c-4551-b000-952c8eead6ff",
+    "company": "Fairfax Water",
+    "title": "Technical Services Aide Intern",
+    "location": "Fairfax, VA (Other)",
+    "url": "https://www.governmentjobs.com/careers/fairfaxwater/jobs/5561422-0"
   },
   {
     "id": "sj:5bd02a56-3f5c-4870-94a4-f361d51200c9",
@@ -5334,6 +5404,13 @@
     "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/XMLNAME-2027-Summer-Internship---Machine-Learning-Engineer_REQ-12800"
   },
   {
+    "id": "sj:a1e06936-6701-452e-88ff-7b260b36c3de",
+    "company": "Dimensional Innovations",
+    "title": "Creative Technology Intern",
+    "location": "Overland Park, KS (Other)",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/51fd92324c8b2195d32bd3db9eaccd81/jobs/223288"
+  },
+  {
     "id": "sj:5914203a-e581-445d-acdb-62ed9741a6ae",
     "company": "Tyler Technologies",
     "title": "Software Development Intern",
@@ -5619,6 +5696,13 @@
     "title": "Human Behavior Analytics Intern - Safety Research",
     "location": "Mountain View, CA (Other)",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
+  },
+  {
+    "id": "sj:af64a356-c178-4d3d-b73c-28725643fd0e",
+    "company": "Lynco Products",
+    "title": "Front End Developer Intern",
+    "location": "Milan, IL (Other)",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/149460"
   },
   {
     "id": "sj:6f0ac1d2-020c-4403-bbe7-85b5e31d912d",
@@ -6011,6 +6095,13 @@
     "title": "G3 Software Engineer Intern",
     "location": "Oshkosh, WI (Other)",
     "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Oshkosh-WI/Mercury-Marine--Software-Validation-Intern_JR-051160"
+  },
+  {
+    "id": "sj:55264efe-184e-4f0a-b8d5-11bdc9275506",
+    "company": "Lynco Products",
+    "title": "Full Stack Software Development Intern",
+    "location": "Milan, IL (Other)",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/147363"
   },
   {
     "id": "sj:52280fbc-05cd-4714-a6fa-72ff9c3d0f9f",
