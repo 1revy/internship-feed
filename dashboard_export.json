@@ -1,5 +1,19 @@
 [
   {
+    "id": "sj:878e8e77-b9e5-4039-b2ed-2dca827acb78",
+    "company": "CLEAR",
+    "title": "Product Intern - Travel",
+    "location": "NYC (New York)",
+    "url": "https://job-boards.greenhouse.io/clear/jobs/8507148"
+  },
+  {
+    "id": "sj:45f4e4b5-073e-443f-bb99-83c390f56bed",
+    "company": "CLEAR",
+    "title": "Product Intern",
+    "location": "NYC (New York)",
+    "url": "https://job-boards.greenhouse.io/clear/jobs/8507034"
+  },
+  {
     "id": "sj:f5a3a6a3-a38e-45b9-8cee-649f42dd8c54",
     "company": "National Basketball Players Association",
     "title": "Data & Analytics Intern",
@@ -390,6 +404,13 @@
     "title": "Data and Technology Intern - Multiple Teams",
     "location": "Miami, FL; Dallas, TX; Chicago, IL; NYC (New York)",
     "url": "https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q"
+  },
+  {
+    "id": "sj:25c61361-a832-45f9-85f8-46bfb5d38014",
+    "company": "CLEAR",
+    "title": "Engineering Intern",
+    "location": "NYC (New York)",
+    "url": "https://job-boards.greenhouse.io/clear/jobs/8501848"
   },
   {
     "id": "sj:898fe374-8d7c-439a-a8ae-7f501439fcdd",
@@ -3024,13 +3045,6 @@
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007"
   },
   {
-    "id": "sj:8e926a21-4df9-4b2d-b36c-eb60640b6d11",
-    "company": "Bank of Montreal",
-    "title": "Regulatory Data Analyst Co-op Intern",
-    "location": "Chicago, IL (Other)",
-    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860"
-  },
-  {
     "id": "sj:6c0656e4-ce67-4ad8-9b24-53bb78fbe95e",
     "company": "Conning",
     "title": "Investment Data Analyst Intern",
@@ -3484,19 +3498,5 @@
     "title": "Product Management Intern",
     "location": "Colorado Springs, CO (Other)",
     "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Rockrimmon-Colorado-Springs-CO/Product-Management-Intern_REQ-15838"
-  },
-  {
-    "id": "sj:234a1357-b370-4f07-aa8b-2eebcdcd4464",
-    "company": "ASML",
-    "title": "Data Scientist Intern",
-    "location": "Wilton, CT (Other)",
-    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462"
-  },
-  {
-    "id": "sj:106335e4-8b55-4297-a586-7b5a6c2cde1c",
-    "company": "Riot Games",
-    "title": "Insights Analyst Intern - League of Legends",
-    "location": "LA (Other)",
-    "url": "https://www.riotgames.com/en/work-with-us/job/8356372?gh_jid=8356372"
   }
 ]
