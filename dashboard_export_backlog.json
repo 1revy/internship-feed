@@ -1,5 +1,26 @@
 [
   {
+    "id": "sj:f7300419-4cb7-4b86-bb44-cac2e3d6a836",
+    "company": "Muon Space",
+    "title": "Software Engineer Intern - Information Systems",
+    "location": "San Jose, CA (Other)",
+    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5293973007"
+  },
+  {
+    "id": "sj:e3e929ab-e394-4415-9e80-2b0eba7fbeea",
+    "company": "SharkNinja",
+    "title": "Data Science Intern",
+    "location": "Needham, MA (Other)",
+    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727539006"
+  },
+  {
+    "id": "sj:ac91c5c4-10f9-42af-84f5-18018caf5088",
+    "company": "Entegris",
+    "title": "Product Management Intern",
+    "location": "Colorado Springs, CO (Other)",
+    "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Rockrimmon-Colorado-Springs-CO/Product-Management-Intern_REQ-15838"
+  },
+  {
     "id": "sj:234a1357-b370-4f07-aa8b-2eebcdcd4464",
     "company": "ASML",
     "title": "Data Scientist Intern",
@@ -1181,6 +1202,13 @@
     "title": "Image and Data Processing Libraries Intern",
     "location": "2 Locations (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569"
+  },
+  {
+    "id": "sj:e3ed02a8-1fa4-49c8-a5ef-5a4beeb7eaf3",
+    "company": "Geronimo Power",
+    "title": "Meteorology Performance Analysis Intern",
+    "location": "Bloomington, MN (Other)",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1"
   },
   {
     "id": "sj:9c64aebd-a326-4bac-b4e8-820bfc555777",
@@ -5458,13 +5486,6 @@
     "title": "Machine Learning Research Intern - Planning/Prediction",
     "location": "Mountain View, CA (Other)",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8237997"
-  },
-  {
-    "id": "sj:c7c17455-a74b-4c94-b5fd-3e46dc9867de",
-    "company": "Lyft",
-    "title": "Applied Scientist Intern",
-    "location": "SF (Other)",
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002"
   },
   {
     "id": "sj:d70a18b1-4e20-4567-af5a-45ade24493b2",
