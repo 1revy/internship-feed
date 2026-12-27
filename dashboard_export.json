@@ -1008,6 +1008,20 @@
     "url": "https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us"
   },
   {
+    "id": "sj:edfed8bc-68b4-4981-afb9-29803a3a0e05",
+    "company": "OceanFirst Bank",
+    "title": "Department Intern - Data and Engineering",
+    "location": "Red Bank, NJ (Washington DC / Central NJ)",
+    "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700"
+  },
+  {
+    "id": "sj:3f1d3a06-f8ec-4c2f-b81c-56f6f9d01fda",
+    "company": "OceanFirst Bank",
+    "title": "Data and Engineering Intern - Data and Engineering",
+    "location": "Red Bank, NJ (Washington DC / Central NJ)",
+    "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200"
+  },
+  {
     "id": "sj:d6cc9acf-c284-4e4b-9e02-1c45ca2c3932",
     "company": "Investment Company Institute",
     "title": "Software Development & CRM Engineer Intern",
@@ -1335,6 +1349,13 @@
     "title": "Software Engineer Intern",
     "location": "London, UK; Chicago, IL (London / Paris)",
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
+  },
+  {
+    "id": "sj:58db9cdc-d8da-4f29-98fa-4a57764dc1fa",
+    "company": "Plymouth Rock Assurance",
+    "title": "Data Science Intern",
+    "location": "Boston, MA (Other)",
+    "url": "https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200"
   },
   {
     "id": "sj:613d0532-c5f6-4fa1-af77-73046057821e",
@@ -3477,26 +3498,5 @@
     "title": "Data Engineering Intern",
     "location": "Chicago, IL; Lincolnshire, IL (Other)",
     "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297"
-  },
-  {
-    "id": "sj:f7300419-4cb7-4b86-bb44-cac2e3d6a836",
-    "company": "Muon Space",
-    "title": "Software Engineer Intern - Information Systems",
-    "location": "San Jose, CA (Other)",
-    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5293973007"
-  },
-  {
-    "id": "sj:e3e929ab-e394-4415-9e80-2b0eba7fbeea",
-    "company": "SharkNinja",
-    "title": "Data Science Intern",
-    "location": "Needham, MA (Other)",
-    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727539006"
-  },
-  {
-    "id": "sj:ac91c5c4-10f9-42af-84f5-18018caf5088",
-    "company": "Entegris",
-    "title": "Product Management Intern",
-    "location": "Colorado Springs, CO (Other)",
-    "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Rockrimmon-Colorado-Springs-CO/Product-Management-Intern_REQ-15838"
   }
 ]
