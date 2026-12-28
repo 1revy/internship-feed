@@ -406,6 +406,13 @@
     "url": "https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q"
   },
   {
+    "id": "sj:e557afc8-009d-464e-a765-a92b4a72e18a",
+    "company": "Blackstone",
+    "title": "Data Science Summer Analyst",
+    "location": "NYC (New York)",
+    "url": "https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Data-Science-Summer-Analyst_44862"
+  },
+  {
     "id": "sj:25c61361-a832-45f9-85f8-46bfb5d38014",
     "company": "CLEAR",
     "title": "Engineering Intern",
@@ -1351,6 +1358,13 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:b2d4d970-a4cc-4a54-a0e4-24b46286e6ae",
+    "company": "ICM",
+    "title": "Commercial Analyst Intern",
+    "location": "Colwich, KS (Other)",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5588a3f1-8a58-42f6-bca4-c9f5830f9517&jobId=9201166790729_106&requisitionId=9201166790729_106"
+  },
+  {
     "id": "sj:d8cc37e5-d2e4-4fa4-9601-269381ecdeb5",
     "company": "Milwaukee Bucks",
     "title": "Digital Platforms Developer Intern",
@@ -1827,13 +1841,6 @@
     "url": "https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false"
   },
   {
-    "id": "sj:7000d1c2-04f0-43d2-937f-4bc88f9e958d",
-    "company": "CACI",
-    "title": "Configuration Control/Data Management Co-op - Spring & Summer 2027",
-    "location": "Danbury, CT (Other)",
-    "url": "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005"
-  },
-  {
     "id": "sj:c35cde84-173e-47f1-8cb1-cc1a3860686c",
     "company": "Neurocrine Biosciences",
     "title": "R&D IT Analyst & Applied AI Intern",
@@ -2028,13 +2035,6 @@
     "title": "Business Analyst Intern",
     "location": "Livonia, MI (Other)",
     "url": "https://jobs.dayforcehcm.com/en-US/padnos/candidateportal/jobs/8692"
-  },
-  {
-    "id": "sj:e8128063-88d9-4a44-afbe-5df9ecebc8eb",
-    "company": "General Dynamics Information Technology",
-    "title": "Data Analytics Associate Intern",
-    "location": "Falls Church, VA (Other)",
-    "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1"
   },
   {
     "id": "sj:ec8f1998-d05d-44ab-b189-9a32593a651a",
@@ -3031,20 +3031,6 @@
     "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply"
   },
   {
-    "id": "sj:f9374a81-c453-4166-bb17-943fd631a662",
-    "company": "Trimble",
-    "title": "Product Management Intern",
-    "location": "Westminster, CO (Other)",
-    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296"
-  },
-  {
-    "id": "sj:3e046cae-e4a7-4f8c-a987-25789925a7f3",
-    "company": "Trimble",
-    "title": "Product Management Intern",
-    "location": "Westminster, CO (Other)",
-    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295"
-  },
-  {
     "id": "sj:29057e76-e76e-4c47-ac48-77058c00ed23",
     "company": "RaceTrac",
     "title": "Data Science Intern",
@@ -3498,5 +3484,19 @@
     "title": "CX and Customer Lifetime Value Intern - Operations Analyst",
     "location": "Bloomington, MN (Other)",
     "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819"
+  },
+  {
+    "id": "sj:470b39db-6434-4cac-81d5-bfa9c179796e",
+    "company": "Entegris",
+    "title": "Associate Product Manager Intern",
+    "location": "Chaska, MN (Other)",
+    "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844"
+  },
+  {
+    "id": "sj:ea81eda9-f69e-45d8-a77f-1ba463459e40",
+    "company": "Nexus Cognitive Technologies",
+    "title": "Data Engineer Intern",
+    "location": "Atlanta, GA (Other)",
+    "url": "https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5/application?embed=true"
   }
 ]
