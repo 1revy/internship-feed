@@ -70,13 +70,6 @@
     "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301906004"
   },
   {
-    "id": "sj:4ef5dfb0-d8f5-42fd-ad59-9dc26d895627",
-    "company": "Port Authority NY NJ",
-    "title": "Roadside Tolling and Data Analytics Intern",
-    "location": "NYC (New York)",
-    "url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false"
-  },
-  {
     "id": "sj:ad2aba28-9bc1-4430-b7fc-1632a3fe6710",
     "company": "tarte cosmetics",
     "title": "Product Development Intern",
@@ -425,13 +418,6 @@
     "title": "Data Science Summer Analyst",
     "location": "NYC (New York)",
     "url": "https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Data-Science-Summer-Analyst_44862"
-  },
-  {
-    "id": "sj:b3aff151-a90d-410d-a496-f52ffed1d4e0",
-    "company": "Port Authority NY NJ",
-    "title": "Revenue & Recovery Intern",
-    "location": "NYC (New York)",
-    "url": "https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false"
   },
   {
     "id": "sj:25c61361-a832-45f9-85f8-46bfb5d38014",
@@ -2114,13 +2100,6 @@
     "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743"
   },
   {
-    "id": "sj:b894bcf8-a7d1-498c-8afe-d3e2a576a6df",
-    "company": "Entergy",
-    "title": "Student Intern - Data Scientist/Engineering",
-    "location": "New Orleans, LA (Other)",
-    "url": "https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors"
-  },
-  {
     "id": "sj:c40ec364-8064-4f13-a84e-daa57dbf68c2",
     "company": "Corbion",
     "title": "Data Lab Intern",
@@ -2168,13 +2147,6 @@
     "title": "Digital Product Management Intern",
     "location": "Boston, MA (Other)",
     "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005"
-  },
-  {
-    "id": "sj:810c4f8e-2727-42d9-b1fb-03ab5145bb95",
-    "company": "T-Mobile",
-    "title": "Product Manager Intern - AI Consumer Services",
-    "location": "Bellevue, WA (Other)",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137"
   },
   {
     "id": "sj:2b9700b2-e8ee-4140-84a2-fcc1d7e866d4",
@@ -2392,13 +2364,6 @@
     "title": "System Engineer Intern",
     "location": "Wilmington, DE (Other)",
     "url": "https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors"
-  },
-  {
-    "id": "sj:77e6d126-6390-4314-bfaf-1b5bbba76a0e",
-    "company": "CareSource",
-    "title": "AI Healthcare Operations Intern",
-    "location": "Remote in USA (Other)",
-    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126"
   },
   {
     "id": "sj:d560bb66-c86c-4ce5-bf64-31bc2ad10284",
@@ -2658,13 +2623,6 @@
     "title": "IT Corporate Applications Internship - Programmer/Developer",
     "location": "Little Rock, AR (Other)",
     "url": "https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0"
-  },
-  {
-    "id": "sj:c1f2a906-b157-4430-a8b2-6f744c7e5059",
-    "company": "Landmark Credit Union",
-    "title": "Data Analytics Intern",
-    "location": "Brookfield, WI (Other)",
-    "url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382"
   },
   {
     "id": "sj:065bb25d-f338-46ad-9d44-6e3d5652789d",
@@ -3430,13 +3388,6 @@
     "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Data-Lifecycle-and-Governance-Intern_R26_000697"
   },
   {
-    "id": "sj:881e0fd8-4e57-4368-bf12-8091121232b1",
-    "company": "Great American Insurance Company",
-    "title": "Data Engineer Intern",
-    "location": "Cincinnati, OH (Other)",
-    "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Engineer-Developer-Intern---Summer-2027_R9919"
-  },
-  {
     "id": "sj:3e9b2a81-413f-4cc9-b90a-d168defc1a39",
     "company": "Revelyst",
     "title": "IT AI Process Innovation Intern - Business Intelligence",
@@ -3498,5 +3449,54 @@
     "title": "Tapeout Engineering Business Products & Engineer Intern",
     "location": "Austin, TX (Other)",
     "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926"
+  },
+  {
+    "id": "sj:e81af904-d391-49fc-b148-91f9fe6b1c40",
+    "company": "Michaels Stores",
+    "title": "Digital Software Engineer Intern",
+    "location": "Irving, TX (Other)",
+    "url": "https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727"
+  },
+  {
+    "id": "sj:7ab664d7-cebb-4929-bacc-da6a8ac2570c",
+    "company": "Regeneron Pharmaceuticals",
+    "title": "Workplace Strategy & Planning Analytics Intern",
+    "location": "Tarrytown, NY (Other)",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154"
+  },
+  {
+    "id": "sj:f7c4221f-6c64-4799-8157-8a32799d7e85",
+    "company": "Fanatics",
+    "title": "Product Management Intern",
+    "location": "Seattle, WA (Other)",
+    "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009"
+  },
+  {
+    "id": "sj:7dcaed62-38da-41f4-9f67-549f034babfe",
+    "company": "Fanatics",
+    "title": "Product Intern - Physical Trading Cards",
+    "location": "Coppell, TX (Other)",
+    "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009"
+  },
+  {
+    "id": "sj:9ce27aa9-9944-427f-8055-7786f468c674",
+    "company": "NetApp",
+    "title": "Product Manager Intern",
+    "location": "Morrisville, NC; San Jose, CA (Other)",
+    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Product-Manager-CA-95128/1450623700/?ats=successfactors"
+  },
+  {
+    "id": "sj:b6bd5afe-e6d5-4021-9b95-bde61e905548",
+    "company": "NetApp",
+    "title": "Software Engineer Intern - Systems",
+    "location": "Morrisville, NC; San Jose, CA (Other)",
+    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Systems)-CA-95128/1450619500/?ats=successfactors"
+  },
+  {
+    "id": "sj:88b9f54e-ac55-43e1-9b3e-886a0505d11a",
+    "company": "NetApp",
+    "title": "Data Analyst Intern",
+    "location": "Morrisville, NC (Other)",
+    "url": "https://jobs.netapp.com/job/Morrisville-Intern-Data-Analyst-NC-27560/1450622400/?ats=successfactors"
   }
 ]
