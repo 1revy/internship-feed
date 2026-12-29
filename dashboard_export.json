@@ -364,13 +364,6 @@
     "url": "https://boards.greenhouse.io/figma/jobs/6200626004"
   },
   {
-    "id": "sj:a335488f-54df-4a0f-a3ac-7a72e440c351",
-    "company": "Qualcomm",
-    "title": "Product Management Intern",
-    "location": "Seattle, WA; Louisville, KY; Austin, TX; Irvine, CA; Raleigh, NC; Santa Clara, CA; Bridgewater, NJ; Boxborough, MA; NYC; Chandler, AZ; Boulder, CO; San Diego, CA (New York)",
-    "url": "https://qualcomm.eightfold.ai/careers/job/446720741706"
-  },
-  {
     "id": "sj:f818d803-75b1-4afe-a3e5-d7e9f66bbac2",
     "company": "Ernst & Young",
     "title": "Data Engineer Intern - Multiple Teams",
@@ -418,6 +411,20 @@
     "title": "Data Science Summer Analyst",
     "location": "NYC (New York)",
     "url": "https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Data-Science-Summer-Analyst_44862"
+  },
+  {
+    "id": "sj:84e43da4-4b41-45f2-ae89-fb478ecfd250",
+    "company": "Loop",
+    "title": "AI Software Engineer Intern",
+    "location": "NYC (New York)",
+    "url": "https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe"
+  },
+  {
+    "id": "sj:867d0a5a-5935-4f9c-9626-27c43c6ccee0",
+    "company": "Altis",
+    "title": "Software Engineering Intern",
+    "location": "NYC (New York)",
+    "url": "https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true"
   },
   {
     "id": "sj:25c61361-a832-45f9-85f8-46bfb5d38014",
@@ -1041,20 +1048,6 @@
     "title": "Software Engineer Intern - Digital Solutions",
     "location": "Princeton, NJ (Washington DC / Central NJ)",
     "url": "https://maximus.avature.net/careers/Job-Description/45786"
-  },
-  {
-    "id": "sj:edfed8bc-68b4-4981-afb9-29803a3a0e05",
-    "company": "OceanFirst Bank",
-    "title": "Department Intern - Data and Engineering",
-    "location": "Red Bank, NJ (Washington DC / Central NJ)",
-    "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700"
-  },
-  {
-    "id": "sj:3f1d3a06-f8ec-4c2f-b81c-56f6f9d01fda",
-    "company": "OceanFirst Bank",
-    "title": "Data and Engineering Intern - Data and Engineering",
-    "location": "Red Bank, NJ (Washington DC / Central NJ)",
-    "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200"
   },
   {
     "id": "sj:d6cc9acf-c284-4e4b-9e02-1c45ca2c3932",
@@ -2359,13 +2352,6 @@
     "url": "https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029"
   },
   {
-    "id": "sj:5e1f07d2-7613-4242-90ca-dde27158dde3",
-    "company": "Amtrak",
-    "title": "System Engineer Intern",
-    "location": "Wilmington, DE (Other)",
-    "url": "https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors"
-  },
-  {
     "id": "sj:d560bb66-c86c-4ce5-bf64-31bc2ad10284",
     "company": "WPS Health Solutions",
     "title": "Data Analyst Intern",
@@ -2616,13 +2602,6 @@
     "title": "Autonomy Engineer Intern - Data",
     "location": "SF (Other)",
     "url": "https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb/apply"
-  },
-  {
-    "id": "sj:d5b80281-eb08-4994-b198-c12799af19d8",
-    "company": "Southwest Power Pool",
-    "title": "IT Corporate Applications Internship - Programmer/Developer",
-    "location": "Little Rock, AR (Other)",
-    "url": "https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0"
   },
   {
     "id": "sj:065bb25d-f338-46ad-9d44-6e3d5652789d",
@@ -3498,5 +3477,26 @@
     "title": "Data Analyst Intern",
     "location": "Morrisville, NC (Other)",
     "url": "https://jobs.netapp.com/job/Morrisville-Intern-Data-Analyst-NC-27560/1450622400/?ats=successfactors"
+  },
+  {
+    "id": "sj:b8ad3dc7-cf43-4e11-909c-85b6cf1d5722",
+    "company": "Zoox",
+    "title": "Data Scientist Intern",
+    "location": "Foster City, CA (Other)",
+    "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db/apply"
+  },
+  {
+    "id": "sj:380d6f38-7127-4d0c-a076-883abe2a4254",
+    "company": "The Toro Company",
+    "title": "CX and Customer Lifetime Value Intern - Operations Analyst",
+    "location": "Bloomington, MN (Other)",
+    "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819"
+  },
+  {
+    "id": "sj:470b39db-6434-4cac-81d5-bfa9c179796e",
+    "company": "Entegris",
+    "title": "Associate Product Manager Intern",
+    "location": "Chaska, MN (Other)",
+    "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844"
   }
 ]
