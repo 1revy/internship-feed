@@ -1,26 +1,5 @@
 [
   {
-    "id": "sj:b8ad3dc7-cf43-4e11-909c-85b6cf1d5722",
-    "company": "Zoox",
-    "title": "Data Scientist Intern",
-    "location": "Foster City, CA (Other)",
-    "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db/apply"
-  },
-  {
-    "id": "sj:380d6f38-7127-4d0c-a076-883abe2a4254",
-    "company": "The Toro Company",
-    "title": "CX and Customer Lifetime Value Intern - Operations Analyst",
-    "location": "Bloomington, MN (Other)",
-    "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819"
-  },
-  {
-    "id": "sj:470b39db-6434-4cac-81d5-bfa9c179796e",
-    "company": "Entegris",
-    "title": "Associate Product Manager Intern",
-    "location": "Chaska, MN (Other)",
-    "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844"
-  },
-  {
     "id": "sj:ea81eda9-f69e-45d8-a77f-1ba463459e40",
     "company": "Nexus Cognitive Technologies",
     "title": "Data Engineer Intern",
@@ -1064,6 +1043,13 @@
     "url": "https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors"
   },
   {
+    "id": "sj:bcea96d4-d109-4a9e-84e7-1f444b1f2e7b",
+    "company": "Philips",
+    "title": "Data AI/ML Engineer Intern - Image Guided Therapy Devices - Software R&D",
+    "location": "Plymouth, MN (Other)",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---Data-AI-ML-Engineering---Plymouth--MN---Summer-2027_590404"
+  },
+  {
     "id": "sj:bbd6e777-012d-4311-bbee-2f7372acaa9d",
     "company": "Brunswick",
     "title": "Product Management Intern - Oils & Lubricants",
@@ -1218,11 +1204,60 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569"
   },
   {
+    "id": "sj:fe95613c-1e1a-496e-83b3-fd9f7fae2de6",
+    "company": "Loop",
+    "title": "AI Software Engineer Intern",
+    "location": "Chicago, IL (Other)",
+    "url": "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1"
+  },
+  {
+    "id": "sj:51938c01-bb4a-46d7-b661-d22f52c46fac",
+    "company": "Loop",
+    "title": "AI Software Engineer Intern",
+    "location": "SF (Other)",
+    "url": "https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706"
+  },
+  {
+    "id": "sj:bb4ef25b-c750-4105-b31a-d7fdde364ed7",
+    "company": "CareSource",
+    "title": "2027 Summer Internship - Quality and Performance Outcomes",
+    "location": "Remote in USA (Other)",
+    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177"
+  },
+  {
+    "id": "sj:64db36c1-1e77-4738-a54d-b5e96ae0cf1a",
+    "company": "Just Born",
+    "title": "Innovation Intern - Summer 2027",
+    "location": "Bethlehem, PA (Other)",
+    "url": "https://justborn.csod.com/ux/ats/careersite/1/requisition/373/application?c=justborn"
+  },
+  {
+    "id": "sj:3e673fbd-e6e1-461e-9ba1-e1164cb220a0",
+    "company": "Qualcomm",
+    "title": "Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams",
+    "location": "Boulder, CO; San Diego, CA (Other)",
+    "url": "https://qualcomm.eightfold.ai/careers/job/446723037891"
+  },
+  {
     "id": "sj:bd5b03cb-9c5e-44be-88d9-cb1a8be7d0c7",
     "company": "Jack Henry",
     "title": "AI Platform Support Engineer Intern",
     "location": "Allen, TX; Springfield, MO (Other)",
     "url": "https://jackhenry.avature.net/careers/JobDetail/17712"
+  },
+  {
+    "id": "sj:9567fee1-cb2b-4cff-91ac-d3ee1c81463d",
+    "company": "Forj Medical",
+    "title": "Software Engineer Intern - Summer 2027",
+    "location": "Vadnais Heights, MN (Other)",
+    "url": "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073"
+  },
+  {
+    "id": "sj:6e181a01-1756-416e-94be-95dd8b21867a",
+    "company": "Forj Medical",
+    "title": "Design Software Engineer Intern",
+    "location": "St Paul, MN (Other)",
+    "url": "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085"
   },
   {
     "id": "sj:45514632-c89a-4e28-8154-347319617d0a",
@@ -1414,13 +1449,6 @@
     "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248"
   },
   {
-    "id": "sj:da799563-b8c7-4623-a12c-de2dfb9d65ce",
-    "company": "Intel",
-    "title": "AI Software Engineer Intern",
-    "location": "Phoenix, AZ (Other)",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283"
-  },
-  {
     "id": "sj:fbadf06e-b4d2-4cc7-b751-f6f1281c0e1e",
     "company": "S&P Global",
     "title": "Fcrs Intern - Impact",
@@ -1566,13 +1594,6 @@
     "title": "Linear Photonics Software Engineer Intern",
     "location": "Hamilton Township, NJ (Other)",
     "url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application?c=macomtech"
-  },
-  {
-    "id": "sj:7a8218a0-fbab-4439-b975-c175a89c281b",
-    "company": "Huntington Ingalls Industries",
-    "title": "Software Engineer Intern",
-    "location": "Columbia, MD (Other)",
-    "url": "https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors"
   },
   {
     "id": "sj:3d6c63fd-893e-4c3b-9279-81941eeff582",
@@ -2952,13 +2973,6 @@
     "title": "Application Developer Intern",
     "location": "King George, VA (Other)",
     "url": "https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149"
-  },
-  {
-    "id": "sj:bd6ec78b-2eac-4b39-9630-8f19dde11f7b",
-    "company": "General Dynamics Information Technology",
-    "title": "Technical Intern",
-    "location": "Falls Church, VA (Other)",
-    "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3"
   },
   {
     "id": "sj:41c6050c-2983-41d4-96ce-856156d0e766",
@@ -5978,13 +5992,6 @@
     "url": "https://jobs.ashbyhq.com/semgrep/8e64dc7f-e925-4361-86d5-b01ee518c987/application?embed=true"
   },
   {
-    "id": "sj:c7559700-6781-4dfa-9c72-fba7cfd1ce27",
-    "company": "Allen Control Systems",
-    "title": "Computer Vision Intern - Machine Learning",
-    "location": "Austin, TX (Other)",
-    "url": "https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037/application?embed=true"
-  },
-  {
     "id": "sj:08c7a9a4-0fd0-4812-8402-73293523d1b4",
     "company": "Aramco Americas",
     "title": "Research and Development Intern - Boston Research Center - 2027 Summer Student Program",
@@ -6762,11 +6769,11 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226"
   },
   {
-    "id": "sj:2dd321ff-215f-444e-8318-c743bd542c39",
-    "company": "CareSource",
-    "title": "2027 Summer Internship - IT Encounter modernization and Automation",
-    "location": "Remote in USA (Other)",
-    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786"
+    "id": "sj:3aff9e7e-9ff3-4aa0-acfa-72564da20a3d",
+    "company": "Sharp Electronics",
+    "title": "AI & Automation Intern",
+    "location": "Montvale, NJ (Other)",
+    "url": "https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009"
   },
   {
     "id": "sj:aa283731-af02-4ff9-96da-7247d751d117",
@@ -6774,13 +6781,6 @@
     "title": "Finance Intern - Reporting & Automation",
     "location": "St. Louis, MO (Other)",
     "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Reporting-&-Automation-MO-63146/1431911200/?ats=successfactors"
-  },
-  {
-    "id": "sj:18fc0209-e9e6-4e36-9afa-fc72861bca01",
-    "company": "Sephora",
-    "title": "Applied AI & Automation Intern",
-    "location": "SF (Other)",
-    "url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors"
   },
   {
     "id": "sj:f44cac9c-8c0c-433d-86b7-97a155b2649b",
