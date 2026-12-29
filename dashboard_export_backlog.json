@@ -1,5 +1,33 @@
 [
   {
+    "id": "sj:b8ad3dc7-cf43-4e11-909c-85b6cf1d5722",
+    "company": "Zoox",
+    "title": "Data Scientist Intern",
+    "location": "Foster City, CA (Other)",
+    "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db/apply"
+  },
+  {
+    "id": "sj:380d6f38-7127-4d0c-a076-883abe2a4254",
+    "company": "The Toro Company",
+    "title": "CX and Customer Lifetime Value Intern - Operations Analyst",
+    "location": "Bloomington, MN (Other)",
+    "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819"
+  },
+  {
+    "id": "sj:470b39db-6434-4cac-81d5-bfa9c179796e",
+    "company": "Entegris",
+    "title": "Associate Product Manager Intern",
+    "location": "Chaska, MN (Other)",
+    "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844"
+  },
+  {
+    "id": "sj:ea81eda9-f69e-45d8-a77f-1ba463459e40",
+    "company": "Nexus Cognitive Technologies",
+    "title": "Data Engineer Intern",
+    "location": "Atlanta, GA (Other)",
+    "url": "https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5/application?embed=true"
+  },
+  {
     "id": "sj:8e9af166-ff54-453a-b560-244a89a45555",
     "company": "Camping World",
     "title": "Data Engineering Intern",
@@ -1008,13 +1036,6 @@
     "url": "https://draftkings.wd1.myworkdayjobs.com/Employee_Referral_Portal/job/Boston-MA/Data-Science-Intern-Referral--Summer-2027-_JR14960"
   },
   {
-    "id": "sj:d461ab1f-9694-48b1-ac26-5f67da3841a1",
-    "company": "Vanguard",
-    "title": "Technical Product Manager Intern",
-    "location": "Dallas, TX; Malvern, PA; Charlotte, NC (Other)",
-    "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969"
-  },
-  {
     "id": "sj:96eee485-12ba-4308-86b9-55ce7bb0f8f8",
     "company": "Plexus",
     "title": "IT Data Science Intern",
@@ -1211,6 +1232,111 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569"
   },
   {
+    "id": "sj:5452222a-dc6f-48d3-86bf-61a66337d95d",
+    "company": "Boston Children's Hospital",
+    "title": "AI + Healthcare Intern - COACH College Program",
+    "location": "Boston, MA (Other)",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854"
+  },
+  {
+    "id": "sj:102703bf-9f5d-4b55-b9f0-ebc0623ac0dc",
+    "company": "Boston Children's Hospital",
+    "title": "Machine Learning in Brain Image Analysis Intern - COACH College",
+    "location": "Boston, MA (Other)",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774"
+  },
+  {
+    "id": "sj:9935aa14-83b8-40e3-986a-50d68aed06e6",
+    "company": "Boston Children's Hospital",
+    "title": "Software Engineer Intern",
+    "location": "Boston, MA (Other)",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762"
+  },
+  {
+    "id": "sj:b21f6463-ceaf-4556-b729-89471b41e9c3",
+    "company": "Boston Children's Hospital",
+    "title": "Innovation Intern - COACH College Program",
+    "location": "Boston, MA (Other)",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055"
+  },
+  {
+    "id": "sj:7e770186-8504-46c6-9367-f335a57d0572",
+    "company": "Boston Children's Hospital",
+    "title": "People Analytics Intern",
+    "location": "Boston, MA (Other)",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841"
+  },
+  {
+    "id": "sj:f80b2255-62b0-4b59-8fd2-2a301b4e6f92",
+    "company": "Codal",
+    "title": "Full Stack Software Engineer Intern",
+    "location": "Chicago, IL (Other)",
+    "url": "http://codal.jobs/?gh_jid=5520773008"
+  },
+  {
+    "id": "sj:cff827db-c77c-4f69-a4ea-29e3a631ed4a",
+    "company": "J. Wagner",
+    "title": "Analytics and AI Intern",
+    "location": "Plymouth, MN (Other)",
+    "url": "https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors"
+  },
+  {
+    "id": "sj:4f6e5f07-6ee0-4378-a31a-3beb2319626b",
+    "company": "WEC Energy Group",
+    "title": "GIS and Survey Mapping Intern",
+    "location": "Green Bay, WI (Other)",
+    "url": "https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors"
+  },
+  {
+    "id": "sj:5c787510-95a1-4cd2-aece-2b13e83acdc5",
+    "company": "Herschend",
+    "title": "Insights & Analytics Intern",
+    "location": "Peachtree Corners, GA (Other)",
+    "url": "https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312"
+  },
+  {
+    "id": "sj:3bb113dc-b41f-4650-9c9c-81466984f04a",
+    "company": "Amazon",
+    "title": "Economics Apprentice - Amazon Economics",
+    "location": "Seattle, WA (Other)",
+    "url": "https://amazon.jobs/en/jobs/10637940/economics-apprentice-amazon-economics"
+  },
+  {
+    "id": "sj:de191b7b-6642-4f16-ac0e-dcb5dd6b55cf",
+    "company": "Miller Industries, LLC",
+    "title": "Software Development Intern",
+    "location": "Fenton, MI (Other)",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a299e8673c5d3f"
+  },
+  {
+    "id": "sj:1bb9c87b-6f68-43e2-82e6-236286c7a19e",
+    "company": "MTSI",
+    "title": "Software Development Intern",
+    "location": "St. Louis, MO (Other)",
+    "url": "https://mtsi-va.eightfold.ai/careers/job/1133916568075"
+  },
+  {
+    "id": "sj:bdbd46d0-1a03-4729-ad5e-40f408aaeb4a",
+    "company": "MTSI",
+    "title": "Modeling & Simulation Analysis Intern",
+    "location": "St. Louis, MO (Other)",
+    "url": "https://mtsi-va.eightfold.ai/careers/job/1133916569076"
+  },
+  {
+    "id": "sj:cc1e216b-6cbf-46c9-a743-a88ef981240e",
+    "company": "Ingersoll Rand",
+    "title": "AI SAP Center of Excellence Intern",
+    "location": "Davidson, NC (Other)",
+    "url": "https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors"
+  },
+  {
+    "id": "sj:7d6e37d9-db35-4019-b9be-f9178bd3b1c4",
+    "company": "RWE",
+    "title": "AI Engineer Intern",
+    "location": "Austin, TX; Chicago, IL (Other)",
+    "url": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors"
+  },
+  {
     "id": "sj:fcf8c020-5064-42ee-86a2-be3fad6d027a",
     "company": "Ball",
     "title": "Sustainability Engineer Intern",
@@ -1218,11 +1344,18 @@
     "url": "https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors"
   },
   {
-    "id": "sj:1788c70e-16af-4360-9e60-8f2e8da3d0fc",
-    "company": "Applied Technical Services",
-    "title": "Agentic AI Developer Intern",
-    "location": "Marietta, GA (Other)",
-    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564"
+    "id": "sj:fba5a324-a488-4190-a5d7-645e4e5c3706",
+    "company": "Genentech",
+    "title": "Applied AI for In Vivo Scientific Workflows Intern",
+    "location": "South SF (Other)",
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248"
+  },
+  {
+    "id": "sj:da799563-b8c7-4623-a12c-de2dfb9d65ce",
+    "company": "Intel",
+    "title": "AI Software Engineer Intern",
+    "location": "Phoenix, AZ (Other)",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283"
   },
   {
     "id": "sj:1019488b-b98c-449c-b169-9ebcc6a1d9c5",
@@ -1687,13 +1820,6 @@
     "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106"
   },
   {
-    "id": "sj:5c2594d9-d523-48e4-908b-598df09eaeac",
-    "company": "IBM",
-    "title": "Quantum Control Distributed Runtime Intern",
-    "location": "Cambridge, MA; Yorktown Heights, NY (Other)",
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145"
-  },
-  {
     "id": "sj:6971d524-7d9e-4185-b786-f7f697366c90",
     "company": "IBM",
     "title": "Application Developer Intern",
@@ -1734,13 +1860,6 @@
     "title": "AI Foundations Research Intern - Research Scientist",
     "location": "Cambridge, MA; San Jose, CA; Yorktown Heights, NY (Other)",
     "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827"
-  },
-  {
-    "id": "sj:f47728e6-9778-409d-94f1-abf75132e40b",
-    "company": "IBM",
-    "title": "Back End Developer Intern",
-    "location": "Poughkeepsie, NY (Other)",
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876"
   },
   {
     "id": "sj:3bd68da7-347e-4e5e-b896-f73879fab7ac",
@@ -1790,13 +1909,6 @@
     "title": "Software Development Engineer Intern",
     "location": "Binghamton, NY (Other)",
     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1"
-  },
-  {
-    "id": "sj:a4fc229d-038d-4d44-9884-426b4ca7356a",
-    "company": "Ruan",
-    "title": "Application Development Intern",
-    "location": "Des Moines, IA (Other)",
-    "url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306"
   },
   {
     "id": "sj:ea31ed9e-2978-4ecc-8aaf-d04d657e17fb",
@@ -2149,13 +2261,6 @@
     "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460"
   },
   {
-    "id": "sj:e9a17446-8dc1-487d-bbf3-e6be24a3be72",
-    "company": "Callaway Golf",
-    "title": "Artificial Intelligence Intern",
-    "location": "Carlsbad, CA (Other)",
-    "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029"
-  },
-  {
     "id": "sj:383c78ed-5add-4c89-ac47-4ad72c83d9d5",
     "company": "NVIDIA",
     "title": "Treasury Accounting AI Solution Engineer Intern",
@@ -2366,13 +2471,6 @@
     "url": "https://explore.jobs.netflix.net/careers/job/790320171999"
   },
   {
-    "id": "sj:343de1ba-e106-4e1f-abba-f593e61b4a7e",
-    "company": "Learfield",
-    "title": "Partner Intelligence Intern",
-    "location": "Dallas, TX (Other)",
-    "url": "https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1"
-  },
-  {
     "id": "sj:d64c7214-941a-40e9-b008-f75b9cc41364",
     "company": "Boston Dynamics",
     "title": "Software Intern - Multiple Teams",
@@ -2574,13 +2672,6 @@
     "title": "GIS Intern",
     "location": "Rutland, VT (Other)",
     "url": "https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77"
-  },
-  {
-    "id": "sj:57703a97-60b6-414b-a6dd-3e9a07b890df",
-    "company": "Lozier",
-    "title": "Enterprise Analytics Intern",
-    "location": "Omaha, NE (Other)",
-    "url": "https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420"
   },
   {
     "id": "sj:f7ce737f-9b53-45ae-9e59-b01f08423af0",
@@ -4305,13 +4396,6 @@
     "url": "https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3/apply"
   },
   {
-    "id": "sj:e13a771d-0bef-4eba-8e4c-922902e13085",
-    "company": "Waymo",
-    "title": "Software Engineer Intern",
-    "location": "SF (Other)",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832"
-  },
-  {
     "id": "sj:07a19024-a7e3-4ed0-8957-671b7122f176",
     "company": "Zoox",
     "title": "Software Engineer Intern - Autonomy Software",
@@ -4331,13 +4415,6 @@
     "title": "Summer Engineer Intern",
     "location": "Middleburg Heights, OH (Other)",
     "url": "https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---MIDDLEBURG-HEIGHTS-OHMID/XMLNAME-2027-Summer-Engineering-Intern---Cleveland-OH_R26039950"
-  },
-  {
-    "id": "sj:96096863-3345-4809-bfaa-50340dd58a0f",
-    "company": "TTM Technologies",
-    "title": "Software Engineer Intern",
-    "location": "Syracuse, NY (Other)",
-    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253"
   },
   {
     "id": "sj:29a084d4-fdf6-4ef2-b926-16e740b71190",
@@ -6130,13 +6207,6 @@
     "title": "Backend Software Engineer Intern",
     "location": "San Mateo, CA (Other)",
     "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007"
-  },
-  {
-    "id": "sj:5083f980-f378-47f2-9737-61eb9fbeeac0",
-    "company": "Brunswick",
-    "title": "G3 Software Engineer Intern",
-    "location": "Oshkosh, WI (Other)",
-    "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Oshkosh-WI/Mercury-Marine--Software-Validation-Intern_JR-051160"
   },
   {
     "id": "sj:55264efe-184e-4f0a-b8d5-11bdc9275506",
