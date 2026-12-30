@@ -1,26 +1,5 @@
 [
   {
-    "id": "sj:380d6f38-7127-4d0c-a076-883abe2a4254",
-    "company": "The Toro Company",
-    "title": "CX and Customer Lifetime Value Intern - Operations Analyst",
-    "location": "Bloomington, MN (Other)",
-    "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819"
-  },
-  {
-    "id": "sj:470b39db-6434-4cac-81d5-bfa9c179796e",
-    "company": "Entegris",
-    "title": "Associate Product Manager Intern",
-    "location": "Chaska, MN (Other)",
-    "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844"
-  },
-  {
-    "id": "sj:ea81eda9-f69e-45d8-a77f-1ba463459e40",
-    "company": "Nexus Cognitive Technologies",
-    "title": "Data Engineer Intern",
-    "location": "Atlanta, GA (Other)",
-    "url": "https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5/application?embed=true"
-  },
-  {
     "id": "sj:8e9af166-ff54-453a-b560-244a89a45555",
     "company": "Camping World",
     "title": "Data Engineering Intern",
@@ -2352,13 +2331,6 @@
     "url": "https://motional.com/open-positions/?gh_jid=8240164003#/8240164003"
   },
   {
-    "id": "sj:f34a4240-bf25-49cf-bcc6-90b373a15d14",
-    "company": "Paccar",
-    "title": "Pricing & Sales Analytics Intern",
-    "location": "Bellevue, WA (Other)",
-    "url": "https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors"
-  },
-  {
     "id": "sj:893552d9-5a2e-4ad1-8723-8605e2d71d32",
     "company": "Marsh",
     "title": "Government Health Consulting Financial Intern",
@@ -2940,13 +2912,6 @@
     "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348"
   },
   {
-    "id": "sj:087352c6-4937-4958-8ccc-f98aff7aa91e",
-    "company": "Genentech",
-    "title": "2027 Summer Intern - AI Biology & Translation",
-    "location": "South SF (Other)",
-    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999"
-  },
-  {
     "id": "sj:1f1dd372-48ef-4a26-81ce-775ea1a89a99",
     "company": "Alexion",
     "title": "Statistical Programming Intern",
@@ -2959,13 +2924,6 @@
     "title": "Quantum Computing Research Associate Intern",
     "location": "Milpitas, CA (Other)",
     "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Quantum-Computing-Research-Associate-Intern_1218730"
-  },
-  {
-    "id": "sj:e88698de-2cc2-4664-a913-402c3ec9e6f9",
-    "company": "Genentech",
-    "title": "Computational Sciences Center of Excellence Intern - Analytics and Workflows",
-    "location": "South SF (Other)",
-    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040"
   },
   {
     "id": "sj:c0f8a82e-8949-4c3f-aeee-d5a3b3fcccf9",
@@ -6998,5 +6956,12 @@
     "title": "IT AI & Automation Intern",
     "location": "Milwaukee, WI (Other)",
     "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---IT-Operations-Automation---AI--Year-Round-_R2026986-1"
+  },
+  {
+    "id": "sj:30e36d66-cf25-4851-9655-d22bb0c6d319",
+    "company": "ByteDance",
+    "title": "Software Development Engineer Intern - Network Automation - 2027 Summer",
+    "location": "San Jose, CA (Other)",
+    "url": "https://jobs.bytedance.com/en/position/7671147251943213317/detail"
   }
 ]
