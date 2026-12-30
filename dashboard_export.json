@@ -2345,13 +2345,6 @@
     "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc"
   },
   {
-    "id": "sj:99ee61c9-6bf3-47a5-a1ce-f0f25ae64639",
-    "company": "State Street",
-    "title": "Product Intern - Data Intelligence",
-    "location": "Boston, MA (Other)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496"
-  },
-  {
     "id": "sj:b5087396-d94a-46f5-a870-f6ee2ae9c2ac",
     "company": "Kontoor Brands",
     "title": "Data Science Intern - Demand Planning",
@@ -2380,25 +2373,11 @@
     "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Product-Management---12-Month-Placement-Scheme_R0000388673"
   },
   {
-    "id": "sj:5ba747ea-ca4e-4461-ad60-fbaf626aabe4",
-    "company": "Roche",
-    "title": "Digital Pathology Intern",
-    "location": "Santa Clara, CA (Other)",
-    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718"
-  },
-  {
     "id": "sj:e8380d55-f694-470d-a8f3-2e9bcb22cde9",
     "company": "Trimble",
     "title": "Software Product Manager Intern",
     "location": "Westminster, CO (Other)",
     "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286"
-  },
-  {
-    "id": "sj:1cdfcb78-85ed-4337-835b-f5000d3c080b",
-    "company": "Genentech",
-    "title": "Data and Digital Catalysts Intern",
-    "location": "South SF (Other)",
-    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043"
   },
   {
     "id": "sj:125d150d-1186-4962-bfb2-f25ebc50328e",
@@ -3498,5 +3477,26 @@
     "title": "Data Scientist Intern",
     "location": "Foster City, CA (Other)",
     "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db/apply"
+  },
+  {
+    "id": "sj:380d6f38-7127-4d0c-a076-883abe2a4254",
+    "company": "The Toro Company",
+    "title": "CX and Customer Lifetime Value Intern - Operations Analyst",
+    "location": "Bloomington, MN (Other)",
+    "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819"
+  },
+  {
+    "id": "sj:470b39db-6434-4cac-81d5-bfa9c179796e",
+    "company": "Entegris",
+    "title": "Associate Product Manager Intern",
+    "location": "Chaska, MN (Other)",
+    "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844"
+  },
+  {
+    "id": "sj:ea81eda9-f69e-45d8-a77f-1ba463459e40",
+    "company": "Nexus Cognitive Technologies",
+    "title": "Data Engineer Intern",
+    "location": "Atlanta, GA (Other)",
+    "url": "https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5/application?embed=true"
   }
 ]
