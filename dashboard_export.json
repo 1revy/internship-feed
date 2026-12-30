@@ -896,13 +896,6 @@
     "url": "https://boards.greenhouse.io/figma/jobs/6143238004"
   },
   {
-    "id": "sj:b1d0db5d-2ecc-4ad8-8fdd-ad33cabd3059",
-    "company": "DV Trading",
-    "title": "Software Developer Intern",
-    "location": "NYC (New York)",
-    "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4733138005"
-  },
-  {
     "id": "sj:c7dca39a-27ef-4e1d-a94e-b69ede82a562",
     "company": "Domino Data Lab",
     "title": "Software Engineer Intern",
@@ -1398,6 +1391,34 @@
     "title": "Software Engineer Intern",
     "location": "London, UK; Chicago, IL (London / Paris)",
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
+  },
+  {
+    "id": "sj:1f76928c-8344-4410-8498-51a5499ebdc8",
+    "company": "Rocket Lab Corporation",
+    "title": "Information Systems Intern",
+    "location": "Albuquerque, NM (Other)",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003"
+  },
+  {
+    "id": "sj:499aa45a-63c9-422a-8d51-2bdd6441dc60",
+    "company": "Muon Space",
+    "title": "Product Management Intern - Information Systems",
+    "location": "San Jose, CA (Other)",
+    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5341005007"
+  },
+  {
+    "id": "sj:e300dd9c-1434-4007-b322-934f07a02c28",
+    "company": "Green Bay Packaging",
+    "title": "Data Analytics Intern",
+    "location": "Green Bay, WI (Other)",
+    "url": "https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5"
+  },
+  {
+    "id": "sj:6a96df0e-b3b0-4c7e-b470-38a718ba4430",
+    "company": "United Airlines",
+    "title": "Digital Technology Intern",
+    "location": "Houston, TX; Chicago, IL (Other)",
+    "url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602"
   },
   {
     "id": "sj:4ec437a5-9923-41b8-828f-77dee3ce23ea",
@@ -2359,13 +2380,6 @@
     "url": "https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029"
   },
   {
-    "id": "sj:d560bb66-c86c-4ce5-bf64-31bc2ad10284",
-    "company": "WPS Health Solutions",
-    "title": "Data Analyst Intern",
-    "location": "Madison, WI (Other)",
-    "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8"
-  },
-  {
     "id": "sj:b7b678d5-32a9-4d71-8069-892689d8a9f5",
     "company": "Caterpillar",
     "title": "Product Management Intern",
@@ -3003,13 +3017,6 @@
     "url": "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c/application?embed=true"
   },
   {
-    "id": "sj:6e0c2b7f-c812-48b8-9ccc-a65247a48284",
-    "company": "W.W. Grainger",
-    "title": "Data Science Intern",
-    "location": "Lake Forest, IL (Other)",
-    "url": "https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors"
-  },
-  {
     "id": "sj:24eb1acc-f69d-4dfa-a2e3-899272b77a42",
     "company": "Shamrock Foods Company",
     "title": "Data Analytics Engineer Intern",
@@ -3491,12 +3498,5 @@
     "title": "Associate Product Manager Intern",
     "location": "Chaska, MN (Other)",
     "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844"
-  },
-  {
-    "id": "sj:ea81eda9-f69e-45d8-a77f-1ba463459e40",
-    "company": "Nexus Cognitive Technologies",
-    "title": "Data Engineer Intern",
-    "location": "Atlanta, GA (Other)",
-    "url": "https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5/application?embed=true"
   }
 ]
