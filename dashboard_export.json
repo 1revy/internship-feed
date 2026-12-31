@@ -287,13 +287,6 @@
     "url": "https://ice.jibeapply.com/jobs/14100?icims=1"
   },
   {
-    "id": "sj:986abdef-dc72-4aa6-a4da-fbbcadaadc49",
-    "company": "CVS Health",
-    "title": "Innovation & Technology Software Engineering: Data & Intelligence Intern",
-    "location": "NYC (New York)",
-    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Graduate_R1081128"
-  },
-  {
     "id": "sj:e9ffddfd-c901-481b-9318-85bd783fd600",
     "company": "CVS Health",
     "title": "Innovation & Technology Internship - Data Science",
@@ -1974,13 +1967,6 @@
     "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776"
   },
   {
-    "id": "sj:e8eee0eb-fa42-491d-97ca-47c81b2ad85b",
-    "company": "IBM",
-    "title": "Data Engineer Intern - Data Services",
-    "location": "Baton Rouge, LA (Other)",
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824"
-  },
-  {
     "id": "sj:15f23e06-43f8-4d21-8f89-c4b4cc330694",
     "company": "IBM",
     "title": "Product Manager Intern",
@@ -1993,13 +1979,6 @@
     "title": "Data Engineer Intern - AI & Analytics",
     "location": "Baton Rouge, LA (Other)",
     "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818"
-  },
-  {
-    "id": "sj:2a9c09c1-58d5-49a2-8b2b-3525a9930975",
-    "company": "IBM",
-    "title": "Data Engineer Intern - AI & Analytics",
-    "location": "Monroe, LA (Other)",
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628"
   },
   {
     "id": "sj:65a7cad9-878e-455e-8345-bcad20cbb1bb",
@@ -2679,13 +2658,6 @@
     "title": "ADAS Product Benchmarking & Analytics Intern",
     "location": "Newark, CA (Other)",
     "url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007"
-  },
-  {
-    "id": "sj:e7e8da9f-9121-4252-b228-ed5715169dc6",
-    "company": "Elevance Health",
-    "title": "Commercial Product Development Intern",
-    "location": "Atlanta, GA (Other)",
-    "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994"
   },
   {
     "id": "sj:b98b446a-4517-4305-9e24-2a7ba35c33ef",
@@ -3423,13 +3395,6 @@
     "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015"
   },
   {
-    "id": "sj:ed7434b9-376e-4899-b642-573225c9c7c9",
-    "company": "Goldman Sachs",
-    "title": "Summer Analyst Intern - Multiple Teams",
-    "location": "Albany, NY (Other)",
-    "url": "https://higher.gs.com/roles/189373?type=students"
-  },
-  {
     "id": "sj:3966d53c-f47c-411d-add7-e02180c0f986",
     "company": "Anduril",
     "title": "Business Systems Engineer Intern",
@@ -3498,5 +3463,40 @@
     "title": "Materials Solutions Engineer Intern",
     "location": "Aurora, IL (Other)",
     "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15856"
+  },
+  {
+    "id": "sj:5590f2a4-50a6-4c18-864f-6ccf5417f764",
+    "company": "GlobalFoundries",
+    "title": "Tapeout Engineering Business Products & Engineer Intern",
+    "location": "Austin, TX (Other)",
+    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926"
+  },
+  {
+    "id": "sj:e81af904-d391-49fc-b148-91f9fe6b1c40",
+    "company": "Michaels Stores",
+    "title": "Digital Software Engineer Intern",
+    "location": "Irving, TX (Other)",
+    "url": "https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727"
+  },
+  {
+    "id": "sj:7ab664d7-cebb-4929-bacc-da6a8ac2570c",
+    "company": "Regeneron Pharmaceuticals",
+    "title": "Workplace Strategy & Planning Analytics Intern",
+    "location": "Tarrytown, NY (Other)",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154"
+  },
+  {
+    "id": "sj:f7c4221f-6c64-4799-8157-8a32799d7e85",
+    "company": "Fanatics",
+    "title": "Product Management Intern",
+    "location": "Seattle, WA (Other)",
+    "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009"
+  },
+  {
+    "id": "sj:7dcaed62-38da-41f4-9f67-549f034babfe",
+    "company": "Fanatics",
+    "title": "Product Intern - Physical Trading Cards",
+    "location": "Coppell, TX (Other)",
+    "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009"
   }
 ]
