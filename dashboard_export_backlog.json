@@ -1,40 +1,5 @@
 [
   {
-    "id": "sj:5590f2a4-50a6-4c18-864f-6ccf5417f764",
-    "company": "GlobalFoundries",
-    "title": "Tapeout Engineering Business Products & Engineer Intern",
-    "location": "Austin, TX (Other)",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926"
-  },
-  {
-    "id": "sj:e81af904-d391-49fc-b148-91f9fe6b1c40",
-    "company": "Michaels Stores",
-    "title": "Digital Software Engineer Intern",
-    "location": "Irving, TX (Other)",
-    "url": "https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727"
-  },
-  {
-    "id": "sj:7ab664d7-cebb-4929-bacc-da6a8ac2570c",
-    "company": "Regeneron Pharmaceuticals",
-    "title": "Workplace Strategy & Planning Analytics Intern",
-    "location": "Tarrytown, NY (Other)",
-    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154"
-  },
-  {
-    "id": "sj:f7c4221f-6c64-4799-8157-8a32799d7e85",
-    "company": "Fanatics",
-    "title": "Product Management Intern",
-    "location": "Seattle, WA (Other)",
-    "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009"
-  },
-  {
-    "id": "sj:7dcaed62-38da-41f4-9f67-549f034babfe",
-    "company": "Fanatics",
-    "title": "Product Intern - Physical Trading Cards",
-    "location": "Coppell, TX (Other)",
-    "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009"
-  },
-  {
     "id": "sj:9ce27aa9-9944-427f-8055-7786f468c674",
     "company": "NetApp",
     "title": "Product Manager Intern",
@@ -138,13 +103,6 @@
     "title": "Data Engineer Intern",
     "location": "Remote in USA (Other)",
     "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716"
-  },
-  {
-    "id": "sj:f6847fb1-43ae-49c0-8db8-2b2c75bc3b6d",
-    "company": "Lennar",
-    "title": "Data Engineer Intern",
-    "location": "Miami, FL (Other)",
-    "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248"
   },
   {
     "id": "sj:348e894b-d90b-42cd-85d5-3225f329f698",
@@ -600,13 +558,6 @@
     "title": "Product Planning Intern",
     "location": "Franklin, TN (Other)",
     "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Product-Planning-Intern---Summer-2027---Franklin--TN_R00214297"
-  },
-  {
-    "id": "sj:e3aecdd8-6f13-40ba-9cff-b81b59d50ff5",
-    "company": "Midland States Bank",
-    "title": "Associate Solutions Engineer Intern - Data Warehouse",
-    "location": "St. Louis, MO; Effingham, IL (Other)",
-    "url": "https://midlandsb.wd1.myworkdayjobs.com/msbcareers/job/Effingham-IL/Intern---Associate-Solutions-Engineer---Data-Warehouse_JR1462"
   },
   {
     "id": "sj:5446e738-df78-4160-98ab-eb05d3f23d8f",
@@ -1321,6 +1272,13 @@
     "title": "Technical Marketing Engineering Intern, Digital Biology and Scientific Computing - Summer 2027",
     "location": "US, CA, Santa Clara (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793"
+  },
+  {
+    "id": "sj:c0a73649-705f-4e9a-bfcd-a255c47784d0",
+    "company": "Microsoft",
+    "title": "Research Intern - Large Language Model Foundations",
+    "location": "Redmond, WA (Other)",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603"
   },
   {
     "id": "sj:90b3b5ab-1ebb-4f09-b7ad-27480b7fdd58",
@@ -2100,13 +2058,6 @@
     "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106"
   },
   {
-    "id": "sj:6971d524-7d9e-4185-b786-f7f697366c90",
-    "company": "IBM",
-    "title": "Application Developer Intern",
-    "location": "Buffalo, NY (Other)",
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797"
-  },
-  {
     "id": "sj:4b547dc5-16f8-4577-a9c8-53493cad2971",
     "company": "IBM",
     "title": "AI Foundations Research Intern - Software Engineer",
@@ -2128,13 +2079,6 @@
     "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910"
   },
   {
-    "id": "sj:09b5bee1-e167-4a3e-a60a-e452fa9686d3",
-    "company": "IBM",
-    "title": "Application Developer Intern - Oracle",
-    "location": "Baton Rouge, LA (Other)",
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815"
-  },
-  {
     "id": "sj:19300c5b-34d6-48c0-87aa-17f7f5788b73",
     "company": "IBM",
     "title": "AI Foundations Research Intern - Research Scientist",
@@ -2147,13 +2091,6 @@
     "title": "Software Developer Intern",
     "location": "Austin, TX; San Jose, CA; Durham, NC; Lowell, MA (Other)",
     "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497"
-  },
-  {
-    "id": "sj:831ae0d0-2efb-450d-be02-c7294771f31c",
-    "company": "IBM",
-    "title": "Application Developer Intern - Oracle",
-    "location": "Baton Rouge, LA (Other)",
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790"
   },
   {
     "id": "sj:988f4376-0587-48cf-8f4a-c6b530522449",
@@ -2525,13 +2462,6 @@
     "title": "Summer Intern - Structure & Simulation, AIDD",
     "location": "South SF (Other)",
     "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Structure---Simulation--AIDD-_202612-131333"
-  },
-  {
-    "id": "sj:5cf23bbd-e524-47d1-bd16-396ff59b743d",
-    "company": "State Street",
-    "title": "Software Engineer/AI Engineering Technology Intern",
-    "location": "Boston, MA; Quincy, MA (Other)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460"
   },
   {
     "id": "sj:383c78ed-5add-4c89-ac47-4ad72c83d9d5",
@@ -3906,13 +3836,6 @@
     "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2"
   },
   {
-    "id": "sj:09883111-1a30-42d3-96e7-8e745b882866",
-    "company": "ASML",
-    "title": "Operational Efficiency Engineer Intern",
-    "location": "San Diego, CA (Other)",
-    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669"
-  },
-  {
     "id": "sj:17cb816e-ab0f-43ed-a7fe-630f4e5e44d7",
     "company": "Renishaw",
     "title": "Work Experience Intern",
@@ -4086,13 +4009,6 @@
     "title": "Software Engineer Intern",
     "location": "Raleigh, NC (Other)",
     "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414448"
-  },
-  {
-    "id": "sj:bfe76672-c2b2-4e3b-b67e-2f0fa5d94aa8",
-    "company": "State Street",
-    "title": "Software Engineer Intern",
-    "location": "Boston, MA (Other)",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504"
   },
   {
     "id": "sj:79b96a28-9ba5-4dd5-8ed0-ff6e276f0752",
@@ -4387,13 +4303,6 @@
     "title": "Software Engineer Intern",
     "location": "Tulsa, OK (Other)",
     "url": "https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014"
-  },
-  {
-    "id": "sj:1b959d61-7151-4278-abe6-8493db351b1c",
-    "company": "AVEVA",
-    "title": "Software Developer Intern",
-    "location": "Cambridge, UK (Other)",
-    "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern--Core-AI----UK_R015084"
   },
   {
     "id": "sj:2d118061-4df0-42b0-bb7c-a4062ea46dd1",
@@ -6998,5 +6907,96 @@
     "title": "BIM & VDC AI Automation Intern",
     "location": "Remote in USA (Other)",
     "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009"
+  },
+  {
+    "id": "sj:e575bfa5-7d0b-442d-9faf-8f9c5c8cdc1a",
+    "company": "AMETEK",
+    "title": "Engineering Automation and AI Intern",
+    "location": "San Diego, CA (Other)",
+    "url": "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors"
+  },
+  {
+    "id": "sj:280e9ae1-d77e-4c80-b2db-6c5e063e2e48",
+    "company": "Tesla",
+    "title": "Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering",
+    "location": "Palo Alto, CA; Fremont, CA; California (Other)",
+    "url": "https://www.tesla.com/careers/search/job/291577"
+  },
+  {
+    "id": "sj:5c0ca6e7-2d0d-47b7-8a9f-a63ee891f860",
+    "company": "NCR Atleos",
+    "title": "Robotics & Automation Intern",
+    "location": "Dundee, UK (Other)",
+    "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213"
+  },
+  {
+    "id": "sj:225c690b-8396-44d6-946a-9df808bff1e7",
+    "company": "CornerStone Partners",
+    "title": "AI and Automation Intern",
+    "location": "Charlottesville, VA (Other)",
+    "url": "https://csptest2025.applytojob.com/apply/zkjZABQZka/AI-And-Automation-Intern-Summer-2027"
+  },
+  {
+    "id": "sj:7e72d2cd-9045-4a9f-951e-e816064fd1cd",
+    "company": "Entegris",
+    "title": "Filtration Portfolio Automation Intern",
+    "location": "Billerica, MA (Other)",
+    "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Filtration-Portfolio-Automation-Intern_REQ-15840"
+  },
+  {
+    "id": "sj:6a29b9bd-f17d-4d70-a24f-9a42fd1d6dce",
+    "company": "PPL",
+    "title": "AI Governance & Automation Intern",
+    "location": "Louisville, KY; Providence, RI; Allentown, PA (Other)",
+    "url": "https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us"
+  },
+  {
+    "id": "sj:1aa6e8d4-d2f5-4576-aa40-3d90a8e9e209",
+    "company": "Baird",
+    "title": "Automation & AI Solutions Intern",
+    "location": "Milwaukee, WI (Other)",
+    "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Automation---AI-Solutions--Milwaukee--WI-_R20261262-1"
+  },
+  {
+    "id": "sj:09207ab7-f958-4643-9c0d-b22c9ab8bdec",
+    "company": "Regeneron Pharmaceuticals",
+    "title": "Data Analytics Intern - Dashboards & Business Process Automation",
+    "location": "Armonk, NY; Warren, NJ; Tarrytown, NY (Other)",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Data-Analytics--Dashboards---Business-Process-Automation_R52559"
+  },
+  {
+    "id": "sj:81f7768f-10a0-4ecd-bed1-3e66d96f5cdb",
+    "company": "APEX Analytix",
+    "title": "Automation Developer Intern",
+    "location": "Greensboro, NC (Other)",
+    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/40e4727d-e132-4de0-89ba-b4fdbd5860a7"
+  },
+  {
+    "id": "sj:2c0547c0-43f3-4b38-a65b-e1265d47d32a",
+    "company": "Saronic",
+    "title": "Enterprise Technology Intern - AI and Automation",
+    "location": "Austin, TX (Other)",
+    "url": "https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1/application?embed=true"
+  },
+  {
+    "id": "sj:ecfcd54c-d907-4dac-8649-56d9a8f24394",
+    "company": "Auto-Owners Insurance",
+    "title": "IT Document Automation Developer Intern",
+    "location": "Lansing, MI (Other)",
+    "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/IT-Document-Automation-Developer-Internship---Summer-2027_R_14471"
+  },
+  {
+    "id": "sj:30f6a8d2-2959-422e-977f-26acdf02c387",
+    "company": "Auto-Owners Insurance",
+    "title": "Intelligent Automation Developer Intern",
+    "location": "Lansing, MI (Other)",
+    "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Intelligent-Automation-Developer-Internship---Summer-2027_R_14474"
+  },
+  {
+    "id": "sj:8bab5dd2-9265-4515-b6ba-b4ca2af51a80",
+    "company": "Baird",
+    "title": "IT AI & Automation Intern",
+    "location": "Milwaukee, WI (Other)",
+    "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---IT-Operations-Automation---AI--Year-Round-_R2026986-1"
   }
 ]
