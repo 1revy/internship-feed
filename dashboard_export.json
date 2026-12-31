@@ -3269,13 +3269,6 @@
     "url": "https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/XMLNAME-2027-Summer-Digital-Transformation-Intern_REQ-457"
   },
   {
-    "id": "sj:ec1965e3-23dc-426a-9f35-ab4422b2d42e",
-    "company": "The Toro Company",
-    "title": "Data Science Intern",
-    "location": "Bloomington, MN (Other)",
-    "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932"
-  },
-  {
     "id": "sj:65785384-970f-4899-9031-86e2d0633be7",
     "company": "Servco",
     "title": "Summer Intern - Digital Solutions",
@@ -3498,5 +3491,12 @@
     "title": "Product Intern - Physical Trading Cards",
     "location": "Coppell, TX (Other)",
     "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009"
+  },
+  {
+    "id": "sj:9ce27aa9-9944-427f-8055-7786f468c674",
+    "company": "NetApp",
+    "title": "Product Manager Intern",
+    "location": "Morrisville, NC; San Jose, CA (Other)",
+    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Product-Manager-CA-95128/1450623700/?ats=successfactors"
   }
 ]
