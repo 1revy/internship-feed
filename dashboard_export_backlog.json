@@ -1,12 +1,5 @@
 [
   {
-    "id": "sj:9ce27aa9-9944-427f-8055-7786f468c674",
-    "company": "NetApp",
-    "title": "Product Manager Intern",
-    "location": "Morrisville, NC; San Jose, CA (Other)",
-    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Product-Manager-CA-95128/1450623700/?ats=successfactors"
-  },
-  {
     "id": "sj:b6bd5afe-e6d5-4021-9b95-bde61e905548",
     "company": "NetApp",
     "title": "Software Engineer Intern - Systems",
@@ -203,20 +196,6 @@
     "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Business-Intelligence--Power-BI--Intern---Summer-2027_R9843"
   },
   {
-    "id": "sj:8389b458-1a55-45d4-a63d-b9cfecb8824d",
-    "company": "HP Inc.",
-    "title": "Software Engineer Intern - Product & Developer Productivity",
-    "location": "SF (Other)",
-    "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803"
-  },
-  {
-    "id": "sj:7d4480fb-523b-4c24-90d8-5b242a7ec976",
-    "company": "HP Inc.",
-    "title": "Software Engineer Intern - Product & Developer Productivity",
-    "location": "SF (Other)",
-    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803-1"
-  },
-  {
     "id": "sj:7274511d-039e-4c72-8752-a5ed8b0d3a57",
     "company": "Noblis",
     "title": "Data Science and Innovation Intern",
@@ -229,13 +208,6 @@
     "title": "Operations Metrics and Reporting Intern",
     "location": "Scottsdale, AZ (Other)",
     "url": "https://careers.axa.com/jobs/25497?icims=1"
-  },
-  {
-    "id": "sj:de7b4b55-30be-4b9e-bfbd-814812a2192f",
-    "company": "Applied Materials",
-    "title": "Data Intelligence/Technical Program Manager Intern",
-    "location": "Santa Clara, CA (Other)",
-    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Intelligence-Technical-Program-Management-Intern--Master-s--Santa-Clara--CA-_R2627705"
   },
   {
     "id": "sj:bfcaa5b6-6864-465f-8418-f2b35ff79daf",
@@ -320,13 +292,6 @@
     "title": "Product & Program Management Intern",
     "location": "Atlanta, GA (Other)",
     "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274970007"
-  },
-  {
-    "id": "sj:c9e31c4f-86b8-46c5-9152-5c9ae49ea875",
-    "company": "Highmark Health",
-    "title": "Enterprise Data Warehouse Systems Engineering Intern",
-    "location": "Pittsburgh, PA (Other)",
-    "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826"
   },
   {
     "id": "sj:82e09811-c21f-4f33-87de-90a940f52865",
@@ -1272,6 +1237,13 @@
     "title": "Technical Marketing Engineering Intern, Digital Biology and Scientific Computing - Summer 2027",
     "location": "US, CA, Santa Clara (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793"
+  },
+  {
+    "id": "sj:ca29ace2-e4a1-40df-b003-db1e3737f374",
+    "company": "Shamrock Trading",
+    "title": "Analytics Engineer Intern",
+    "location": "Overland Park, KS (Other)",
+    "url": "https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664"
   },
   {
     "id": "sj:c0a73649-705f-4e9a-bfcd-a255c47784d0",
@@ -4312,13 +4284,6 @@
     "url": "https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f/apply"
   },
   {
-    "id": "sj:f8b9290a-c40c-41ac-8a11-71628a1c4e5e",
-    "company": "ICONIQ Capital",
-    "title": "Engineering Intern",
-    "location": "SF (Other)",
-    "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060"
-  },
-  {
     "id": "sj:271bf34b-9787-4363-aae3-dcbb2964bfc1",
     "company": "Reliable Robotics",
     "title": "Displays Software Engineer Intern",
@@ -4667,20 +4632,6 @@
     "title": "Software Engineer Intern",
     "location": "Boston, MA (Other)",
     "url": "https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561"
-  },
-  {
-    "id": "sj:db9560be-7703-4449-b71e-f01139b9b317",
-    "company": "HP Inc.",
-    "title": "Software Engineer Intern - AIML Platform - HP IQ",
-    "location": "SF (Other)",
-    "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800"
-  },
-  {
-    "id": "sj:ffd5cac3-f494-4220-994f-4789d4df9e5c",
-    "company": "HP Inc.",
-    "title": "Software Engineer Intern - AIML Platform - HP IQ",
-    "location": "SF (Other)",
-    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800-1"
   },
   {
     "id": "sj:8210627b-02c8-426b-976a-12e3772ac89f",
@@ -6363,13 +6314,6 @@
     "url": "https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/147363"
   },
   {
-    "id": "sj:52280fbc-05cd-4714-a6fa-72ff9c3d0f9f",
-    "company": "Auto-Owners Insurance",
-    "title": "Predictive Modeler Intern - Summer 2027",
-    "location": "Lansing, MI (Other)",
-    "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Predictive-Modeler-Intern---Summer-2022_R_3833"
-  },
-  {
     "id": "sj:7d67654b-4933-41a8-b796-81003c0d2c31",
     "company": "GE Vernova",
     "title": "Project Engineer Intern - Summer 2027",
@@ -6998,5 +6942,12 @@
     "title": "IT AI & Automation Intern",
     "location": "Milwaukee, WI (Other)",
     "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---IT-Operations-Automation---AI--Year-Round-_R2026986-1"
+  },
+  {
+    "id": "sj:30e36d66-cf25-4851-9655-d22bb0c6d319",
+    "company": "ByteDance",
+    "title": "Software Development Engineer Intern - Network Automation - 2027 Summer",
+    "location": "San Jose, CA (Other)",
+    "url": "https://jobs.bytedance.com/en/position/7671147251943213317/detail"
   }
 ]
