@@ -1,5 +1,12 @@
 [
   {
+    "id": "sj:9ce27aa9-9944-427f-8055-7786f468c674",
+    "company": "NetApp",
+    "title": "Product Manager Intern",
+    "location": "Morrisville, NC; San Jose, CA (Other)",
+    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Product-Manager-CA-95128/1450623700/?ats=successfactors"
+  },
+  {
     "id": "sj:b6bd5afe-e6d5-4021-9b95-bde61e905548",
     "company": "NetApp",
     "title": "Software Engineer Intern - Systems",
@@ -1239,6 +1246,34 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793"
   },
   {
+    "id": "sj:3323a04b-d78e-4fcf-b2b3-fdeec81e0569",
+    "company": "Synopsys",
+    "title": "Technical-Engineering Intern",
+    "location": "Sunnyvale, CA (Other)",
+    "url": "https://synopsys.avature.net/careers/JobDetail/20525"
+  },
+  {
+    "id": "sj:98801d75-880d-40d0-b38d-3e2e373544cb",
+    "company": "Synopsys",
+    "title": "Technical-Engineering Intern",
+    "location": "Morrisville, NC (Other)",
+    "url": "https://synopsys.avature.net/careers/JobDetail/20046"
+  },
+  {
+    "id": "sj:4ffc06ee-80d7-4698-aec2-949646b0499a",
+    "company": "Samsung Research America",
+    "title": "Summer Intern - AI Wireless Research",
+    "location": "Plano, TX (Other)",
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002"
+  },
+  {
+    "id": "sj:1457a02c-1772-4874-861c-89d16e371539",
+    "company": "Samsung Research America",
+    "title": "Information-Theoretic Foundations of On-Device Intelligence Intern",
+    "location": "Plano, TX (Other)",
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002"
+  },
+  {
     "id": "sj:ca29ace2-e4a1-40df-b003-db1e3737f374",
     "company": "Shamrock Trading",
     "title": "Analytics Engineer Intern",
@@ -1251,6 +1286,13 @@
     "title": "Research Intern - Large Language Model Foundations",
     "location": "Redmond, WA (Other)",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603"
+  },
+  {
+    "id": "sj:b82b8b15-db68-4eb7-b8a8-04b84c30b245",
+    "company": "Genentech",
+    "title": "Summer Intern - R&D Autonomous Lab Accelerator",
+    "location": "South SF (Other)",
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632"
   },
   {
     "id": "sj:90b3b5ab-1ebb-4f09-b7ad-27480b7fdd58",
@@ -4177,13 +4219,6 @@
     "title": "Software Engineering Intern - Software Engineering",
     "location": "Madison, WI; Centennial, CO; Durham, NC; Louisville, CO; Broomfield, CO (Other)",
     "url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1"
-  },
-  {
-    "id": "sj:4edf0f90-682a-46d8-b1c3-0b640372e7dd",
-    "company": "GlobalFoundries",
-    "title": "AI-Enabled Device Modeling Intern",
-    "location": "Malta, NY (Other)",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Device-Modeling-Intern--Summer-2027-_JR-2604437"
   },
   {
     "id": "sj:6dd71018-be4f-4b4b-9a70-73db28cf8ee9",
