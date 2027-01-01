@@ -1715,20 +1715,6 @@
     "url": "https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors"
   },
   {
-    "id": "sj:aafc5258-1592-4e1b-a6d4-ae3481ec87b7",
-    "company": "New York Power Authority",
-    "title": "Product Development Intern",
-    "location": "White Plains, NY (Other)",
-    "url": "https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors"
-  },
-  {
-    "id": "sj:931d9cb0-5f4e-4b5c-bc00-ef8bf78ba514",
-    "company": "New York Power Authority",
-    "title": "Data Management Intern",
-    "location": "White Plains, NY (Other)",
-    "url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors"
-  },
-  {
     "id": "sj:ca2d2aa7-83e4-47ca-8844-306b3aa971d2",
     "company": "Capcom",
     "title": "Data Science & Business Analytics Intern",
@@ -1846,13 +1832,6 @@
     "title": "Human Health and Performance Systems Co-op - Group",
     "location": "Lexington, MA (Other)",
     "url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(June-December-2027)-Group-02-24-MA-02420/1448624200/?ats=successfactors"
-  },
-  {
-    "id": "sj:a117f14e-2788-4d15-8f21-2f9bea8ad3ab",
-    "company": "MIT Lincoln Laboratory",
-    "title": "Human Health and Performance Systems Co-op",
-    "location": "Lexington, MA (Other)",
-    "url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300/?ats=successfactors"
   },
   {
     "id": "sj:c8f9b743-ca69-4871-a7d1-ed75967bd6dc",
@@ -3498,5 +3477,26 @@
     "title": "Product Intern - Physical Trading Cards",
     "location": "Coppell, TX (Other)",
     "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009"
+  },
+  {
+    "id": "sj:9ce27aa9-9944-427f-8055-7786f468c674",
+    "company": "NetApp",
+    "title": "Product Manager Intern",
+    "location": "Morrisville, NC; San Jose, CA (Other)",
+    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Product-Manager-CA-95128/1450623700/?ats=successfactors"
+  },
+  {
+    "id": "sj:b6bd5afe-e6d5-4021-9b95-bde61e905548",
+    "company": "NetApp",
+    "title": "Software Engineer Intern - Systems",
+    "location": "Morrisville, NC; San Jose, CA (Other)",
+    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Systems)-CA-95128/1450619500/?ats=successfactors"
+  },
+  {
+    "id": "sj:88b9f54e-ac55-43e1-9b3e-886a0505d11a",
+    "company": "NetApp",
+    "title": "Data Analyst Intern",
+    "location": "Morrisville, NC (Other)",
+    "url": "https://jobs.netapp.com/job/Morrisville-Intern-Data-Analyst-NC-27560/1450622400/?ats=successfactors"
   }
 ]
