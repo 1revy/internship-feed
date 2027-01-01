@@ -1400,6 +1400,20 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:f7487d0b-6f1f-4df8-ae6c-3f999309caae",
+    "company": "Empower",
+    "title": "Data Scientist Intern",
+    "location": "Greenwood Village, CO (Other)",
+    "url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444"
+  },
+  {
+    "id": "sj:aff3ad44-03b7-4213-8f56-34c08561c939",
+    "company": "Hypertherm Associates",
+    "title": "Product Marketing Co-op Intern - Laser Business",
+    "location": "Lebanon, NH; Hanover, NH (Other)",
+    "url": "https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Hanover-NH/Product-Marketing-Summer-Fall-Internship---Laser-Business--6-month-Co-Op-_R4221"
+  },
+  {
     "id": "sj:c3c34476-d4ce-4a09-9110-91df12e92dd6",
     "company": "TE Connectivity",
     "title": "Product Manager Intern",
@@ -3304,13 +3318,6 @@
     "url": "https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=63980dd2-ba31-4338-b0a6-2556736485a1"
   },
   {
-    "id": "sj:513802ee-1c64-4abf-bab6-8b1bb6e754ec",
-    "company": "EP Wealth Advisors",
-    "title": "Data AI Engineer Intern",
-    "location": "Austin, TX; Torrance, CA (Other)",
-    "url": "https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply"
-  },
-  {
     "id": "sj:706c90b3-c8ec-44a5-a52e-3e696567fa99",
     "company": "Mesirow",
     "title": "Software Developer Intern - IT",
@@ -3491,12 +3498,5 @@
     "title": "Product Intern - Physical Trading Cards",
     "location": "Coppell, TX (Other)",
     "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009"
-  },
-  {
-    "id": "sj:9ce27aa9-9944-427f-8055-7786f468c674",
-    "company": "NetApp",
-    "title": "Product Manager Intern",
-    "location": "Morrisville, NC; San Jose, CA (Other)",
-    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Product-Manager-CA-95128/1450623700/?ats=successfactors"
   }
 ]
