@@ -1,26 +1,5 @@
 [
   {
-    "id": "sj:b8ad3dc7-cf43-4e11-909c-85b6cf1d5722",
-    "company": "Zoox",
-    "title": "Data Scientist Intern",
-    "location": "Foster City, CA (Other)",
-    "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db/apply"
-  },
-  {
-    "id": "sj:380d6f38-7127-4d0c-a076-883abe2a4254",
-    "company": "The Toro Company",
-    "title": "CX and Customer Lifetime Value Intern - Operations Analyst",
-    "location": "Bloomington, MN (Other)",
-    "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819"
-  },
-  {
-    "id": "sj:470b39db-6434-4cac-81d5-bfa9c179796e",
-    "company": "Entegris",
-    "title": "Associate Product Manager Intern",
-    "location": "Chaska, MN (Other)",
-    "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844"
-  },
-  {
     "id": "sj:ea81eda9-f69e-45d8-a77f-1ba463459e40",
     "company": "Nexus Cognitive Technologies",
     "title": "Data Engineer Intern",
@@ -1223,6 +1202,20 @@
     "title": "Technical Marketing Engineering Intern, Digital Biology and Scientific Computing - Summer 2027",
     "location": "US, CA, Santa Clara (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793"
+  },
+  {
+    "id": "sj:ef4dd4d9-f171-483b-9862-772ec24d1da1",
+    "company": "Dollar Tree",
+    "title": "Merchandising Intern Co-op - Advanced Analytics",
+    "location": "Chesapeake, VA (Other)",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878"
+  },
+  {
+    "id": "sj:140c9234-34d2-45ab-8b12-2cc3bd848150",
+    "company": "Dollar Tree",
+    "title": "Supply Chain Intern - Engineering & Analytics",
+    "location": "Chesapeake, VA (Other)",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958"
   },
   {
     "id": "sj:3323a04b-d78e-4fcf-b2b3-fdeec81e0569",
@@ -2695,13 +2688,6 @@
     "url": "https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790"
   },
   {
-    "id": "sj:c0cbdd1a-a4c0-4ad9-8772-81c627e30e06",
-    "company": "Genentech",
-    "title": "Summer Intern: AI for Biology and Translation",
-    "location": "SF (Other)",
-    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770"
-  },
-  {
     "id": "sj:4435b225-658e-4021-ab74-4b33d38c7e85",
     "company": "7-Eleven",
     "title": "Software Engineer Intern",
@@ -3764,13 +3750,6 @@
     "title": "UX Engineer Intern",
     "location": "Redmond, WA (Other)",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228"
-  },
-  {
-    "id": "sj:5e4b67d5-87fe-484c-8db3-279875da5bce",
-    "company": "Robinhood",
-    "title": "Software Engineer Intern - iOS",
-    "location": "Menlo Park, CA (Other)",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8417735"
   },
   {
     "id": "sj:26e14830-f390-43cd-894d-74a7084619f0",
@@ -6788,6 +6767,13 @@
     "title": "Performance Engineering Intern, Platform Performance and Power -  Spring 2027",
     "location": "US, CA, Santa Clara (Other)",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541"
+  },
+  {
+    "id": "sj:c593c83f-767e-418e-a4c1-2099e353db44",
+    "company": "Adidas",
+    "title": "AI & Automation Engineering Intern - Software Engineering",
+    "location": "Portland, OR (Other)",
+    "url": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors"
   },
   {
     "id": "sj:3aff9e7e-9ff3-4aa0-acfa-72564da20a3d",
