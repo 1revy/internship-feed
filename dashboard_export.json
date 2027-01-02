@@ -1393,6 +1393,13 @@
     "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002"
   },
   {
+    "id": "sj:ba08cf53-e50c-4428-95e0-c01382f86415",
+    "company": "WoodmenLife",
+    "title": "Product Owner Intern",
+    "location": "Omaha, NE (Other)",
+    "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3050"
+  },
+  {
     "id": "sj:5e9666e2-df32-4457-8fe6-72e426e1720e",
     "company": "ASTM International",
     "title": "Publishing Analyst Intern",
@@ -3491,12 +3498,5 @@
     "title": "Associate Product Manager Intern",
     "location": "Chaska, MN (Other)",
     "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844"
-  },
-  {
-    "id": "sj:ea81eda9-f69e-45d8-a77f-1ba463459e40",
-    "company": "Nexus Cognitive Technologies",
-    "title": "Data Engineer Intern",
-    "location": "Atlanta, GA (Other)",
-    "url": "https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5/application?embed=true"
   }
 ]
